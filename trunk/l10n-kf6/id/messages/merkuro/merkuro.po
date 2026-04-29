@@ -1,0 +1,4088 @@
+# Copyright (C) YEAR This file is copyright:
+# This file is distributed under the same license as the kalendar package.
+# Linerly <linerly@protonmail.com>, 2023.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kalendar\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-13 00:44+0000\n"
+"PO-Revision-Date: 2023-03-22 00:50+0700\n"
+"Last-Translator: Linerly <linerly@protonmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 22.12.3\n"
+
+#: calendar/calendarapplication.cpp:24 calendar/calendarapplication.cpp:28
+#: calendar/qml/MainViews/TodoView.qml:65
+#, kde-format
+msgid "Sort"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:49
+#, kde-format
+msgid "Tasks View"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:59
+#, kde-format
+msgid "Ctrl+6"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:65
+#, kde-format
+msgid "Week View"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:75 calendar/calendarapplication.cpp:91
+#, kde-format
+msgid "Ctrl+2"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:81
+#, kde-format
+msgid "Work Week View"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:97
+#, kde-format
+msgid "3 Day View"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:107
+#, kde-format
+msgid "Ctrl+3"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:113
+#, kde-format
+msgid "Day View"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:123
+#, kde-format
+msgid "Ctrl+4"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:129
+#, kde-format
+msgid "Schedule View"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:139
+#, kde-format
+msgid "Ctrl+5"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:145
+#, kde-format
+msgid "Month View"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:155
+#, kde-format
+msgid "Ctrl+1"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:161
+#, kde-format
+msgid "Backwards"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:174
+#, kde-format
+msgid "Forwards"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:187
+#, kde-format
+msgid "To Today"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:200
+#, kde-format
+msgid "To Date…"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:213
+#: calendar/qml/Controls/DayTapHandler.qml:25
+#, kde-format
+msgid "New Event…"
+msgstr "Acara Baru…"
+
+#: calendar/calendarapplication.cpp:220
+#: calendar/qml/Controls/DayTapHandler.qml:32
+#, kde-format
+msgid "New Task…"
+msgstr "Tugas Baru…"
+
+#: calendar/calendarapplication.cpp:233
+#, kde-format
+msgid "Import Calendar…"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:253
+#, kde-format
+msgid "Alphabetically"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:269
+#, kde-format
+msgid "By Due Date"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:285
+#, kde-format
+msgid "By Priority Level"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:301
+#, kde-format
+msgid "Ascending order"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:317
+#, kde-format
+msgid "Descending Order"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:333
+#, kde-format
+msgid "Show Completed Tasks"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:347
+#, kde-format
+msgid "Show Today Only"
+msgstr ""
+
+#: calendar/calendarapplication.cpp:362
+#, kde-format
+msgid "Refresh All"
+msgstr ""
+
+#: calendar/calendarmanager.cpp:535
+#, kde-format
+msgid "Move occurrence(s)"
+msgstr "Pindahkan kejadian"
+
+#: calendar/calendarmanager.cpp:540
+#, kde-format
+msgid ""
+"Unable to add the exception item to the calendar. No change will be done."
+msgstr ""
+"Tidak dapat menambahkan item pengecualian ke kalender. Tidak ada perubahan "
+"yang dilakukan."
+
+#: calendar/calendarmanager.cpp:580
+#, kde-format
+msgid "Delete task and its sub-tasks"
+msgstr "Hapus tugas dan subtugas"
+
+#: calendar/calendarmanager.cpp:583
+#, kde-format
+msgid "Delete task and make sub-tasks independent"
+msgstr "Hapus tugas dan buat subtugas tersendiri"
+
+#: calendar/importer.cpp:49
+#, kde-format
+msgid "An error occurred: %1"
+msgstr "Terjadi kesalahan: %1"
+
+#: calendar/incidencewrapper.cpp:137
+#: calendar/models/incidenceoccurrencemodel.cpp:315
+#: calendar/models/todosortfilterproxymodel.cpp:149
+#, kde-format
+msgid "Task"
+msgstr "Tugas"
+
+#: calendar/main.cpp:57
+#, fuzzy, kde-format
+#| msgid "Calendars"
+msgctxt "@title"
+msgid "Merkuro Calendar"
+msgstr "Kalender"
+
+#: calendar/main.cpp:60
+#, kde-format
+msgid "Calendar Application"
+msgstr ""
+
+#: calendar/main.cpp:64 contacts/main.cpp:58 mail/main.cpp:60
+#, kde-format
+msgid "© KDE Community 2021–2026"
+msgstr ""
+
+#: calendar/main.cpp:66 contacts/main.cpp:60 launcher/main.cpp:53
+#: mail/main.cpp:62
+#, kde-format
+msgctxt "@info:credit"
+msgid "Carl Schwan"
+msgstr ""
+
+#: calendar/main.cpp:67 calendar/main.cpp:72 contacts/main.cpp:61
+#: contacts/main.cpp:66 launcher/main.cpp:53 mail/main.cpp:63 mail/main.cpp:68
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maintainer"
+msgstr ""
+
+#: calendar/main.cpp:71 contacts/main.cpp:65 mail/main.cpp:67
+#, kde-format
+msgctxt "@info:credit"
+msgid "Clau Cambra"
+msgstr ""
+
+#: calendar/main.cpp:75
+#, kde-format
+msgctxt "@info:credit"
+msgid "Felipe Kinoshita"
+msgstr ""
+
+#: calendar/main.cpp:75
+#, kde-format
+msgctxt "@info:credit"
+msgid "Developer"
+msgstr ""
+
+#: calendar/models/holidayregionmodel.cpp:23
+#, kde-format
+msgctxt "@item:inlistbox Holiday region, region language"
+msgid "%1 (%2)"
+msgstr ""
+
+#: calendar/models/holidayregionmodel.cpp:31
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Default from locale"
+msgstr ""
+
+#: calendar/models/todosortfilterproxymodel.cpp:161
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:1040
+#, kde-format
+msgctxt "List separator"
+msgid ", "
+msgstr ""
+
+#: calendar/models/todosortfilterproxymodel.cpp:179
+#, kde-format
+msgid "No set date"
+msgstr ""
+
+#: calendar/models/todosortfilterproxymodel.cpp:183
+#: calendar/qml/MainViews/TodoTreeView.qml:67
+#, kde-format
+msgid "Overdue"
+msgstr ""
+
+#: calendar/models/todosortfilterproxymodel.cpp:189
+#: calendar/qml/MainViews/MonthView.qml:44
+#: calendar/qml/MainViews/ScheduleView.qml:39
+#: calendar/qml/MainViews/TodoTreeView.qml:68
+#, kde-format
+msgid "Today"
+msgstr ""
+
+#: calendar/models/todosortfilterproxymodel.cpp:212
+#, kde-format
+msgctxt "Please retain space"
+msgid " at %1"
+msgstr ""
+
+#: calendar/models/todosortfilterproxymodel.cpp:213
+#, kde-format
+msgctxt "Please retain parenthesis and space"
+msgid " (overdue)"
+msgstr ""
+
+#: calendar/qml/Bars/FilterHeaderBar.qml:40
+#, kde-format
+msgid "Filtering by tags"
+msgstr "Penyaringan berdasarkan tag"
+
+#: calendar/qml/Bars/FilterHeaderBar.qml:41
+#, kde-format
+msgid "All Tasks"
+msgstr "Semua Tugas"
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:30
+#, kde-format
+msgid "Every week"
+msgid_plural "Every %1 weeks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:33
+#, kde-format
+msgid "Every week on"
+msgid_plural "Every %1 weeks on"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:66
+#: calendar/qml/CalendarUtils/LabelUtils.js:105
+#, kde-format
+msgid "Every year on the %2 of %3"
+msgid_plural "Every %1 years on the %2 of %3"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:82
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:554
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:737
+#, kde-format
+msgid "Never"
+msgstr ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:85
+#, kde-format
+msgid "Every minute"
+msgid_plural "Every %1 minutes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:88
+#, kde-format
+msgid "Every hour"
+msgid_plural "Every %1 hours"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:91
+#, kde-format
+msgid "Every day"
+msgid_plural "Every %1 days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:97
+#: calendar/qml/CalendarUtils/LabelUtils.js:101
+#, kde-format
+msgid "Every month on the %2"
+msgid_plural "Every %1 months on the %2"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:109
+#, kde-format
+msgid "Every year on the %2 day of the year"
+msgid_plural "Every %1 years on the %2 day of the year"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:115
+#, kde-format
+msgid "Complex recurrence rule"
+msgstr "Peraturan pengulangan kompleks"
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:118
+#: contacts/qml/private/contact_editor/EmailEditorCard.qml:32
+#, kde-format
+msgid "Unknown"
+msgstr ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:126
+#, kde-format
+msgid "Never ends"
+msgstr ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:128
+#, kde-format
+msgid "Ends on %1"
+msgstr ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:130
+#, kde-format
+msgid "Ends after %1 occurrences"
+msgstr "Berakhir setelah %1 diulangi"
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:189
+#, kde-format
+msgctxt "%1 is the priority level number"
+msgid "%1 (Highest priority)"
+msgstr ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:191
+#, kde-format
+msgctxt "%1 is the priority level number"
+msgid "%1 (Mid-high priority)"
+msgstr ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:193
+#, kde-format
+msgctxt "%1 is the priority level number"
+msgid "%1 (Medium priority)"
+msgstr ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:195
+#, kde-format
+msgctxt "%1 is the priority level number"
+msgid "%1 (Mid-low priority)"
+msgstr ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:197
+#, kde-format
+msgctxt "%1 is the priority level number"
+msgid "%1 (Lowest priority)"
+msgstr ""
+
+#: calendar/qml/CalendarUtils/LabelUtils.js:199
+#, kde-format
+msgid "No set priority level"
+msgstr ""
+
+#: calendar/qml/Controls/CheckableCollectionNavigationView.qml:55
+#, kde-format
+msgid "Tags"
+msgstr "Tag"
+
+#: calendar/qml/Controls/CheckableCollectionNavigationView.qml:129
+#, kde-format
+msgid "Calendars"
+msgstr "Kalender"
+
+#: calendar/qml/Controls/DateControls/TimePicker.qml:50
+#, kde-format
+msgid "Min. Interval:"
+msgstr "Interval Minimum:"
+
+#: calendar/qml/Controls/ImportHandler.qml:44
+#, kde-format
+msgctxt "%1 is a number"
+msgid "%1 incidences were imported successfully."
+msgstr ""
+
+#: calendar/qml/Controls/ImportHandler.qml:49
+#: calendar/qml/Controls/ImportHandler.qml:63
+#, kde-format
+msgctxt "%1 is the error message"
+msgid "An error occurred importing incidences: %1"
+msgstr "Terjadi kesalahan mengimpor kejadian: %1"
+
+#: calendar/qml/Controls/ImportHandler.qml:58
+#, kde-format
+msgid "New calendar created from imported file successfully."
+msgstr ""
+
+#: calendar/qml/Controls/ImportHandler.qml:84
+#, kde-format
+msgid "Import a calendar"
+msgstr ""
+
+#: calendar/qml/Controls/ImportHandler.qml:86
+#, kde-format
+msgid "Calendar files (*.ics *.vcs)"
+msgstr ""
+
+#: calendar/qml/Controls/ImportHandler.qml:98
+#, fuzzy, kde-format
+#| msgid "Calendars"
+msgctxt "@title:dialog"
+msgid "Import Calendar"
+msgstr "Kalender"
+
+#: calendar/qml/Controls/ImportHandler.qml:103
+#, kde-format
+msgid ""
+"Would you like to merge this calendar file's events and tasks into one of "
+"your existing calendars, or would prefer to create a new calendar from this "
+"file?\n"
+" "
+msgstr ""
+
+#: calendar/qml/Controls/ImportHandler.qml:115
+#, kde-format
+msgctxt "@action:button merge with existing calendar"
+msgid "Merge with Existing"
+msgstr ""
+
+#: calendar/qml/Controls/ImportHandler.qml:133
+#, fuzzy, kde-format
+#| msgctxt "@action:menu"
+#| msgid "Create"
+msgctxt "@action:button Create new calendar"
+msgid "Create New"
+msgstr "Buat"
+
+#: calendar/qml/Controls/ImportHandler.qml:147
+#, fuzzy, kde-format
+#| msgid "Cancel"
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Batal"
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:112
+#, kde-format
+msgid "This event is recurring"
+msgstr "Acara ini berulang"
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:123
+#, kde-format
+msgid "This event has reminder"
+msgid_plural "This event has reminders"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:145
+#, kde-format
+msgctxt "%1 is a percentage number"
+msgid "<b>%1%</b> Complete"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:175
+#, kde-format
+msgid "<b>Calendar:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:187
+#, kde-format
+msgid "<b>Tags:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:211
+#, kde-format
+msgid "<b>Date:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:238
+#, kde-format
+msgid "<b>Time:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:265
+#, kde-format
+msgid "<b>Duration:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:279
+#, kde-format
+msgid "<b>Priority level:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:291
+#, kde-format
+msgid "<b>Completed:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:311
+#, kde-format
+msgid "<b>Recurrence:</b>"
+msgstr "<b>Terjadi ulang:</b>"
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:334
+#, kde-format
+msgid "Except on:"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:364
+#, kde-format
+msgid "<b>Location:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:421
+#, kde-format
+msgid "Unable to find location."
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:456
+#, kde-format
+msgid "<b>Description:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:471
+#, kde-format
+msgid "<b>Attachment:</b>"
+msgid_plural "<b>Attachments:</b>"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:496
+#, kde-format
+msgid "<b>Reminders:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:524
+#, kde-format
+msgid "<b>Organizer:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:541
+#, kde-format
+msgid "<b>Google Meet:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:552
+#, kde-format
+msgid "<b>Guests:</b>"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:588
+#, kde-format
+msgid "Super-task"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceInfoContents.qml:613
+#, kde-format
+msgid "Sub-task"
+msgid_plural "Sub-tasks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:59
+#, kde-format
+msgid "View"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:65
+#: calendar/qml/Drawers/IncidenceInfoDrawer.qml:91
+#, kde-format
+msgid "Edit"
+msgstr "Sunting"
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:74
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:32
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:112
+#: calendar/qml/Drawers/IncidenceInfoDrawer.qml:97
+#, kde-format
+msgid "Delete"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:86
+#, kde-format
+msgid "Mark Task as Incomplete"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:86
+#, kde-format
+msgid "Mark Task as Complete"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:94
+#: calendar/qml/Drawers/IncidenceInfoDrawer.qml:68
+#, kde-format
+msgid "Add Sub-Task"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:107
+#, kde-format
+msgid "Set priority…"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:119
+#: calendar/qml/Controls/IncidenceMouseArea.qml:200
+#, kde-format
+msgid "None"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:125
+#, kde-format
+msgid "1 (highest priority)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:131
+#, kde-format
+msgid "2 (mid-high priority)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:137
+#, kde-format
+msgid "3 (mid-high priority)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:143
+#, kde-format
+msgid "4 (mid-high priority)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:149
+#, kde-format
+msgid "5 (medium priority)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:155
+#, kde-format
+msgid "6 (mid-low priority)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:161
+#, kde-format
+msgid "7 (mid-low priority)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:167
+#, kde-format
+msgid "8 (mid-low priority)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:173
+#, kde-format
+msgid "9 (lowest priority)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:180
+#, kde-format
+msgid "Set due date…"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:208
+#, kde-format
+msgid "Today (%1)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:220
+#, kde-format
+msgid "Tomorrow (%1)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:231
+#, kde-format
+msgid "In a week (%1)"
+msgstr ""
+
+#: calendar/qml/Controls/IncidenceMouseArea.qml:243
+#, kde-format
+msgid "In a month (%1)"
+msgstr ""
+
+#: calendar/qml/Controls/MainDrawerToggleButton.qml:24
+#, kde-format
+msgid "Expand Main Drawer"
+msgstr ""
+
+#: calendar/qml/Controls/MainDrawerToggleButton.qml:24
+#, kde-format
+msgid "Collapse Main Drawer"
+msgstr ""
+
+#: calendar/qml/Controls/TitleDateButton.qml:30
+#: calendar/qml/Controls/TitleDateButton.qml:35
+#, kde-format
+msgctxt "%1 is month name, %2 is year"
+msgid "<b>%1</b> %2"
+msgstr ""
+
+#: calendar/qml/Controls/TitleDateButton.qml:38
+#, kde-format
+msgctxt ""
+"%1 is the month and year of the range start, %2 is the same for range end"
+msgid "%1 – %2"
+msgstr ""
+
+#: calendar/qml/Controls/TitleDateButton.qml:40
+#, kde-format
+msgctxt "%1 is month of range start, %2 is month + year of range end"
+msgid "<b>%1</b> – %2"
+msgstr ""
+
+#: calendar/qml/Delegates/MonthListViewIncidenceDelegate.qml:123
+#, kde-format
+msgctxt "%1 is the name of the event"
+msgid "%1 (Day %2 of %3)"
+msgstr ""
+
+#: calendar/qml/Delegates/MonthListViewIncidenceDelegate.qml:141
+#, kde-format
+msgid "Runs all day"
+msgstr ""
+
+#: calendar/qml/Delegates/MonthListViewIncidenceDelegate.qml:145
+#, kde-format
+msgctxt "Displays times between incidence start and end"
+msgid "%1 - %2"
+msgstr ""
+
+#: calendar/qml/Delegates/MonthListViewIncidenceDelegate.qml:148
+#, kde-format
+msgid "Starts at %1"
+msgstr ""
+
+#: calendar/qml/Delegates/MonthListViewIncidenceDelegate.qml:150
+#, kde-format
+msgid "Ends at %1"
+msgstr ""
+
+#: calendar/qml/Delegates/MonthListViewIncidenceDelegate.qml:152
+#, kde-format
+msgctxt "Label for incidence in between multiday start/finish"
+msgid "Runs All Day"
+msgstr ""
+
+#: calendar/qml/Delegates/MonthListViewIncidenceDelegate.qml:165
+#, kde-format
+msgctxt "Location indicator for incidence. %1 is the location"
+msgid "<b>Location</b>: %1"
+msgstr ""
+
+#: calendar/qml/Dialogs/CollectionPickerPage.qml:21
+#, kde-format
+msgid "Choose a Task Calendar"
+msgstr ""
+
+#: calendar/qml/Dialogs/CollectionPickerPage.qml:23
+#, kde-format
+msgid "Choose a Calendar"
+msgstr ""
+
+#: calendar/qml/Dialogs/CollectionPickerPage.qml:25
+#, kde-format
+msgid "Choose an Address Book"
+msgstr ""
+
+#: calendar/qml/Dialogs/DeleteCalendarDialog.qml:22
+#, fuzzy, kde-format
+#| msgctxt "text editing menu action"
+#| msgid "Delete"
+msgctxt "@title:window"
+msgid "Delete calendar"
+msgstr "Hapus"
+
+#: calendar/qml/Dialogs/DeleteCalendarDialog.qml:22
+#, fuzzy, kde-format
+#| msgctxt "text editing menu action"
+#| msgid "Delete"
+msgctxt "@title:window"
+msgid "Delete"
+msgstr "Hapus"
+
+#: calendar/qml/Dialogs/DeleteCalendarDialog.qml:43
+#, kde-format
+msgid "Do you want to delete the calendar: \"%1\"?"
+msgstr ""
+
+#: calendar/qml/Dialogs/DeleteCalendarDialog.qml:49
+#, kde-format
+msgid "You won't be able to revert this action"
+msgstr "Anda tidak akan dapat mengurungkan tindakan ini"
+
+#: calendar/qml/Dialogs/DeleteCalendarDialog.qml:62
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:122
+#: calendar/qml/Dialogs/RecurringIncidenceChangePage.qml:85
+#: mail/qml/actions/DeleteFolderAction.qml:32
+#: mail/qml/actions/NewFolderAction.qml:30 mail/qml/ProgressStatusBar.qml:106
+#, kde-format
+msgid "Cancel"
+msgstr "Batal"
+
+#: calendar/qml/Dialogs/DeleteCalendarDialog.qml:66
+#, kde-format
+msgid "Delete calendar"
+msgstr ""
+
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:31
+#, kde-format
+msgctxt "%1 is the type of the incidence (e.g event, todo, journal entry)"
+msgid "Delete %1"
+msgstr ""
+
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:49
+#, kde-format
+msgid "Do you want to delete item: \"%1\"?"
+msgstr ""
+
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:51
+#, kde-format
+msgid ""
+"Item \"%1\" has sub-items. Do you want to delete all related items, or just "
+"the currently selected item?"
+msgstr ""
+"Item \"%1\" memiliki subitem. Apakah Anda ingin menghapus semua item "
+"terkait, atau hanya item yang dipilih saat ini?"
+
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:53
+#, kde-format
+msgid ""
+"The calendar item \"%1\" recurs over multiple dates. This item also has sub-"
+"items.\n"
+"\n"
+"Do you want to delete the selected occurrence on %2, also future "
+"occurrences, or all of its occurrences?\n"
+"\n"
+"Deleting all will also delete sub-items!"
+msgstr ""
+"Item kalender \"%1\" berulang pada beberapa tanggal. Item ini juga memiliki "
+"subitem.\n"
+"\n"
+"Apakah Anda ingin menghapus kejadian yang dipilih pada %2, juga kejadian di "
+"masa depan, atau semua kejadian?\n"
+"\n"
+"Menghapus semuanya akan juga menghapus semua subitem!"
+
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:55
+#, kde-format
+msgid ""
+"The calendar item \"%1\" recurs over multiple dates. Do you want to delete "
+"the selected occurrence on %2, also future occurrences, or all of its "
+"occurrences?"
+msgstr ""
+"Item kalender \"%1\" berulang pada beberapa bulan. Apakah Anda ingin "
+"menghapus kejadian yang dipilih pada %2, juga kejadian di masa depan, atau "
+"semua kejadiannya?"
+
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:70
+#, kde-format
+msgid "Only Delete Current"
+msgstr "Hanya Hapus Saat Ini"
+
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:80
+#, kde-format
+msgid "Also Delete Future"
+msgstr ""
+
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:97
+#, kde-format
+msgid "Delete Only This"
+msgstr ""
+
+#: calendar/qml/Dialogs/DeleteIncidenceDialog.qml:112
+#, kde-format
+msgid "Delete All"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:42
+#, kde-format
+msgctxt "%1 is incidence type"
+msgid "Edit %1"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:43
+#, kde-format
+msgctxt "%1 is incidence type"
+msgid "Add %1"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:59
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:62
+#, kde-format
+msgid "Invalid dates provided."
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:64
+#, kde-format
+msgid "End date cannot be before start date."
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:83
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:159
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:175
+#, kde-format
+msgid "Save"
+msgstr "Simpan"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:83
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:159
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:175
+#, kde-format
+msgid "Add"
+msgstr "Tambahkan"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:144
+#, kde-format
+msgid "Summary"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:147
+#, kde-format
+msgid "Add a title for your task"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:149
+#, kde-format
+msgid "Add a title for your event"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:151
+#, kde-format
+msgid "Add a title for your journal entry"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:163
+#, kde-format
+msgctxt "@label"
+msgid "Location"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:248
+#, fuzzy, kde-format
+#| msgid "Calendars"
+msgctxt "@label"
+msgid "Calendar"
+msgstr "Kalender"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:280
+#, fuzzy, kde-format
+#| msgid "Task"
+msgctxt "@title:group"
+msgid "Task"
+msgstr "Tugas"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:296
+#, kde-format
+msgid "Completion"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:306
+#, fuzzy, kde-format
+#| msgctxt "%1 is month name, %2 is year"
+#| msgid "%1 %2"
+msgid "%1%"
+msgstr "%1 %2"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:326
+#, kde-format
+msgid "Priority"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:328
+#: calendar/qml/incidenceeditor/PriorityComboBox.qml:21
+#, kde-format
+msgid "Unassigned"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:329
+#: calendar/qml/incidenceeditor/PriorityComboBox.qml:22
+#, kde-format
+msgid "1 (Highest Priority)"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:330
+#: calendar/qml/incidenceeditor/PriorityComboBox.qml:23
+#, kde-format
+msgid "2"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:331
+#: calendar/qml/incidenceeditor/PriorityComboBox.qml:24
+#, kde-format
+msgid "3"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:332
+#: calendar/qml/incidenceeditor/PriorityComboBox.qml:25
+#, kde-format
+msgid "4"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:333
+#: calendar/qml/incidenceeditor/PriorityComboBox.qml:26
+#, kde-format
+msgid "5 (Medium Priority)"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:334
+#: calendar/qml/incidenceeditor/PriorityComboBox.qml:27
+#, kde-format
+msgid "6"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:335
+#: calendar/qml/incidenceeditor/PriorityComboBox.qml:28
+#, kde-format
+msgid "7"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:336
+#: calendar/qml/incidenceeditor/PriorityComboBox.qml:29
+#, kde-format
+msgid "8"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:337
+#: calendar/qml/incidenceeditor/PriorityComboBox.qml:30
+#, kde-format
+msgid "9 (Lowest Priority)"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:350
+#, kde-format
+msgctxt "@title:group"
+msgid "Start"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:355
+#, kde-format
+msgid "All day"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:442
+#, kde-format
+msgctxt "@title:group"
+msgid "Due"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:442
+#, kde-format
+msgctxt "@title:group"
+msgid "End"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:503
+#, kde-format
+msgid "Timezone"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:517
+#, kde-format
+msgctxt "@title"
+msgid "Repeat"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:526
+#, kde-format
+msgid "Repeat:"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:555
+#, kde-format
+msgid "Daily"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:556
+#, kde-format
+msgid "Weekly"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:557
+#, kde-format
+msgid "Monthly"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:558
+#, kde-format
+msgid "Yearly"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:559
+#: calendar/qml/incidenceeditor/ReminderDelegate.qml:84
+#, kde-format
+msgid "Custom"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:581
+#, kde-format
+msgid "Every:"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:626
+#, kde-format
+msgid "day"
+msgid_plural "days"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:627
+#, kde-format
+msgid "week"
+msgid_plural "weeks"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:628
+#, kde-format
+msgid "month"
+msgid_plural "months"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:629
+#, kde-format
+msgid "year"
+msgid_plural "years"
+msgstr[0] ""
+msgstr[1] ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:694
+#, kde-format
+msgid "On:"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:702
+#, kde-format
+msgctxt "%1 is the day number of month"
+msgid "The %1 of each month"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:715
+#, kde-format
+msgctxt "the weekOfMonth dayOfWeekString of each month"
+msgid "The %1 %2 of each month"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:727
+#, kde-format
+msgid "Ends:"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:738
+#, kde-format
+msgid "On"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:739
+#, kde-format
+msgid "After"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:763
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Ends after:"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:765
+#, fuzzy, kde-format
+#| msgid "occurrence"
+#| msgid_plural "occurrences"
+msgid "%1 occurrence"
+msgid_plural "%1 occurrences"
+msgstr[0] "kejadian"
+msgstr[1] "kejadian"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:775
+#, kde-format
+msgid "Exceptions:"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:778
+#, fuzzy, kde-format
+#| msgid "Add"
+msgctxt "@action:button"
+msgid "Add"
+msgstr "Tambahkan"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:825
+#, kde-format
+msgctxt "@title:group"
+msgid "Attendees"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:831
+#, kde-format
+msgid "Add Attendee"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:858
+#, kde-format
+msgid "Choose from Contacts"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:863
+#, kde-format
+msgid "Fill in Manually"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:872
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "There are no attendees"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:916
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:81
+#: contacts/qml/private/ContactPage.qml:132
+#, kde-format
+msgid "Name:"
+msgstr "Nama:"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:923
+#, kde-format
+msgid "Optional"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:941
+#, kde-format
+msgid "Email:"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:948
+#, kde-format
+msgid "Required"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:957
+#, kde-format
+msgid "Status:"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:981
+#, kde-format
+msgid "Request RSVP"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:995
+#, fuzzy, kde-format
+#| msgid "Send SMS"
+msgctxt "@title:group"
+msgid "Reminders"
+msgstr "Kirim SMS"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:997
+#, kde-format
+msgid "Add Reminder"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:1005
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "There are no reminders"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:1025
+#, fuzzy, kde-format
+#| msgid "Tags"
+msgctxt "@title:group"
+msgid "Tags"
+msgstr "Tag"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:1027
+#, kde-format
+msgid "Manage tags…"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:1041
+#, kde-format
+msgid "Tap to set tags…"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:1041
+#, kde-format
+msgid "Click to set tags…"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:1087
+#, fuzzy, kde-format
+#| msgid "Add Contact"
+msgctxt "@title:group"
+msgid "Attachments"
+msgstr "Tambahkan Kontak"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:1089
+#, kde-format
+msgid "Add Attachment"
+msgstr ""
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:1096
+#, fuzzy, kde-format
+#| msgid "Add Contact"
+msgid "Add an attachment"
+msgstr "Tambahkan Kontak"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:1105
+#, fuzzy, kde-format
+#| msgid "Add Contact"
+msgctxt "@info:placeholder"
+msgid "There are no attachments"
+msgstr "Tambahkan Kontak"
+
+#: calendar/qml/Dialogs/IncidenceEditorPage.qml:1140
+#, kde-format
+msgctxt "@title:group"
+msgid "Note"
+msgstr ""
+
+#: calendar/qml/Dialogs/RecurringIncidenceChangePage.qml:28
+#, kde-format
+msgid "Change incidence date"
+msgstr "Ubah tanggal kejadian"
+
+#: calendar/qml/Dialogs/RecurringIncidenceChangePage.qml:46
+#, kde-format
+msgid ""
+"The item you are trying to change is a recurring item. Should the changes be "
+"applied only to this single occurrence, also to future items, or to all "
+"items in the recurrence?"
+msgstr ""
+"Item yang Anda sedang ubah adalah item yang berulang. Apakah perubahan yang "
+"dilakukan diterapkan pada satu kejadian ini, juga pada item di masa depan, "
+"atau semua item dalam kejadian?"
+
+#: calendar/qml/Dialogs/RecurringIncidenceChangePage.qml:61
+#, kde-format
+msgid "Only This Item"
+msgstr "Hanya Item Ini"
+
+#: calendar/qml/Dialogs/RecurringIncidenceChangePage.qml:69
+#, kde-format
+msgid "Also Future Items"
+msgstr "Juga Item di Masa Depan"
+
+#: calendar/qml/Dialogs/RecurringIncidenceChangePage.qml:77
+#, kde-format
+msgid "All Occurrences"
+msgstr "Semua Kejadian"
+
+#: calendar/qml/Drawers/IncidenceInfoDrawer.qml:82
+#, kde-format
+msgid "Mark Incomplete"
+msgstr ""
+
+#: calendar/qml/Drawers/IncidenceInfoDrawer.qml:82
+#, kde-format
+msgid "Mark Complete"
+msgstr ""
+
+#: calendar/qml/Drawers/MainDrawer.qml:114 launcher/Main.qml:48
+#, fuzzy, kde-format
+#| msgid "Calendars"
+msgid "Calendar"
+msgstr "Kalender"
+
+#: calendar/qml/Drawers/MainDrawer.qml:158
+#, kde-format
+msgid "Undo: "
+msgstr "Urungkan:"
+
+#: calendar/qml/Drawers/MainDrawer.qml:166
+#, kde-format
+msgid "Redo: "
+msgstr "Ulangi:"
+
+#: calendar/qml/Drawers/MainDrawer.qml:175
+#: calendar/qml/Menus/GlobalMenuBar.qml:126 calendar/qml/Menus/MenuBar.qml:104
+#, kde-format
+msgid "Refresh All Calendars"
+msgstr "Muat Ulang Semua Kalender"
+
+#: calendar/qml/Drawers/MainDrawer.qml:182
+#, kde-format
+msgid "Configure"
+msgstr ""
+
+#: calendar/qml/Drawers/MainDrawer.qml:294
+#, fuzzy, kde-format
+#| msgid "Undo: "
+msgctxt "@action:inmenu %1 is the name of the action getting reverted"
+msgid "Undo: %1"
+msgstr "Urungkan:"
+
+#: calendar/qml/Drawers/MainDrawer.qml:294
+#, kde-format
+msgid "Undo"
+msgstr ""
+
+#: calendar/qml/Drawers/MainDrawer.qml:299
+#, fuzzy, kde-format
+#| msgid "Redo: "
+msgctxt "@action:inmenu %1 is the name of the action getting re-applied"
+msgid "Redo: %1"
+msgstr "Ulangi:"
+
+#: calendar/qml/Drawers/MainDrawer.qml:299
+#, kde-format
+msgid "Redo"
+msgstr ""
+
+#: calendar/qml/Drawers/MainDrawer.qml:310
+#, kde-format
+msgid "Settings"
+msgstr ""
+
+#: calendar/qml/Drawers/MainDrawer.qml:386
+#, kde-format
+msgid "View all tasks"
+msgstr ""
+
+#: calendar/qml/incidenceeditor/PriorityComboBox.qml:18
+#, kde-format
+msgid "Priority:"
+msgstr ""
+
+#: calendar/qml/incidenceeditor/ReminderDelegate.qml:52
+#, kde-format
+msgctxt "Custom reminder"
+msgid "Custom"
+msgstr "Kustom"
+
+#: calendar/qml/incidenceeditor/ReminderDelegate.qml:147
+#, kde-format
+msgid "minutes"
+msgstr "menit"
+
+#: calendar/qml/incidenceeditor/ReminderDelegate.qml:148
+#, kde-format
+msgid "hours"
+msgstr "jam"
+
+#: calendar/qml/incidenceeditor/ReminderDelegate.qml:149
+#, kde-format
+msgid "days"
+msgstr "hari"
+
+#: calendar/qml/incidenceeditor/ReminderDelegate.qml:161
+#, kde-format
+msgid "before start of event"
+msgstr "sebelum acara dimulai"
+
+#: calendar/qml/incidenceeditor/ReminderDelegate.qml:162
+#, kde-format
+msgid "after start of event"
+msgstr "setelah acara dimulai"
+
+#: calendar/qml/incidenceeditor/ReminderDelegate.qml:172
+#, kde-format
+msgid "Remove"
+msgstr "Hapus"
+
+#: calendar/qml/Location/LocationMap.qml:58
+#, kde-format
+msgid "Return to Location"
+msgstr ""
+
+#: calendar/qml/Main.qml:286
+#, fuzzy, kde-format
+#| msgctxt "@action:menu"
+#| msgid "Create"
+msgctxt "@action:button"
+msgid "Create"
+msgstr "Buat"
+
+#: calendar/qml/Main.qml:291
+#, fuzzy, kde-format
+#| msgid "New Event…"
+msgctxt "@action:button"
+msgid "New Event…"
+msgstr "Acara Baru…"
+
+#: calendar/qml/Main.qml:297
+#, fuzzy, kde-format
+#| msgid "New Task…"
+msgctxt "@action:button"
+msgid "New Task…"
+msgstr "Tugas Baru…"
+
+#: calendar/qml/Main.qml:306
+#, fuzzy, kde-format
+#| msgid "Months"
+msgctxt "@title"
+msgid "Month"
+msgstr "Bulan"
+
+#: calendar/qml/Main.qml:309
+#, kde-format
+msgctxt "@title"
+msgid "Week"
+msgstr ""
+
+#: calendar/qml/Main.qml:312
+#, fuzzy, kde-format
+#| msgid "Work"
+msgctxt "@title"
+msgid "Work Week"
+msgstr "Kerja"
+
+#: calendar/qml/Main.qml:315
+#, fuzzy, kde-format
+#| msgid "Days"
+msgctxt "@title"
+msgid "3 Days"
+msgstr "Hari"
+
+#: calendar/qml/Main.qml:318
+#, fuzzy, kde-format
+#| msgid "Days"
+msgctxt "@title"
+msgid "Day"
+msgstr "Hari"
+
+#: calendar/qml/Main.qml:321
+#, kde-format
+msgctxt "@title"
+msgid "Schedule"
+msgstr ""
+
+#: calendar/qml/Main.qml:324
+#, fuzzy, kde-format
+#| msgid "Task"
+msgctxt "@title"
+msgid "Tasks"
+msgstr "Tugas"
+
+#: calendar/qml/MainViews/BasicInternalHourlyView.qml:264
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset"
+msgstr ""
+
+#: calendar/qml/MainViews/BasicInternalHourlyView.qml:277
+#, kde-format
+msgid "All day or Multi day"
+msgstr ""
+
+#: calendar/qml/MainViews/BasicMonthListView.qml:167
+#, kde-format
+msgctxt ""
+"Represents a date format. This should be adapted to locale conventions. "
+msgid "ddd d"
+msgstr ""
+
+#: calendar/qml/MainViews/BasicMonthListView.qml:171
+#, kde-format
+msgctxt ""
+"%1 & %2 are two localised short dates indicating the start & end of a week "
+"using the format"
+msgid "%1–%2"
+msgstr ""
+
+#: calendar/qml/MainViews/BasicMonthListView.qml:184
+#, kde-format
+msgctxt ""
+"Represents a date format. This should be adapted to locale conventions. "
+msgid "dddd d"
+msgstr ""
+
+#: calendar/qml/MainViews/BasicMonthListView.qml:188
+#, kde-format
+msgctxt ""
+"%1 & %2 are two localised dates indicating the start & end of a week using "
+"the format specified above."
+msgid "From %1 to %2"
+msgstr ""
+
+#: calendar/qml/MainViews/BasicMonthListView.qml:277
+#, kde-format
+msgctxt ""
+"Short date format, indicating name of day of week and number of day of "
+"month. "
+msgid "dddd d"
+msgstr ""
+
+#: calendar/qml/MainViews/BasicMonthListView.qml:300
+#, kde-format
+msgctxt ""
+"Short date format, showing name of day of week and number of day of month. "
+msgid "ddd <b>dd</b>"
+msgstr ""
+
+#: calendar/qml/MainViews/BasicMonthListView.qml:323
+#, kde-format
+msgctxt ""
+"Short date format, showing name of day of week and emphasising the number of "
+"day of month. "
+msgid "ddd<br><b>dd</b>"
+msgstr ""
+
+#: calendar/qml/MainViews/BasicMonthListView.qml:347
+#, kde-format
+msgctxt "Date has no events or tasks set"
+msgid "Clear day."
+msgstr ""
+
+#: calendar/qml/MainViews/BasicMonthListView.qml:366
+#, kde-format
+msgid "Tap"
+msgstr ""
+
+#: calendar/qml/MainViews/BasicMonthListView.qml:366
+#, kde-format
+msgid "Click"
+msgstr ""
+
+#: calendar/qml/MainViews/BasicMonthListView.qml:367
+#, kde-format
+msgid "Nothing on the books today. %1 to add something."
+msgstr ""
+
+#: calendar/qml/MainViews/DayGridViewBackground.qml:237
+#, kde-format
+msgid "<b>Today</b>"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:50
+#, kde-format
+msgid "Previous Day"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:52
+#, kde-format
+msgid "Previous Three Days"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:54
+#, kde-format
+msgid "Previous Work Week"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:56
+#, kde-format
+msgid "Previous Week"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:66
+#, kde-format
+msgid "Next Day"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:68
+#, kde-format
+msgid "Next Three Days"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:70
+#, kde-format
+msgid "Next Work Week"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:72
+#, kde-format
+msgid "Next Week"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:80
+#, kde-format
+msgid "Now"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:118
+#, kde-format
+msgctxt "@action:inmenu open week view"
+msgid "Week"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:126
+#, fuzzy, kde-format
+#| msgid "Work"
+msgctxt "@action:inmenu open work week view"
+msgid "Work Week"
+msgstr "Kerja"
+
+#: calendar/qml/MainViews/HourlyView.qml:134
+#, kde-format
+msgctxt "@action:inmenu open 3 days view"
+msgid "3 Days"
+msgstr ""
+
+#: calendar/qml/MainViews/HourlyView.qml:141
+#, kde-format
+msgctxt "@action:inmenu open day view"
+msgid "Day"
+msgstr ""
+
+#: calendar/qml/MainViews/MonthView.qml:28
+#: calendar/qml/MainViews/ScheduleView.qml:25
+#, kde-format
+msgid "Previous Month"
+msgstr ""
+
+#: calendar/qml/MainViews/MonthView.qml:36
+#: calendar/qml/MainViews/ScheduleView.qml:32
+#, kde-format
+msgid "Next Month"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoTreeView.qml:73
+#, kde-format
+msgid "Priority %1"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoTreeView.qml:73
+#, kde-format
+msgid "No set priority"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoTreeView.qml:120
+#, kde-format
+msgid "No task sets enabled."
+msgstr ""
+
+#: calendar/qml/MainViews/TodoTreeView.qml:127
+#, kde-format
+msgid "Calendar is not enabled"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoTreeView.qml:130
+#, kde-format
+msgid "Enable"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoTreeView.qml:139
+#, kde-format
+msgid "No tasks completed"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoTreeView.qml:139
+#, kde-format
+msgid "No tasks left to complete"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoTreeView.qml:141
+#: calendar/qml/MainViews/TodoView.qml:59
+#, kde-format
+msgid "Create"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoTreeView.qml:236
+#, kde-format
+msgid " , is overdue"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoView.qml:47
+#, kde-format
+msgid "Tasks"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoView.qml:94
+#, kde-format
+msgid "Show Completed"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoView.qml:109
+#, kde-format
+msgid "Completed Tasks in %1"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoView.qml:109
+#, kde-format
+msgid "Completed Tasks"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoView.qml:157
+#, kde-format
+msgid "Create a New Task…"
+msgstr ""
+
+#: calendar/qml/MainViews/TodoView.qml:197
+#, fuzzy, kde-format
+#| msgid "All Tasks"
+msgctxt "@action:button"
+msgid "Add Task"
+msgstr "Semua Tugas"
+
+#: calendar/qml/MainViews/WeekViewHolidayRow.qml:47
+#, fuzzy, kde-format
+#| msgid "days"
+msgid "Holidays"
+msgstr "hari"
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:55
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Display Events"
+msgstr ""
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:62
+#, fuzzy, kde-format
+#| msgctxt "@action:menu"
+#| msgid "Quit Kalendar"
+msgctxt "@action:inmenu"
+msgid "Edit Calendar…"
+msgstr "Keluar dari Kalender"
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:66
+#, fuzzy, kde-format
+#| msgctxt "@action:menu"
+#| msgid "Quit Kalendar"
+msgctxt "@title"
+msgid "Edit Calendar"
+msgstr "Keluar dari Kalender"
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:75
+#, fuzzy, kde-format
+#| msgid "Calendars"
+msgctxt "@action:inmenu"
+msgid "Update Calendar"
+msgstr "Kalender"
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:82
+#, fuzzy, kde-format
+#| msgctxt "text editing menu action"
+#| msgid "Delete"
+msgctxt "@action:inmenu"
+msgid "Delete Calendar"
+msgstr "Hapus"
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:107
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Calendar source settings…"
+msgstr ""
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:114
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Update calendar source"
+msgstr ""
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:121
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete calendar source"
+msgstr ""
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:133
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show all"
+msgstr ""
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:140
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Hide all"
+msgstr ""
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:146
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Set address book colour…"
+msgctxt "@action:button"
+msgid "Set calendar color…"
+msgstr "Tetapkan warna buku alamat…"
+
+#: calendar/qml/Menus/CalendarItemMenu.qml:150
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose Calendar Color"
+msgstr "Pilih Warna Kalender"
+
+#: calendar/qml/Menus/GlobalMenuBar.qml:38 calendar/qml/Menus/MenuBar.qml:31
+#: contacts/qml/GlobalMenuBar.qml:19 contacts/qml/MenuBar.qml:17
+#: mail/qml/app/GlobalMenuBar.qml:23 mail/qml/app/MenuBar.qml:18
+#, kde-format
+msgctxt "@action:menu"
+msgid "View"
+msgstr "Tampilan"
+
+#: calendar/qml/Menus/GlobalMenuBar.qml:84
+#, kde-format
+msgctxt "@action:menu"
+msgid "Sort Tasks"
+msgstr "Urutkan Tugas"
+
+#: calendar/qml/Menus/GlobalMenuBar.qml:133 calendar/qml/Menus/MenuBar.qml:110
+#, kde-format
+msgctxt "@action:menu"
+msgid "Go"
+msgstr "Pergi"
+
+#: calendar/qml/Menus/GlobalMenuBar.qml:161 calendar/qml/Menus/MenuBar.qml:136
+#: contacts/qml/GlobalMenuBar.qml:33 contacts/qml/MenuBar.qml:29
+#: mail/qml/app/GlobalMenuBar.qml:67 mail/qml/app/MenuBar.qml:26
+#: mail/qml/FolderView.qml:42
+#, kde-format
+msgctxt "@action:menu"
+msgid "Create"
+msgstr "Buat"
+
+#: calendar/qml/Menus/GlobalMenuBar.qml:177 components/qml/SettingsMenu.qml:14
+#: contacts/qml/GlobalMenuBar.qml:49
+#, kde-format
+msgctxt "@action:menu"
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: calendar/qml/Menus/MenuBar.qml:65
+#, kde-format
+msgid "Sort Tasks"
+msgstr "Urutkan Tugas"
+
+#: calendar/qml/Settings/ConfigurationsView.qml:12
+#: calendar/qml/Settings/ViewSettingsPage.qml:15
+#, kde-format
+msgid "Appearance"
+msgstr ""
+
+#: calendar/qml/Settings/ConfigurationsView.qml:18
+#: calendar/qml/Settings/SourceSettingsPage.qml:16
+#, kde-format
+msgid "Accounts"
+msgstr ""
+
+#: calendar/qml/Settings/ConfigurationsView.qml:24
+#, kde-format
+msgid "Availability"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:15
+#, kde-format
+msgid "Configure Availability"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:18
+#, kde-format
+msgid "Availability Publishing settings"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:26
+#, kde-format
+msgid ""
+"When you publish your availability information, it enables others to "
+"consider your calendar availability when inviting you to a meeting. Only the "
+"times that are already marked as busy are disclosed, without revealing the "
+"specific reasons for your availability."
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:31
+#, kde-format
+msgid "Publish your availability information automatically"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:43
+#, kde-format
+msgid "Minimum time (in minutes) between uploads"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:56
+#, kde-format
+msgid "Number of days of availability info to publish: "
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:68
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:171
+#, fuzzy, kde-format
+#| msgid "Personal information"
+msgid "Server information"
+msgstr "Informasi pribadi"
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:72
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:175
+#, kde-format
+msgid "Server URL"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:82
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:185
+#, kde-format
+msgid "Username"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:92
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:195
+#, kde-format
+msgid "Password"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:102
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:205
+#, kde-format
+msgid "Save password"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:112
+#, kde-format
+msgid "Click here to publish availability information manually"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:123
+#, kde-format
+msgid "Email availability"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:128
+#, kde-format
+msgid "Enter email of recipient…"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:131
+#: mail/qml/MailComposer.qml:166
+#, fuzzy, kde-format
+#| msgid "Send SMS"
+msgid "Send"
+msgstr "Kirim SMS"
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:139
+#, kde-format
+msgid "Availability Retrieval settings"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:147
+#, kde-format
+msgid ""
+"By retrieving Availability information that others have published, you can "
+"take their calendar into account when inviting them to a meeting."
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:152
+#, kde-format
+msgid "Retrieve others' availability information automatically"
+msgstr ""
+
+#: calendar/qml/Settings/FreeBusySettingsPage.qml:161
+#, kde-format
+msgid "Use full email address for retrieval"
+msgstr ""
+
+#: calendar/qml/Settings/SourceSettingsPage.qml:24
+#, kde-format
+msgid "Add New Calendar Source…"
+msgstr ""
+
+#: calendar/qml/Settings/SourceSettingsPage.qml:28
+#, kde-format
+msgid "System Accounts"
+msgstr ""
+
+#: calendar/qml/Settings/SystemAccountsForm.qml:57
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Account…"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:18
+#, kde-format
+msgid "General settings"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:24
+#, kde-format
+msgid "Use popup to show incidence information"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:35
+#, kde-format
+msgid "Show holidays in calendar views"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:45
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Select Holiday Regions"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:128
+#, kde-format
+msgid "Show tasks in calendar views"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:138
+#, kde-format
+msgid "Show sub-tasks in calendar views"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:152
+#, kde-format
+msgid "Past event transparency"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:171
+#, kde-format
+msgid "Month view settings"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:202
+#, kde-format
+msgid "Month view mode"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:209
+#, kde-format
+msgid "Swipeable month grid"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:216
+#, kde-format
+msgid "Basic month grid"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:222
+#, kde-format
+msgid "Swipeable month grid requires higher system performance."
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:229
+#, kde-format
+msgid "Weekday label alignment"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:236
+#, kde-format
+msgid "Left"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:243
+#, kde-format
+msgid "Center"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:250
+#, kde-format
+msgid "Right"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:260
+#, kde-format
+msgid "Weekday label length:"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:265
+#, kde-format
+msgid "Full name (Monday)"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:272
+#, kde-format
+msgid "Abbreviated (Mon)"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:280
+#, kde-format
+msgid "Letter only (M)"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:289
+#, kde-format
+msgid "Show week numbers"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:303
+#, kde-format
+msgid "Grid border width (pixels):"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:327
+#, kde-format
+msgid "Week view settings"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:340
+#, kde-format
+msgid "Week view mode"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:347
+#, kde-format
+msgid "Swipeable week view"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:354
+#, kde-format
+msgid "Basic week view"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:360
+#, kde-format
+msgid "Swipeable week view requires higher system performance."
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:367
+#, kde-format
+msgid "Schedule View settings"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:380
+#, kde-format
+msgid "Schedule view mode"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:387
+#, kde-format
+msgid "Swipeable schedule view"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:394
+#, kde-format
+msgid "Basic schedule view"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:400
+#, kde-format
+msgid "Swipeable schedule view requires higher system performance."
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:409
+#, kde-format
+msgid "Show week headers"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:421
+#, kde-format
+msgid "Hide empty days"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:431
+#, kde-format
+msgid "Tasks View settings"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:436
+#, kde-format
+msgid "Show completed sub-tasks"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:447
+#, kde-format
+msgid "Maps"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:453
+#, kde-format
+msgid "Enable maps"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:460
+#, kde-format
+msgid "May cause crashing on some systems."
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:467
+#, kde-format
+msgid "Location marker"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:473
+#, kde-format
+msgid "Circle (shows area of location)"
+msgstr ""
+
+#: calendar/qml/Settings/ViewSettingsPage.qml:480
+#, kde-format
+msgid "Pin (shows exact location)"
+msgstr ""
+
+#: calendar/utils.cpp:20
+#, kde-format
+msgctxt "%1 is 2 or more"
+msgid "%1 days"
+msgstr "%1 hari"
+
+#: calendar/utils.cpp:22
+#, kde-format
+msgid "1 day"
+msgstr "1 hari"
+
+#: calendar/utils.cpp:24
+#, fuzzy, kde-format
+#| msgctxt "%1 is 2 or mores"
+#| msgid "%1 hours"
+msgctxt "%1 is 2 or more"
+msgid "%1 hours"
+msgstr "%1 jam"
+
+#: calendar/utils.cpp:26
+#, kde-format
+msgid "1 hour"
+msgstr "1 jam"
+
+#: calendar/utils.cpp:28
+#, kde-format
+msgid "%1 minutes"
+msgstr "%1 menit"
+
+#: calendar/utils.cpp:46
+#, kde-format
+msgid "%1 before start of event"
+msgstr "%1 sebelum acara dimulai"
+
+#: calendar/utils.cpp:48
+#, kde-format
+msgid "%1 after start of event"
+msgstr "%1 setelah acara dimulai"
+
+#: calendar/utils.cpp:50
+#, kde-format
+msgid "On event start"
+msgstr "Saat acara dimulai"
+
+#: components/abstractmerkuroapplication.cpp:30
+#, kde-format
+msgid "Manage Tags…"
+msgstr ""
+
+#: components/abstractmerkuroapplication.cpp:37
+#, kde-format
+msgid "Show Menubar"
+msgstr ""
+
+#: components/qml/EditCollectionPage.qml:28
+#, kde-format
+msgctxt "@title"
+msgid "General"
+msgstr ""
+
+#: components/qml/EditCollectionPage.qml:38
+#, fuzzy, kde-format
+#| msgid "Name"
+msgctxt "@label:textbox"
+msgid "Name"
+msgstr "Nama"
+
+#: components/qml/EditCollectionPage.qml:44
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Icon"
+msgstr ""
+
+#: components/qml/EditCollectionPage.qml:64
+#, kde-format
+msgctxt "@title"
+msgid "Statistics"
+msgstr ""
+
+#: components/qml/EditCollectionPage.qml:68
+#, kde-format
+msgctxt "@info"
+msgid "%1 entry"
+msgid_plural "%1 entries"
+msgstr[0] ""
+msgstr[1] ""
+
+#: components/qml/EditCollectionPage.qml:69
+#, fuzzy, kde-format
+#| msgid "Contacts"
+msgctxt "@label"
+msgid "Content"
+msgstr "Kontak"
+
+#: components/qml/EditCollectionPage.qml:74
+#, kde-format
+msgctxt "@label"
+msgid "Size"
+msgstr ""
+
+#: components/qml/EditCollectionPage.qml:78
+#, kde-format
+msgctxt "@title"
+msgid "Retrieval"
+msgstr ""
+
+#: components/qml/EditCollectionPage.qml:83
+#, kde-format
+msgctxt "@option:check"
+msgid "Use options from parent folder or account"
+msgstr ""
+
+#: components/qml/EditCollectionPage.qml:92
+#, kde-format
+msgctxt "@option:check"
+msgid "Synchronize when selecting this folder"
+msgstr ""
+
+#: components/qml/EditCollectionPage.qml:102
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Synchronize after"
+msgstr ""
+
+#: components/qml/EditCollectionPage.qml:107
+#, kde-format
+msgctxt "As in 'Never synchronize this account'"
+msgid "Never"
+msgstr ""
+
+#: components/qml/EditCollectionPage.qml:109
+#, fuzzy, kde-format
+#| msgid "%1 minutes"
+msgctxt "Interval for updating an account"
+msgid "%1 minute"
+msgid_plural "%1 minutes"
+msgstr[0] "%1 menit"
+msgstr[1] "%1 menit"
+
+#: components/qml/EditMenu.qml:14 components/qml/NativeEditMenu.qml:11
+#, kde-format
+msgctxt "@action:menu"
+msgid "Edit"
+msgstr "Sunting"
+
+#: components/qml/EditMenu.qml:44
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Undo Text"
+msgstr "Urungkan Teks"
+
+#: components/qml/EditMenu.qml:53
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Redo Text"
+msgstr "Ulangi Teks"
+
+#: components/qml/EditMenu.qml:65 components/qml/NativeEditMenu.qml:59
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Cut"
+msgstr "Potong"
+
+#: components/qml/EditMenu.qml:74 components/qml/NativeEditMenu.qml:69
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Copy"
+msgstr "Salin"
+
+#: components/qml/EditMenu.qml:83 components/qml/NativeEditMenu.qml:79
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Paste"
+msgstr "Tempel"
+
+#: components/qml/EditMenu.qml:92 components/qml/NativeEditMenu.qml:89
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Delete"
+msgstr "Hapus"
+
+#: components/qml/EditMenu.qml:104 components/qml/NativeEditMenu.qml:102
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Select All"
+msgstr "Pilih Semua"
+
+#: components/qml/FileMenu.qml:14 components/qml/NativeFileMenu.qml:11
+#, kde-format
+msgctxt "@action:menu"
+msgid "File"
+msgstr "Berkas"
+
+#: components/qml/FileMenu.qml:19 components/qml/NativeFileMenu.qml:16
+#, kde-format
+msgctxt "@action:menu"
+msgid "Quit Merkuro"
+msgstr ""
+
+#: components/qml/HelpMenu.qml:14 components/qml/NativeHelpMenu.qml:13
+#, kde-format
+msgctxt "@action:menu"
+msgid "Help"
+msgstr "Bantuan"
+
+#: components/qml/HelpMenu.qml:25 components/qml/NativeHelpMenu.qml:26
+#, fuzzy, kde-format
+#| msgctxt "@action:menu"
+#| msgid "Kalendar Handbook"
+msgctxt "@action:menu"
+msgid "Merkuro Handbook"
+msgstr "Buku Pengguna Kalender"
+
+#: components/qml/NativeEditMenu.qml:36
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Undo"
+msgstr "Urungkan"
+
+#: components/qml/NativeEditMenu.qml:46
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Redo"
+msgstr "Ulangi"
+
+#: components/qml/NativeWindowMenu.qml:11 components/qml/WindowMenu.qml:12
+#: mail/qml/app/GlobalMenuBar.qml:75
+#, kde-format
+msgctxt "@action:menu"
+msgid "Window"
+msgstr "Jendela"
+
+#: components/qml/NativeWindowMenu.qml:14 components/qml/WindowMenu.qml:15
+#: mail/qml/app/GlobalMenuBar.qml:78
+#, kde-format
+msgctxt "@action:menu"
+msgid "Exit Full Screen"
+msgstr "Keluar dari Layar Penuh"
+
+#: components/qml/NativeWindowMenu.qml:14 components/qml/WindowMenu.qml:15
+#: mail/qml/app/GlobalMenuBar.qml:78
+#, kde-format
+msgctxt "@action:menu"
+msgid "Enter Full Screen"
+msgstr "Masuk ke Layar Penuh"
+
+#: contacts/autotests/emailmodeltest.cpp:36 contacts/emailmodel.cpp:56
+#: contacts/qml/private/ContactPage.qml:240
+#, kde-format
+msgid "Home:"
+msgstr "Beranda:"
+
+#: contacts/certificatesmodel.cpp:84
+#, kde-format
+msgctxt "@info: shorthand for the key is revoked"
+msgid "Revoked"
+msgstr ""
+
+#: contacts/certificatesmodel.cpp:87
+#, kde-format
+msgctxt "@info: shorthand for the key is expired"
+msgid "Expired"
+msgstr ""
+
+#: contacts/certificatesmodel.cpp:90
+#, kde-format
+msgctxt "@info: shorthand for the key is disabled"
+msgid "Disabled"
+msgstr ""
+
+#: contacts/certificatesmodel.cpp:93
+#, kde-format
+msgctxt "@info: shorthand for the key is invalid"
+msgid "Invalid"
+msgstr ""
+
+#: contacts/certificatesmodel.cpp:96
+#, kde-format
+msgctxt "@info: shorthand for the key is valid"
+msgid "Valid"
+msgstr ""
+
+#: contacts/contactactions.cpp:153
+#, fuzzy, kde-format
+#| msgctxt "NAME OF TRANSLATORS"
+#| msgid "Your names"
+msgctxt "Placeholder when no name is set"
+msgid "No name"
+msgstr "Linerly"
+
+#: contacts/contactactions.cpp:159
+#, kde-format
+msgid "Invalid item"
+msgstr ""
+
+#: contacts/contactapplication.cpp:17 contacts/contactapplication.cpp:19
+#, kde-format
+msgid "Contact"
+msgstr ""
+
+#: contacts/contactapplication.cpp:38
+#, kde-format
+msgid "New Contact…"
+msgstr ""
+
+#: contacts/contactapplication.cpp:45
+#, kde-format
+msgid "Refresh All Address Books"
+msgstr "Muat Ulang Semua Buku Alamat"
+
+#: contacts/contactapplication.cpp:55
+#, kde-format
+msgid "New Contact Group…"
+msgstr ""
+
+#: contacts/contactapplication.cpp:59
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Edit contact…"
+msgctxt "@action"
+msgid "Edit contact…"
+msgstr "Sunting kontak…"
+
+#: contacts/contactapplication.cpp:62
+#, fuzzy, kde-format
+#| msgid "Delete contact"
+msgctxt "@action"
+msgid "Delete contact"
+msgstr "Hapus kontak"
+
+#: contacts/contactapplication.cpp:65 mail/mailapplication.cpp:60
+#, fuzzy, kde-format
+#| msgid "Messaging"
+msgctxt "@action"
+msgid "Move to…"
+msgstr "Perpesanan"
+
+#: contacts/contactapplication.cpp:68 mail/mailapplication.cpp:63
+#, kde-format
+msgctxt "@action"
+msgid "Copy to…"
+msgstr ""
+
+#: contacts/contactgroupeditor.cpp:231
+#, kde-format
+msgid "No address book selected"
+msgstr "Tidak ada buku alamat yang dipilih"
+
+#: contacts/contactgroupmodel.cpp:185
+#, kde-format
+msgid "The member with name <b>%1</b> is missing an email address"
+msgstr "Anggota dengan nama <b>%1</b> tidak memiliki alamat surel"
+
+#: contacts/contactgroupmodel.cpp:228
+#, kde-format
+msgid "Contact does not exist any more"
+msgstr "Kontak sudah tidak ada"
+
+#: contacts/contactgroupmodel.cpp:348
+#, kde-format
+msgctxt "contact's name"
+msgid "Name"
+msgstr "Nama"
+
+#: contacts/contactgroupmodel.cpp:350
+#, kde-format
+msgctxt "contact's email address"
+msgid "EMail"
+msgstr "Surel"
+
+#: contacts/contactmanager.cpp:197
+#, kde-format
+msgctxt "@title:window"
+msgid "Properties of Address Book %1"
+msgstr "Properti Buku Alamat %1"
+
+#: contacts/emailmodel.cpp:50
+#, kde-format
+msgid "Both:"
+msgstr "Keduanya:"
+
+#: contacts/emailmodel.cpp:53
+#, kde-format
+msgid "Work:"
+msgstr "Kerja:"
+
+#: contacts/emailmodel.cpp:58
+#, kde-format
+msgid "Other:"
+msgstr "Lainnya:"
+
+#: contacts/main.cpp:51
+#, fuzzy, kde-format
+#| msgid "Contacts"
+msgctxt "@title"
+msgid "Merkuro Contact"
+msgstr "Kontak"
+
+#: contacts/main.cpp:54
+#, fuzzy, kde-format
+#| msgid "Address Book:"
+msgid "Address Book Application"
+msgstr "Buku Alamat:"
+
+#: contacts/qml/ContactChooserPage.qml:35
+#, kde-format
+msgid "Done"
+msgstr "Selesai"
+
+#: contacts/qml/ContactChooserPage.qml:88
+#, kde-format
+msgid "Select Email Address"
+msgstr "Pilih Alamat Surel"
+
+#: contacts/qml/ContactListItem.qml:39
+#, fuzzy, kde-format
+#| msgid "Name"
+msgctxt "@info:placeholder"
+msgid "No Name"
+msgstr "Nama"
+
+#: contacts/qml/ContactView.qml:23 contacts/qml/private/ContactsPage.qml:19
+#: contacts/qml/Sidebar.qml:123 launcher/Main.qml:53
+#, kde-format
+msgid "Contacts"
+msgstr "Kontak"
+
+#: contacts/qml/ContactView.qml:27
+#, fuzzy, kde-format
+#| msgctxt "@action:menu"
+#| msgid "Create"
+msgctxt "@action:inmenu"
+msgid "Create"
+msgstr "Buat"
+
+#: contacts/qml/ContactView.qml:30
+#, fuzzy, kde-format
+#| msgid "Contacts"
+msgctxt "@action:inmenu"
+msgid "New Contact"
+msgstr "Kontak"
+
+#: contacts/qml/ContactView.qml:37
+#, fuzzy, kde-format
+#| msgid "Contact group name"
+msgctxt "@action:inmenu"
+msgid "New Contact Group"
+msgstr "Nama grup kontak"
+
+#: contacts/qml/ContactView.qml:85
+#, kde-format
+msgctxt "Number of selected contacts"
+msgid "%1 selected"
+msgid_plural "%1 selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contacts/qml/ContactView.qml:117 mail/qml/FolderView.qml:144
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Move Selection To:"
+msgstr ""
+
+#: contacts/qml/ContactView.qml:134 mail/qml/FolderView.qml:161
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Copy Selection To:"
+msgstr ""
+
+#: contacts/qml/ContactView.qml:205 contacts/qml/private/ContactPage.qml:62
+#: contacts/qml/private/ContactsPage.qml:48
+#, fuzzy, kde-format
+#| msgid "Name"
+msgctxt "Placeholder"
+msgid "No Name"
+msgstr "Nama"
+
+#: contacts/qml/ContactView.qml:244 contacts/qml/private/ContactsPage.qml:57
+#, kde-format
+msgid "No contacts"
+msgstr "Tidak ada kontak"
+
+#: contacts/qml/private/AddressBookMenu.qml:24
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Edit address book…"
+msgstr "Sunting buku alamat…"
+
+#: contacts/qml/private/AddressBookMenu.qml:29
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Update address book"
+msgstr "Perbarui buku alamat"
+
+#: contacts/qml/private/AddressBookMenu.qml:34
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete address book"
+msgstr "Hapus buku alamat"
+
+#: contacts/qml/private/AddressBookMenu.qml:42
+#, fuzzy, kde-format
+#| msgctxt "@action:inmenu"
+#| msgid "Set address book colour…"
+msgctxt "@action:inmenu"
+msgid "Set address book color…"
+msgstr "Tetapkan warna buku alamat…"
+
+#: contacts/qml/private/AddressBookMenu.qml:54
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Address book source settings…"
+msgstr "Pengaturan sumber buku alamat…"
+
+#: contacts/qml/private/AddressBookMenu.qml:60
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Update address book source"
+msgstr "Perbarui sumber buku alamat"
+
+#: contacts/qml/private/AddressBookMenu.qml:66
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete address source"
+msgstr "Hapus sumber buku alamat"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:29
+#, kde-format
+msgid "Address book:"
+msgstr "Buku alamat:"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:51
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:58
+#, kde-format
+msgid "Name"
+msgstr "Nama"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:62
+#, kde-format
+msgid "Contact name"
+msgstr "Nama kontak"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:68
+#, kde-format
+msgid "Advanced"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:81
+#, kde-format
+msgid "Honorific prefix"
+msgstr "Awalan kehormatan"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:84
+#, fuzzy, kde-format
+#| msgid "Mr."
+msgid "Dr."
+msgstr "Tn."
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:84
+#, kde-format
+msgid "Miss"
+msgstr "Nona"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:84
+#, kde-format
+msgid "Mr."
+msgstr "Tn."
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:84
+#, kde-format
+msgid "Mrs."
+msgstr "Ibu"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:84
+#, kde-format
+msgid "Ms."
+msgstr "Nn."
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:84
+#, kde-format
+msgid "Prof."
+msgstr "Prof."
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:93
+#, kde-format
+msgid "Given name"
+msgstr "Nama yang diberikan"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:96
+#, kde-format
+msgid "First name or chosen name"
+msgstr "Nama pertama atau nama yang dipilih"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:102
+#, kde-format
+msgid "Additional name"
+msgstr "Nama tambahan"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:105
+#, kde-format
+msgid "Middle name or other name"
+msgstr "Nama tambahan atau nama lainnya"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:111
+#, kde-format
+msgid "Family name:"
+msgstr "Nama keluarga:"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:114
+#, kde-format
+msgid "Surname or last name"
+msgstr "Nama keluarga atau nama belakang"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:120
+#, kde-format
+msgid "Honorific suffix"
+msgstr "Akhiran kehormatan"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:124
+#, fuzzy, kde-format
+#| msgid "II"
+msgid "I"
+msgstr "II"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:124
+#, kde-format
+msgid "II"
+msgstr "II"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:124
+#, kde-format
+msgid "III"
+msgstr "III"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:124
+#, kde-format
+msgid "Jr."
+msgstr "Jr."
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:124
+#, kde-format
+msgid "Sr."
+msgstr "Sdr."
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:131
+#, kde-format
+msgid "Nickname"
+msgstr "Nama panggilan"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:134
+#, kde-format
+msgid "Alternative name"
+msgstr "Nama alternatif"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:142
+#, kde-format
+msgid "Blog Feed"
+msgstr "Umpan Blog"
+
+#: contacts/qml/private/contact_editor/AddressBookEditorCard.qml:145
+#, kde-format
+msgid "https://planet.kde.org/"
+msgstr "https://planet.kde.org/"
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:22
+#, fuzzy, kde-format
+#| msgid "Organization:"
+msgid "Organization"
+msgstr "Organisasi:"
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:25
+#, kde-format
+msgctxt "Placeholder value for name of Organization"
+msgid "KDE"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:32
+#, fuzzy, kde-format
+#| msgid "Profession:"
+msgid "Profession"
+msgstr "Pekerjaan:"
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:35
+#, kde-format
+msgctxt "Placeholder value for name of Profession"
+msgid "Software Developer"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:42
+#, fuzzy, kde-format
+#| msgid "Title:"
+msgid "Title"
+msgstr "Gelar:"
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:45
+#, kde-format
+msgctxt "Placeholder value for Title"
+msgid "SDE-1"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:52
+#, fuzzy, kde-format
+#| msgid "Department:"
+msgid "Department"
+msgstr "Departemen:"
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:55
+#, kde-format
+msgctxt "Placeholder value for name of Department"
+msgid "Merkuro-Team"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:62
+#, fuzzy, kde-format
+#| msgid "Office:"
+msgid "Office"
+msgstr "Kantor:"
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:65
+#, kde-format
+msgctxt "Placeholder value for Office"
+msgid "Tech Wing, 4th Floor"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:72
+#, fuzzy, kde-format
+#| msgid "Manager's name:"
+msgid "Manager's Name"
+msgstr "Nama pengelola:"
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:75
+#, kde-format
+msgctxt "Placeholder value for Manager's Name"
+msgid "Bob"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:82
+#, fuzzy, kde-format
+#| msgid "Assistants's name:"
+msgid "Assistant's Name"
+msgstr "Nama asisten:"
+
+#: contacts/qml/private/contact_editor/BusinessEditorCard.qml:85
+#, kde-format
+msgctxt "Placeholder value for Assistants's Name"
+msgid "Jill"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:60
+#, kde-format
+msgid "Add Contact"
+msgstr "Tambahkan Kontak"
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:62
+#, kde-format
+msgid "Edit Contact"
+msgstr "Sunting Kontak"
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:103
+#, fuzzy, kde-format
+#| msgid "Personal information"
+msgid "Personal Information"
+msgstr "Informasi pribadi"
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:111
+#: contacts/qml/private/ContactPage.qml:284
+#, kde-format
+msgid "Business Information"
+msgstr "Informasi Bisnis"
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:119
+#, kde-format
+msgid "Phone"
+msgstr "Ponsel"
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:128
+#, kde-format
+msgid "E-mail"
+msgstr "Surel"
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:137
+#, kde-format
+msgid "Instant Messenger"
+msgstr "Perpesanan Instan"
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:176
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:191
+#, kde-format
+msgid "Warning"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:186
+#, kde-format
+msgid "This contact was changed elsewhere during editing."
+msgstr ""
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:191
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:206
+#, kde-format
+msgid "Which changes should be kept?"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:204
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:219
+#, kde-format
+msgid "Current changes"
+msgstr "Perubahan saat ini"
+
+#: contacts/qml/private/contact_editor/ContactEditorPage.qml:209
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:224
+#, kde-format
+msgid "External changes"
+msgstr "Perubahan eksternal"
+
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:30
+#, fuzzy, kde-format
+#| msgid "Edit"
+msgid "Edit %1"
+msgstr "Sunting"
+
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:30
+#, fuzzy, kde-format
+#| msgid "Contact group name"
+msgid "Create Contact Group"
+msgstr "Nama grup kontak"
+
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:63
+#, kde-format
+msgid "Address Book:"
+msgstr "Buku Alamat:"
+
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:84
+#, kde-format
+msgid "Contact group name"
+msgstr "Nama grup kontak"
+
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:89
+#, kde-format
+msgid "Members"
+msgstr "Anggota"
+
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:166
+#, kde-format
+msgid "Only contacts with an email address can be added to a contact group"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/ContactGroupEditorPage.qml:201
+#, kde-format
+msgid "This contact group was changed elsewhere during editing."
+msgstr ""
+
+#: contacts/qml/private/contact_editor/EmailEditorCard.qml:33
+#: contacts/qml/private/contact_editor/EmailEditorCard.qml:75
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:34
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:82
+#, kde-format
+msgid "Home"
+msgstr "Rumah"
+
+#: contacts/qml/private/contact_editor/EmailEditorCard.qml:34
+#: contacts/qml/private/contact_editor/EmailEditorCard.qml:76
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:35
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:83
+#, kde-format
+msgid "Work"
+msgstr "Kerja"
+
+#: contacts/qml/private/contact_editor/EmailEditorCard.qml:35
+#, kde-format
+msgid "Other"
+msgstr "Lainnya"
+
+#: contacts/qml/private/contact_editor/EmailEditorCard.qml:56
+#, kde-format
+msgid "Remove email"
+msgstr "Hapus surel"
+
+#: contacts/qml/private/contact_editor/EmailEditorCard.qml:77
+#, kde-format
+msgid "Both"
+msgstr "Keduanya"
+
+#: contacts/qml/private/contact_editor/EmailEditorCard.qml:78
+#, kde-format
+msgid "Other…"
+msgstr "Lainnya…"
+
+#: contacts/qml/private/contact_editor/EmailEditorCard.qml:87
+#, kde-format
+msgid "user@example.org"
+msgstr "pengguna@contoh.org"
+
+#: contacts/qml/private/contact_editor/EmailEditorCard.qml:96
+#, kde-format
+msgid "Add email"
+msgstr "Tambahkan surel"
+
+#: contacts/qml/private/contact_editor/InstantMessengerEditorCard.qml:63
+#, fuzzy, kde-format
+#| msgid "protocol:person@example.com"
+msgid "@person:example.com"
+msgstr "protokol:orang@contoh.co.id"
+
+#: contacts/qml/private/contact_editor/PersonalInfoEditorCard.qml:16
+#, fuzzy, kde-format
+#| msgid "Partner's name:"
+msgctxt "@label"
+msgid "Partner's name"
+msgstr "Nama pasangan:"
+
+#: contacts/qml/private/contact_editor/PersonalInfoEditorCard.qml:25
+#, fuzzy, kde-format
+#| msgid "Anniversary:"
+msgctxt "@label"
+msgid "Anniversary"
+msgstr "Tanggal hari jadi:"
+
+#: contacts/qml/private/contact_editor/PersonalInfoEditorCard.qml:35
+#, fuzzy, kde-format
+#| msgid "Birthday:"
+msgctxt "@label"
+msgid "Birthday"
+msgstr "Tanggal ulang tahun:"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:36
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:84
+#, kde-format
+msgid "Messaging"
+msgstr "Perpesanan"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:37
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:85
+#, kde-format
+msgid "Voice"
+msgstr "Suara"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:38
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:86
+#, kde-format
+msgid "Fax"
+msgstr "Faks"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:39
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:87
+#, kde-format
+msgid "Cell"
+msgstr "Seluler"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:40
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:88
+#, kde-format
+msgid "Video"
+msgstr "Video"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:41
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:89
+#, kde-format
+msgid "Mailbox"
+msgstr "Kotak surat"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:42
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:90
+#, kde-format
+msgid "Modem"
+msgstr "Modem"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:43
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:91
+#, kde-format
+msgid "Car"
+msgstr "Mobil"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:44
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:92
+#, kde-format
+msgid "ISDN"
+msgstr "ISDN"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:45
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:93
+#, kde-format
+msgid "PCS"
+msgstr "PCS"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:46
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:94
+#, kde-format
+msgid "Pager"
+msgstr "Pager"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:47
+#, kde-format
+msgid "Undefined"
+msgstr "Tidak ditentukan"
+
+#: contacts/qml/private/contact_editor/PhoneEditorCard.qml:106
+#, kde-format
+msgid "+33 7 55 23 68 67"
+msgstr "+33 7 55 23 68 67"
+
+#: contacts/qml/private/contact_editor/PhotoEditor.qml:28
+#, fuzzy, kde-format
+#| msgctxt "text editing menu action"
+#| msgid "Select All"
+msgid "Select a file"
+msgstr "Pilih Semua"
+
+#: contacts/qml/private/contact_editor/PhotoEditor.qml:29
+#, kde-format
+msgid "Images files (*.png *.jpeg *.jpg)"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/PhotoEditor.qml:43
+#, kde-format
+msgid "Photo"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/PhotoEditor.qml:86
+#, kde-format
+msgid "Add Profile Picture"
+msgstr ""
+
+#: contacts/qml/private/contact_editor/PhotoEditor.qml:86
+#, kde-format
+msgid "Update Profile Picture"
+msgstr ""
+
+#: contacts/qml/private/ContactGroupPage.qml:33
+#, fuzzy, kde-format
+#| msgid "Edit"
+msgctxt "@action:button"
+msgid "Edit"
+msgstr "Sunting"
+
+#: contacts/qml/private/ContactPage.qml:36
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Edit"
+msgstr "Sunting"
+
+#: contacts/qml/private/ContactPage.qml:43
+#, fuzzy, kde-format
+#| msgid "Cancel"
+msgctxt "@action:inmenu"
+msgid "Cancel"
+msgstr "Batal"
+
+#: contacts/qml/private/ContactPage.qml:65
+#, kde-format
+msgid "Call"
+msgstr "Panggil"
+
+#: contacts/qml/private/ContactPage.qml:76
+#, kde-format
+msgid "Select number to call"
+msgstr "Pilih nomor untuk dipanggil"
+
+#: contacts/qml/private/ContactPage.qml:84
+#, kde-format
+msgid "Send SMS"
+msgstr "Kirim SMS"
+
+#: contacts/qml/private/ContactPage.qml:95
+#, kde-format
+msgid "Select number to send message to"
+msgstr "Pilih nomor yang akan dikirim pesan"
+
+#: contacts/qml/private/ContactPage.qml:103
+#, kde-format
+msgid "Send email"
+msgstr "Kirim surel"
+
+#: contacts/qml/private/ContactPage.qml:109
+#, kde-format
+msgid "Show QR Code"
+msgstr "Tampilkan Kode QR"
+
+#: contacts/qml/private/ContactPage.qml:125
+#, kde-format
+msgid "Contact information"
+msgstr "Informasi kontak"
+
+#: contacts/qml/private/ContactPage.qml:138
+#, kde-format
+msgid "Nickname:"
+msgstr "Nama panggilan:"
+
+#: contacts/qml/private/ContactPage.qml:144
+#, kde-format
+msgid "Blog Feed:"
+msgstr "Umpan Blog:"
+
+#: contacts/qml/private/ContactPage.qml:151
+#, kde-format
+msgid "Personal information"
+msgstr "Informasi pribadi"
+
+#: contacts/qml/private/ContactPage.qml:161
+#, kde-format
+msgid "Birthday:"
+msgstr "Tanggal ulang tahun:"
+
+#: contacts/qml/private/ContactPage.qml:179
+#, kde-format
+msgid "Anniversary:"
+msgstr "Tanggal hari jadi:"
+
+#: contacts/qml/private/ContactPage.qml:186
+#, kde-format
+msgid "Partner's name:"
+msgstr "Nama pasangan:"
+
+#: contacts/qml/private/ContactPage.qml:191
+#, kde-format
+msgid "Phone Number"
+msgid_plural "Phone Numbers"
+msgstr[0] "Nomor Telepon"
+msgstr[1] "Nomor Telepon"
+
+#: contacts/qml/private/ContactPage.qml:212
+#, kde-format
+msgctxt "Label for a phone number type"
+msgid "%1:"
+msgstr "%1:"
+
+#: contacts/qml/private/ContactPage.qml:216
+#, kde-format
+msgid "Phone number copied to clipboard"
+msgstr ""
+
+#: contacts/qml/private/ContactPage.qml:223
+#, kde-format
+msgid "Address"
+msgid_plural "Addresses"
+msgstr[0] "Alamat"
+msgstr[1] "Alamat"
+
+#: contacts/qml/private/ContactPage.qml:240
+#, kde-format
+msgctxt "%1 is the type of the address, e.g. home, work, ..."
+msgid "%1:"
+msgstr "%1:"
+
+#: contacts/qml/private/ContactPage.qml:247
+#, kde-format
+msgid "Instant Messaging"
+msgstr "Perpesanan Instan"
+
+#: contacts/qml/private/ContactPage.qml:268
+#, kde-format
+msgctxt "Label for a messaging protocol"
+msgid "%1:"
+msgstr "%1:"
+
+#: contacts/qml/private/ContactPage.qml:277
+#, kde-format
+msgid "Instant Messaging ID copied to clipboard"
+msgstr ""
+
+#: contacts/qml/private/ContactPage.qml:303
+#, kde-format
+msgid "Organization:"
+msgstr "Organisasi:"
+
+#: contacts/qml/private/ContactPage.qml:310
+#, kde-format
+msgid "Profession:"
+msgstr "Pekerjaan:"
+
+#: contacts/qml/private/ContactPage.qml:317
+#, kde-format
+msgid "Title:"
+msgstr "Gelar:"
+
+#: contacts/qml/private/ContactPage.qml:324
+#, kde-format
+msgid "Department:"
+msgstr "Departemen:"
+
+#: contacts/qml/private/ContactPage.qml:331
+#, kde-format
+msgid "Office:"
+msgstr "Kantor:"
+
+#: contacts/qml/private/ContactPage.qml:338
+#, kde-format
+msgid "Manager's name:"
+msgstr "Nama pengelola:"
+
+#: contacts/qml/private/ContactPage.qml:345
+#, fuzzy, kde-format
+#| msgid "Assistants's name:"
+msgid "Assistant's name:"
+msgstr "Nama asisten:"
+
+#: contacts/qml/private/ContactPage.qml:351
+#, kde-format
+msgid "Email Address"
+msgid_plural "Email Addresses"
+msgstr[0] "Alamat Surel"
+msgstr[1] "Alamat Surel"
+
+#: contacts/qml/private/ContactPage.qml:373
+#, kde-format
+msgctxt "@title:group"
+msgid "Cryptographic Certificates"
+msgstr ""
+
+#: contacts/qml/private/DeleteContactDialog.qml:20
+#, kde-format
+msgctxt "@title:dialog"
+msgid "Confirm Contact Deletion"
+msgstr ""
+
+#: contacts/qml/private/DeleteContactDialog.qml:26
+#, fuzzy, kde-format
+#| msgid "Delete contact"
+msgctxt "@action:button"
+msgid "Delete contact"
+msgid_plural "Delete contacts"
+msgstr[0] "Hapus kontak"
+msgstr[1] "Hapus kontak"
+
+#: contacts/qml/private/DeleteContactDialog.qml:32
+#, kde-format
+msgctxt "@info"
+msgid "Do you really want to delete your contact:"
+msgid_plural "Do you really want to delete your contacts:"
+msgstr[0] ""
+msgstr[1] ""
+
+#: contacts/qml/private/DeleteContactDialog.qml:38
+#, fuzzy, kde-format
+#| msgid "You won't be able to revert this action"
+msgid "You won't be able to revert this action."
+msgstr "Anda tidak akan dapat mengurungkan tindakan ini"
+
+#: contacts/qml/private/QrCodePage.qml:15
+#, kde-format
+msgid "QR Code"
+msgstr "Kode QR"
+
+#: contacts/qml/private/QrCodePage.qml:27
+#, kde-format
+msgid "Creating QR code failed"
+msgstr "Gagal membuat kode QR"
+
+#: contacts/qml/Settings.qml:12
+#, fuzzy, kde-format
+#| msgctxt "@action:menu"
+#| msgid "Settings"
+msgctxt "@title:window"
+msgid "Settings"
+msgstr "Pengaturan"
+
+#: contacts/qml/Settings.qml:15
+#, kde-format
+msgid "Contact Books"
+msgstr ""
+
+#: contacts/qml/Settings.qml:20
+#, kde-format
+msgid "Add New Address Book Source…"
+msgstr ""
+
+#: launcher/main.cpp:48
+#, fuzzy, kde-format
+#| msgid "Calendars"
+msgctxt "@title"
+msgid "Merkuro Launcher"
+msgstr "Kalender"
+
+#: launcher/main.cpp:50
+#, fuzzy, kde-format
+#| msgid "Calendars"
+msgid "merkuro Launcher"
+msgstr "Kalender"
+
+#: launcher/main.cpp:52
+#, kde-format
+msgid "© 2024"
+msgstr ""
+
+#: launcher/main.cpp:54
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Linerly"
+
+#: launcher/main.cpp:54
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "linerly@protonmail.com"
+
+#: launcher/Main.qml:58
+#, kde-format
+msgid "Quit"
+msgstr ""
+
+#: mail/abstractmailmodel.cpp:24
+#, kde-format
+msgctxt "displayed as subject when the subject of a mail is empty"
+msgid "No Subject"
+msgstr ""
+
+#: mail/abstractmailmodel.cpp:25
+#, kde-format
+msgctxt "displayed when a mail has unknown sender, receiver or date"
+msgid "Unknown"
+msgstr ""
+
+#: mail/contactimageprovider.cpp:152
+#, kde-format
+msgid "Image request has been cancelled"
+msgstr ""
+
+#: mail/identity/identitykeylistmodel.cpp:33
+#, kde-format
+msgid "No key"
+msgstr ""
+
+#: mail/mailapplication.cpp:26
+#, kde-format
+msgid "New Mail…"
+msgstr ""
+
+#: mail/mailapplication.cpp:33
+#, fuzzy, kde-format
+#| msgid "Calendars"
+msgid "Check Mail"
+msgstr "Kalender"
+
+#: mail/mailapplication.cpp:39
+#, kde-format
+msgctxt "@action"
+msgid "Mark as Read"
+msgstr ""
+
+#: mail/mailapplication.cpp:44
+#, kde-format
+msgctxt "@action"
+msgid "Mark as Unread"
+msgstr ""
+
+#: mail/mailapplication.cpp:50
+#, kde-format
+msgctxt "@action"
+msgid "Mark as Important"
+msgstr ""
+
+#: mail/mailapplication.cpp:53 mail/qml/actions/DeleteMailAction.qml:20
+#: mail/qml/ConversationViewer.qml:29
+#, kde-format
+msgctxt "@action"
+msgid "Move to Trash"
+msgstr ""
+
+#: mail/mailapplication.cpp:57
+#, kde-format
+msgctxt "@action"
+msgid "Save as…"
+msgstr ""
+
+#: mail/mailclient.cpp:52 mail/mailclient.cpp:80
+#, kde-format
+msgid "There are no recipients to e-mail"
+msgstr ""
+
+#: mail/mailclient.cpp:97
+#, kde-format
+msgid "Error creating transport"
+msgstr ""
+
+#: mail/mailclient.cpp:143
+#, kde-format
+msgctxt "Separator between identity name and email address"
+msgid " - "
+msgstr ""
+
+#: mail/mailclient.cpp:193
+#, kde-format
+msgid "Error loading transport"
+msgstr ""
+
+#: mail/mailclient.cpp:210
+#, kde-format
+msgid "Error queuing message in outbox: %1"
+msgstr ""
+
+#: mail/mailkernel.cpp:185
+#, kde-format
+msgid ""
+"Resource %1 is broken.\n"
+"%2"
+msgstr ""
+
+#: mail/main.cpp:53
+#, fuzzy, kde-format
+#| msgid "Calendars"
+msgctxt "@title"
+msgid "Merkuro Mail"
+msgstr "Kalender"
+
+#: mail/main.cpp:56
+#, kde-format
+msgid "Email Client"
+msgstr ""
+
+#: mail/qml/actions/DeleteFolderAction.qml:19
+#: mail/qml/actions/DeleteFolderAction.qml:24
+#: mail/qml/actions/MailItemMenu.qml:30
+#, fuzzy, kde-format
+#| msgctxt "text editing menu action"
+#| msgid "Delete"
+msgid "Delete Folder"
+msgstr "Hapus"
+
+#: mail/qml/actions/DeleteFolderAction.qml:39
+#, kde-format
+msgid ""
+"Are you sure you want to delete the folder %1, discarding its contents? <br /"
+"> <b>Beware</b> that discarded messages are not saved into your Trash folder "
+"and are permanently deleted."
+msgstr ""
+
+#: mail/qml/actions/DeleteMailAction.qml:29
+#, fuzzy, kde-format
+#| msgctxt "text editing menu action"
+#| msgid "Delete"
+msgctxt "@title:dialog"
+msgid "Delete Email"
+msgstr "Hapus"
+
+#: mail/qml/actions/DeleteMailAction.qml:43
+#, fuzzy, kde-format
+#| msgctxt "text editing menu action"
+#| msgid "Delete"
+msgctxt "@action:button"
+msgid "Delete Email"
+msgstr "Hapus"
+
+#: mail/qml/actions/DeleteMailAction.qml:48
+#, kde-format
+msgid ""
+"Are you sure you want to delete the email \"%1\", discarding its contents? "
+"<br /> <b>Beware</b> that discarded messages are not saved into your Trash "
+"folder and are permanently deleted."
+msgstr ""
+
+#: mail/qml/actions/MailItemMenu.qml:23
+#, kde-format
+msgid "Add Folder"
+msgstr ""
+
+#: mail/qml/actions/MailItemMenu.qml:39
+#, fuzzy, kde-format
+#| msgctxt "@action:menu"
+#| msgid "Quit Kalendar"
+msgctxt "@action:inmenu"
+msgid "Edit Folder…"
+msgstr "Keluar dari Kalender"
+
+#: mail/qml/actions/MailItemMenu.qml:43
+#, fuzzy, kde-format
+#| msgctxt "text editing menu action"
+#| msgid "Delete"
+msgctxt "@title"
+msgid "Edit Folder"
+msgstr "Hapus"
+
+#: mail/qml/actions/MailItemMenu.qml:54
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Restart Account"
+msgstr ""
+
+#: mail/qml/actions/MailItemMenu.qml:60
+#, fuzzy, kde-format
+#| msgctxt "@action:menu"
+#| msgid "Settings"
+msgctxt "@action:inmenu"
+msgid "Account Settings"
+msgstr "Pengaturan"
+
+#: mail/qml/actions/NewFolderAction.qml:17
+#, kde-format
+msgid "New Folder"
+msgstr ""
+
+#: mail/qml/actions/NewFolderAction.qml:22
+#, fuzzy, kde-format
+#| msgctxt "@action:menu"
+#| msgid "Create"
+msgid "Create Folder"
+msgstr "Buat"
+
+#: mail/qml/actions/NewFolderAction.qml:38
+#, kde-format
+msgid "Folder Name…"
+msgstr ""
+
+#: mail/qml/desktopactions/OpenMbox.qml:15
+#, fuzzy, kde-format
+#| msgctxt "@action:menu"
+#| msgid "File"
+msgid "Open File"
+msgstr "Berkas"
+
+#: mail/qml/desktopactions/OpenMbox.qml:21
+#, kde-format
+msgid "Choose file"
+msgstr ""
+
+#: mail/qml/FolderView.qml:23
+#, kde-format
+msgctxt "@title"
+msgid "Search: %1"
+msgstr ""
+
+#: mail/qml/FolderView.qml:80
+#, kde-format
+msgctxt "Number of selected emails"
+msgid "%1 selected"
+msgid_plural "%1 selected"
+msgstr[0] ""
+msgstr[1] ""
+
+#: mail/qml/FolderView.qml:126
+#, fuzzy, kde-format
+#| msgid "Calendars"
+msgid "Save Message - Merkuro Mail"
+msgstr "Kalender"
+
+#: mail/qml/FolderView.qml:127
+#, kde-format
+msgid "Email messages (*.mbox)"
+msgstr ""
+
+#: mail/qml/FolderView.qml:178
+#, fuzzy, kde-format
+#| msgid "Messaging"
+msgctxt "@action:menu"
+msgid "Mark Message"
+msgstr "Perpesanan"
+
+#: mail/qml/FolderView.qml:219
+#, kde-format
+msgid "No mailbox selected"
+msgstr ""
+
+#: mail/qml/FolderView.qml:220
+#, kde-format
+msgid "Select a mailbox from the sidebar."
+msgstr ""
+
+#: mail/qml/FolderView.qml:227
+#, kde-format
+msgid "Mailbox is empty"
+msgstr ""
+
+#: mail/qml/mailboxselector/MailBoxListPage.qml:11
+#, kde-format
+msgid "Mailboxes"
+msgstr ""
+
+#: mail/qml/MailComposer.qml:17
+#, fuzzy, kde-format
+#| msgid "Messaging"
+msgctxt "@title:window"
+msgid "New Message"
+msgstr "Perpesanan"
+
+#: mail/qml/MailComposer.qml:32
+#, kde-format
+msgid "From:"
+msgstr ""
+
+#: mail/qml/MailComposer.qml:43
+#, kde-format
+msgid "Identity:"
+msgstr ""
+
+#: mail/qml/MailComposer.qml:71
+#, kde-format
+msgid "To:"
+msgstr ""
+
+#: mail/qml/MailComposer.qml:72
+#, kde-format
+msgid "CC:"
+msgstr ""
+
+#: mail/qml/MailComposer.qml:73
+#, kde-format
+msgid "BCC:"
+msgstr ""
+
+#: mail/qml/MailComposer.qml:74
+#, kde-format
+msgid "Reply-To:"
+msgstr ""
+
+#: mail/qml/MailComposer.qml:94
+#, kde-format
+msgid "Subject:"
+msgstr ""
+
+#: mail/qml/MailComposer.qml:152
+#, fuzzy, kde-format
+#| msgid "Add Contact"
+msgctxt "@action:button"
+msgid "Attach Document"
+msgstr "Tambahkan Kontak"
+
+#: mail/qml/mailpartview/ICalPart.qml:28
+#, kde-format
+msgid "This mail contains an invitation"
+msgstr ""
+
+#: mail/settings/AccountSettingsPage.qml:18
+#, fuzzy, kde-format
+#| msgid "Add Contact"
+msgctxt "@action:group"
+msgid "Identities"
+msgstr "Tambahkan Kontak"
+
+#: mail/settings/AccountSettingsPage.qml:26
+#, kde-format
+msgctxt ""
+"@title:group Title for the list of receiving accounts which are imap or pop3 "
+"email accounts"
+msgid "Receiving Accounts"
+msgstr ""
+
+#: mail/settings/AccountSettingsPage.qml:30
+#, kde-format
+msgid "Mail Account Configuration"
+msgstr ""
+
+#: mail/settings/Settings.qml:12
+#, kde-format
+msgctxt "@title"
+msgid "Accounts"
+msgstr ""
+
+#~ msgid "Add Recurrence Exception"
+#~ msgstr "Tambahkan Pengecualian Pengulangan"
+
+#~ msgid "Remove filtering tag"
+#~ msgstr "Hapus tag penyaringan"
+
+#~ msgctxt "@title:window"
+#~ msgid "Choose Address Book Color"
+#~ msgstr "Pilih Warna Buku Alamat"
+
+#, fuzzy
+#~| msgid "Email Address"
+#~| msgid_plural "Email Addresses"
+#~ msgid "Email Free/Busy"
+#~ msgstr "Alamat Surel"
+
+#, fuzzy
+#~| msgctxt "text editing menu action"
+#~| msgid "Delete"
+#~ msgctxt "@action:button"
+#~ msgid "Delete"
+#~ msgstr "Hapus"
+
+#, fuzzy
+#~| msgid "Add email"
+#~ msgctxt "@action:button"
+#~ msgid "Add Tag"
+#~ msgstr "Tambahkan surel"
+
+#~ msgctxt "@title:window"
+#~ msgid "Properties of Calendar %1"
+#~ msgstr "Properti Kalender %1"
+
+#~ msgctxt "@action:inmenu"
+#~ msgid "Delete contact"
+#~ msgstr "Hapus kontak"
+
+#, fuzzy
+#~| msgid "Partner's name:"
+#~ msgctxt "@label"
+#~ msgid "Partners's name"
+#~ msgstr "Nama pasangan:"
+
+#, fuzzy
+#~| msgctxt "@action:menu"
+#~| msgid "Kalendar Handbook"
+#~ msgctxt "@action:menu"
+#~ msgid "Calendar Handbook"
+#~ msgstr "Buku Pengguna Kalender"
+
+#~ msgid "Years"
+#~ msgstr "Tahun"
+
+#, fuzzy
+#~| msgid "Email Address"
+#~| msgid_plural "Email Addresses"
+#~ msgid "Email address"
+#~ msgstr "Alamat Surel"
+
+#, fuzzy
+#~| msgid "E-mail"
+#~ msgid "E-mail aliases"
+#~ msgstr "Surel"
+
+#, fuzzy
+#~| msgid "Remove email"
+#~ msgid "Remove email alias"
+#~ msgstr "Hapus surel"
+
+#, fuzzy
+#~| msgid "Add email"
+#~ msgid "Add email alias"
+#~ msgstr "Tambahkan surel"
+
+#, fuzzy
+#~| msgid "Edit Contact"
+#~ msgctxt "@title"
+#~ msgid "Edit Identity"
+#~ msgstr "Sunting Kontak"
+
+#, fuzzy
+#~| msgid "Edit Contact"
+#~ msgid "Edit Identity"
+#~ msgstr "Sunting Kontak"
+
+#, fuzzy
+#~| msgid "Contact name"
+#~ msgctxt "@action:inmenu"
+#~ msgid "New Contact Contact"
+#~ msgstr "Nama kontak"
+
+#, fuzzy
+#~| msgctxt "contact's email address"
+#~| msgid "EMail"
+#~ msgctxt "@title"
+#~ msgid "Mail"
+#~ msgstr "Surel"
+
+#, fuzzy
+#~| msgid "Calendars"
+#~ msgctxt "Placeholder value for name of Department"
+#~ msgid "Kalendar-Team"
+#~ msgstr "Kalender"
+
+#, fuzzy
+#~| msgid "Address Book:"
+#~ msgctxt "@title"
+#~ msgid "Address Book"
+#~ msgstr "Buku Alamat:"

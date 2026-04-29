@@ -1,0 +1,439 @@
+# Wantoyo <wantoyek@gmail.com>, 2019.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-20 02:52+0000\n"
+"PO-Revision-Date: 2019-09-05 19:07+0700\n"
+"Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: levels/default_levels.dat:2
+msgctxt "Name"
+msgid "Original levels"
+msgstr "Level asli"
+
+#: levels/default_levels.dat:52
+msgctxt "Description"
+msgid "This is the original collection of KAtomic levels."
+msgstr "Ini adalah koleksi aslinya level KAtomic."
+
+#: levels/default_levels.dat:104
+msgctxt "Name"
+msgid "Water"
+msgstr "Air"
+
+#: levels/default_levels.dat:181
+msgctxt "Name"
+msgid "Formic Acid"
+msgstr "Asam Formik"
+
+#: levels/default_levels.dat:257
+msgctxt "Name"
+msgid "Acetic Acid"
+msgstr "Asam Asetat"
+
+#: levels/default_levels.dat:337
+msgctxt "Name"
+msgid "trans-Butene"
+msgstr "trans-Butena"
+
+#: levels/default_levels.dat:415
+msgctxt "Name"
+msgid "cis-Butene"
+msgstr "cis-Butena"
+
+#: levels/default_levels.dat:492
+msgctxt "Name"
+msgid "Dimethyl ether"
+msgstr "Dimethyl ether"
+
+#: levels/default_levels.dat:567
+msgctxt "Name"
+msgid "Butanol"
+msgstr "Butanol"
+
+#: levels/default_levels.dat:645
+msgctxt "Name"
+msgid "2-Methyl-2-Propanol"
+msgstr "2-Methyl-2-Propanol"
+
+#: levels/default_levels.dat:725
+msgctxt "Name"
+msgid "Glycerin"
+msgstr "Glycerin"
+
+#: levels/default_levels.dat:804
+msgctxt "Name"
+msgid "Poly-Tetra-Fluoro-Ethene"
+msgstr "Poly-Tetra-Fluoro-Ethene"
+
+#: levels/default_levels.dat:876
+msgctxt "Name"
+msgid "Oxalic Acid"
+msgstr "Asam Oksalat"
+
+#: levels/default_levels.dat:952
+msgctxt "Name"
+msgid "Methane"
+msgstr "Metana"
+
+#: levels/default_levels.dat:1029
+msgctxt "Name"
+msgid "Formaldehyde"
+msgstr "Formaldehida"
+
+#: levels/default_levels.dat:1104
+msgctxt "Name"
+msgid "Crystal 1"
+msgstr "Kristal 1"
+
+#: levels/default_levels.dat:1184
+msgctxt "Name"
+msgid "Acetic acid ethyl ester"
+msgstr "Ester etil asam asetat"
+
+#: levels/default_levels.dat:1260
+msgctxt "Name"
+msgid "Ammonia"
+msgstr "Amonia"
+
+#: levels/default_levels.dat:1335
+msgctxt "Name"
+msgid "3-Methyl-Pentane"
+msgstr "3-Methyl-Pentane"
+
+#: levels/default_levels.dat:1413
+msgctxt "Name"
+msgid "Propanal"
+msgstr "Propanal"
+
+#: levels/default_levels.dat:1489 levels/default_levels.dat:3299
+msgctxt "Name"
+msgid "Propyne"
+msgstr "Propyne"
+
+#: levels/default_levels.dat:1566
+msgctxt "Name"
+msgid "Furanal"
+msgstr "Furanal"
+
+#: levels/default_levels.dat:1648
+msgctxt "Name"
+msgid "Pyran"
+msgstr "Pyran"
+
+#: levels/default_levels.dat:1729
+msgctxt "Name"
+msgid "Cyclo-Pentane"
+msgstr "Cyclo-Pentane"
+
+#: levels/default_levels.dat:1810
+msgctxt "Name"
+msgid "Methanol"
+msgstr "Metanol"
+
+#: levels/default_levels.dat:1887
+msgctxt "Name"
+msgid "Nitro-Glycerin"
+msgstr "Nitro-Glycerin"
+
+#: levels/default_levels.dat:1978
+msgctxt "Name"
+msgid "Ethane"
+msgstr "Etana"
+
+#: levels/default_levels.dat:2059
+msgctxt "Name"
+msgid "Crystal 2"
+msgstr "Kristal 2"
+
+#: levels/default_levels.dat:2140
+msgctxt "Name"
+msgid "Ethylene-Glycol"
+msgstr "Ethylene-Glycol"
+
+#: levels/default_levels.dat:2217
+msgctxt "Name"
+msgid "L-Alanine"
+msgstr "L-Alanine"
+
+#: levels/default_levels.dat:2299
+msgctxt "Name"
+msgid "Cyanoguanidine"
+msgstr "Cyanoguanidine"
+
+#: levels/default_levels.dat:2379
+msgctxt "Name"
+msgid "Prussic Acid (Cyanic Acid)"
+msgstr "Asam Prussat (Asam Sianat)"
+
+#: levels/default_levels.dat:2451
+msgctxt "Name"
+msgid "Anthracene"
+msgstr "Antrasena"
+
+#: levels/default_levels.dat:2540
+msgctxt "Name"
+msgid "Thiazole"
+msgstr "Thiazole"
+
+#: levels/default_levels.dat:2619
+msgctxt "Name"
+msgid "Saccharin"
+msgstr "Sakarin"
+
+#: levels/default_levels.dat:2708
+msgctxt "Name"
+msgid "Ethylene"
+msgstr "Etilena"
+
+#: levels/default_levels.dat:2784
+msgctxt "Name"
+msgid "Styrene"
+msgstr "Styrene"
+
+#: levels/default_levels.dat:2871
+msgctxt "Name"
+msgid "Melamine"
+msgstr "Melamin"
+
+#: levels/default_levels.dat:2955
+msgctxt "Name"
+msgid "Cyclobutane"
+msgstr "Cyclobutane"
+
+#: levels/default_levels.dat:3030
+msgctxt "Name"
+msgid "Nicotine"
+msgstr "Nikotin"
+
+#: levels/default_levels.dat:3124
+msgctxt "Name"
+msgid "Acetyle salicylic acid"
+msgstr "Asam asetil salisilat"
+
+#: levels/default_levels.dat:3216
+msgctxt "Name"
+msgid "Meta-Di-Nitro-Benzene"
+msgstr "Meta-Di-Nitro-Benzene"
+
+#: levels/default_levels.dat:3378 levels/default_levels.dat:6424
+msgctxt "Name"
+msgid "Malonic Acid"
+msgstr "Asam Malonat"
+
+#: levels/default_levels.dat:3457
+msgctxt "Name"
+msgid "2,2-Dimethylpropane"
+msgstr "2,2-Dimethylpropane"
+
+#: levels/default_levels.dat:3540
+msgctxt "Name"
+msgid "Ethyl-Benzene"
+msgstr "Etil-Benzena"
+
+#: levels/default_levels.dat:3626
+msgctxt "Name"
+msgid "Propene"
+msgstr "Propene"
+
+#: levels/default_levels.dat:3704
+msgctxt "Name"
+msgid "L-Asparagine"
+msgstr "L-Asparagine"
+
+#: levels/default_levels.dat:3790
+msgctxt "Name"
+msgid "1,3,5,7-Cyclooctatetraene"
+msgstr "1,3,5,7-Cyclooctatetraene"
+
+#: levels/default_levels.dat:3869
+msgctxt "Name"
+msgid "Vanillin"
+msgstr "Panili"
+
+#: levels/default_levels.dat:3960
+msgctxt "Name"
+msgid "Crystal 3"
+msgstr "Kristal 3"
+
+#: levels/default_levels.dat:4039
+msgctxt "Name"
+msgid "Uric Acid"
+msgstr "Asam Urat"
+
+#: levels/default_levels.dat:4127
+msgctxt "Name"
+msgid "Thymine"
+msgstr "Timin"
+
+#: levels/default_levels.dat:4213
+msgctxt "Name"
+msgid "Aniline"
+msgstr "Anilin"
+
+#: levels/default_levels.dat:4299
+msgctxt "Name"
+msgid "Chloroform"
+msgstr "Khloroform"
+
+#: levels/default_levels.dat:4374
+msgctxt "Name"
+msgid "Carbonic acid"
+msgstr "Asam Karbonat"
+
+#: levels/default_levels.dat:4451
+msgctxt "Name"
+msgid "Crystal 4"
+msgstr "Kristal 4"
+
+#: levels/default_levels.dat:4539
+msgctxt "Name"
+msgid "Ethanol"
+msgstr "Etanol"
+
+#: levels/default_levels.dat:4616
+msgctxt "Name"
+msgid "Acrylo-Nitril"
+msgstr "Acrylo-Nitril"
+
+#: levels/default_levels.dat:4692
+msgctxt "Name"
+msgid "Furan"
+msgstr "Furan"
+
+#: levels/default_levels.dat:4771
+msgctxt "Name"
+msgid "l-Lactic acid"
+msgstr "Asam urat l"
+
+#: levels/default_levels.dat:4850
+msgctxt "Name"
+msgid "Maleic Acid"
+msgstr "Asam Maleat"
+
+#: levels/default_levels.dat:4932
+msgctxt "Name"
+msgid "meso-Tartaric acid"
+msgstr "asam meso-Tartaric"
+
+#: levels/default_levels.dat:5014
+msgctxt "Name"
+msgid "Crystal 5"
+msgstr "Kristal 5"
+
+#: levels/default_levels.dat:5102
+msgctxt "Name"
+msgid "Formic acid ethyl ester"
+msgstr "Ester etil asam formik"
+
+#: levels/default_levels.dat:5181
+msgctxt "Name"
+msgid "1,4-Cyclohexadiene"
+msgstr "1,4-Cyclohexadiene"
+
+#: levels/default_levels.dat:5258
+msgctxt "Name"
+msgid "Squaric acid"
+msgstr "Asam squaric"
+
+#: levels/default_levels.dat:5337
+msgctxt "Name"
+msgid "Ascorbic acid"
+msgstr "Asam askorbat"
+
+#: levels/default_levels.dat:5425
+msgctxt "Name"
+msgid "Isopropanol"
+msgstr "Isopropanol"
+
+#: levels/default_levels.dat:5501
+msgctxt "Name"
+msgid "Phosgene"
+msgstr "Phosgene"
+
+#: levels/default_levels.dat:5573
+msgctxt "Name"
+msgid "Thiophene"
+msgstr "Thiophene"
+
+#: levels/default_levels.dat:5651
+msgctxt "Name"
+msgid "Urea"
+msgstr "Urea"
+
+#: levels/default_levels.dat:5730
+msgctxt "Name"
+msgid "Pyruvic Acid"
+msgstr "Asam Piruvat"
+
+#: levels/default_levels.dat:5809
+msgctxt "Name"
+msgid "Ethylene oxide"
+msgstr "Etilen oksida"
+
+#: levels/default_levels.dat:5886
+msgctxt "Name"
+msgid "Phosphoric Acid"
+msgstr "Asam Fosfat"
+
+#: levels/default_levels.dat:5963
+msgctxt "Name"
+msgid "Diacetyl"
+msgstr "Diacetyl"
+
+#: levels/default_levels.dat:6042
+msgctxt "Name"
+msgid "trans-Dichloroethene"
+msgstr "trans-Dichloroethene"
+
+#: levels/default_levels.dat:6116
+msgctxt "Name"
+msgid "Allylisothiocyanate"
+msgstr "Allylisothiocyanate"
+
+#: levels/default_levels.dat:6192
+msgctxt "Name"
+msgid "Diketene"
+msgstr "Diketene"
+
+#: levels/default_levels.dat:6272
+msgctxt "Name"
+msgid "Ethanal"
+msgstr "Ethanal"
+
+#: levels/default_levels.dat:6347
+msgctxt "Name"
+msgid "Acroleine"
+msgstr "Acroleine"
+
+#: levels/default_levels.dat:6503
+msgctxt "Name"
+msgid "Uracil"
+msgstr "Urasil"
+
+#: levels/default_levels.dat:6586
+msgctxt "Name"
+msgid "Caffeine"
+msgstr "Kafein"
+
+#: levels/default_levels.dat:6683
+msgctxt "Name"
+msgid "Acetone"
+msgstr "Aseton"
+
+#: src/org.kde.katomic.desktop:2
+msgctxt "Name"
+msgid "KAtomic"
+msgstr "KAtomic"
+
+#: src/org.kde.katomic.desktop:80
+msgctxt "GenericName"
+msgid "Sokoban-like Logic Game"
+msgstr "Permainan Logika Seperti Sokoban"

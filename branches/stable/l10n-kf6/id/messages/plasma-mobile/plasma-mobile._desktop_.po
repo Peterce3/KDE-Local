@@ -1,0 +1,214 @@
+# Wantoyo <wantoyek@gmail.com>, 2019, 2020.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-09 03:41+0000\n"
+"PO-Revision-Date: 2020-02-24 08:28+0700\n"
+"Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: bin/plasma-mobile.desktop.cmake:9
+msgctxt "Name"
+msgid "Plasma Mobile"
+msgstr "Plasma Mobile"
+
+#: bin/plasma-mobile.desktop.cmake:53 bin/plasma-mobile-dev.desktop.cmake:46
+msgctxt "Comment"
+msgid "Plasma Mobile by KDE"
+msgstr "Plasma Mobile oleh KDE"
+
+#: bin/plasma-mobile-dev.desktop.cmake:8
+#, fuzzy
+#| msgctxt "Name"
+#| msgid "Plasma Mobile"
+msgctxt "Name"
+msgid "Plasma Mobile (Development)"
+msgstr "Plasma Mobile"
+
+#: components/waydroidintegrationplugin/kauth/waydroidhelper.actions:5
+#: quicksettings/flashlight/kauth/flashlighthelper.actions:5
+msgctxt "Name"
+msgid "Waydroid Management"
+msgstr ""
+
+#: components/waydroidintegrationplugin/kauth/waydroidhelper.actions:36
+msgctxt "Name"
+msgid "Initialize Waydroid"
+msgstr ""
+
+#: components/waydroidintegrationplugin/kauth/waydroidhelper.actions:64
+msgctxt "Description"
+msgid "Allow initialization of Waydroid"
+msgstr ""
+
+#: components/waydroidintegrationplugin/kauth/waydroidhelper.actions:97
+msgctxt "Name"
+msgid "Fetch Android ID for Google Services"
+msgstr ""
+
+#: components/waydroidintegrationplugin/kauth/waydroidhelper.actions:125
+msgctxt "Description"
+msgid "Allow get Android ID of Waydroid container to activate Google services"
+msgstr ""
+
+#: components/waydroidintegrationplugin/kauth/waydroidhelper.actions:158
+msgctxt "Name"
+msgid "Reset Waydroid"
+msgstr ""
+
+#: components/waydroidintegrationplugin/kauth/waydroidhelper.actions:186
+msgctxt "Description"
+msgid "Allow delete waydroid folder"
+msgstr ""
+
+#: kcms/time/clockconfig_actions.actions:6
+msgctxt "Name"
+msgid "Date and Time Control Module"
+msgstr ""
+
+#: kcms/time/clockconfig_actions.actions:45
+msgctxt "Name"
+msgid "Save the date/time settings"
+msgstr ""
+
+#: kcms/time/clockconfig_actions.actions:81
+msgctxt "Description"
+msgid "System policies prevent you from saving the date/time settings."
+msgstr ""
+
+#: quicksettings/flashlight/kauth/flashlighthelper.actions:36
+msgctxt "Name"
+msgid "Set flashlight brightness"
+msgstr ""
+
+#: quicksettings/flashlight/kauth/flashlighthelper.actions:64
+msgctxt "Description"
+msgid "Allow set brightness on led device"
+msgstr ""
+
+#: quicksettings/record/plasma_mobile_quicksetting_record.notifyrc:6
+#: quicksettings/screenshot/plasma_mobile_quicksetting_screenshot.notifyrc:6
+#, fuzzy
+#| msgctxt "Name"
+#| msgid "Plasma Phone"
+msgctxt "Name"
+msgid "Plasma"
+msgstr "Ponsel Plasma"
+
+#: quicksettings/record/plasma_mobile_quicksetting_record.notifyrc:50
+#: quicksettings/screenshot/plasma_mobile_quicksetting_screenshot.notifyrc:50
+msgctxt "Name"
+msgid "Captured"
+msgstr ""
+
+#: quicksettings/record/plasma_mobile_quicksetting_record.notifyrc:91
+#: quicksettings/screenshot/plasma_mobile_quicksetting_screenshot.notifyrc:91
+msgctxt "Comment"
+msgid "Captured"
+msgstr ""
+
+#~ msgctxt "Comment"
+#~ msgid "Plasma workspace for smartphones"
+#~ msgstr "Kerangka kerja Plasma untuk smartphone"
+
+#~ msgctxt "Keywords"
+#~ msgid "Phone, Workspace, Look and Feel"
+#~ msgstr "Ponsel, Kerangkakerja, Nuansa dan Suasana"
+
+#~ msgctxt "Name"
+#~ msgid "Phone Homescreen"
+#~ msgstr "Homescreen Ponsel"
+
+#~ msgctxt "Name"
+#~ msgid "Phone Panel"
+#~ msgstr "Panel Ponsel"
+
+#~ msgctxt "Name"
+#~ msgid "Phone Task panel"
+#~ msgstr "Panel Task Ponsel"
+
+#~ msgctxt "Name"
+#~ msgid "Phone"
+#~ msgstr "Ponsel"
+
+#~ msgctxt "Comment"
+#~ msgid "Plasma shell for phones"
+#~ msgstr "Shell Plasma untuk ponsel"
+
+#~ msgctxt "Name"
+#~ msgid "Plasma Phone"
+#~ msgstr "Ponsel Plasma"
+
+#~ msgctxt "Name"
+#~ msgid "Phone Activities"
+#~ msgstr "Aktivitas Ponsel"
+
+#~ msgctxt "Comment"
+#~ msgid "Activity switcher for the phone"
+#~ msgstr "Pengalih aktivitas untuk ponsel"
+
+#~ msgctxt "Name"
+#~ msgid "Search And Run"
+#~ msgstr "Cari Dan Jalankan"
+
+#~ msgctxt "Comment"
+#~ msgid "Search and run Applications and services"
+#~ msgstr "Cari dan jalankan Aplikasi dan layanan"
+
+#~ msgctxt "Name"
+#~ msgid "Touch Test"
+#~ msgstr "Uji Sentuh"
+
+#~ msgctxt "GenericName"
+#~ msgid "Terminal"
+#~ msgstr "Terminal"
+
+#~ msgctxt "Name"
+#~ msgid "Clock"
+#~ msgstr "Jam"
+
+#~ msgctxt "Comment"
+#~ msgid "Time displayed in a digital format"
+#~ msgstr "Waktu ditampilkan dalam format digital"
+
+#~ msgctxt "Name"
+#~ msgid "Phone multitask"
+#~ msgstr "Multitask ponsel"
+
+#~ msgctxt "Comment"
+#~ msgid "Multitasking user interface for Phone devices"
+#~ msgstr "Antarmuka pengguna multitasking untuk perangkat Ponsel"
+
+#~ msgctxt "Name"
+#~ msgid "Plasma Phone Lockers"
+#~ msgstr "Pengunci Ponsel Plasma"
+
+#~ msgctxt "Comment"
+#~ msgid "Plasma phone dialer"
+#~ msgstr "Pendial ponsel Plasma"
+
+#~ msgctxt "Comment"
+#~ msgid "Phone"
+#~ msgstr "Ponsel"
+
+#~ msgctxt "Name"
+#~ msgid "Missed Call"
+#~ msgstr "Miskol"
+
+#~ msgctxt "Comment"
+#~ msgid "A call has been missed"
+#~ msgstr "Sebuah panggilan yang tidak terjawab"
+
+#~ msgctxt "Name"
+#~ msgid "Ringing"
+#~ msgstr "Berdering"
+
+#~ msgctxt "Comment"
+#~ msgid "The phone is ringing"
+#~ msgstr "Ponsel berdering"

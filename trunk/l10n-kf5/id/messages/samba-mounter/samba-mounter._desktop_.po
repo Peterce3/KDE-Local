@@ -1,0 +1,79 @@
+# SPDX-FileCopyrightText: 2025 Wantoyo <wantoyek@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-01-30 02:31+0000\n"
+"PO-Revision-Date: 2025-05-14 17:45+0700\n"
+"Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
+"Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.04.0\n"
+
+#: src/helper/samba-mounter.actions:2
+msgctxt "Name"
+msgid "Mount a cifs file system"
+msgstr "Kaitkan sistem berkas cifs"
+
+#: src/helper/samba-mounter.actions:39
+msgctxt "Description"
+msgid "Executes mount with the needed arguments to mount samba shares"
+msgstr ""
+"Mengeksekusi kait dengan argumen yang diperlukan untuk mengaitkan berbagi "
+"samba"
+
+#: src/helper/samba-mounter.actions:79
+msgctxt "Name"
+msgid "Umount a cifs file system"
+msgstr "Lepaskan kait sistem berkas cifs"
+
+#: src/helper/samba-mounter.actions:116
+msgctxt "Description"
+msgid "Executes umount with the needed arguments to umount a samba share"
+msgstr ""
+"Mengeksekusi lepas kait dengan argumen yang diperlukan untuk melepaskan kait "
+"berbagi samba"
+
+#: src/onstart/sambamounter.desktop:2
+msgctxt "Name"
+msgid "Samba Mounter"
+msgstr "Pengait Samba"
+
+#: src/onstart/sambamounter.desktop:39
+msgctxt "GenericName"
+msgid "Mounts Samba shares"
+msgstr "Mengaitkan berbagi Samba"
+
+#: src/onstart/sambamounter.desktop:86
+msgctxt "Comment"
+msgid "Mounts Samba shares at startup time"
+msgstr "Mengaitkan berbagi Samba pada waktu pemulaian"
+
+#: src/sambamount.desktop:13 src/sambamounterapp.desktop:4
+msgctxt "Name"
+msgid "Network Drives"
+msgstr ""
+
+#: src/sambamount.desktop:50
+msgctxt "Comment"
+msgid "Configure mounts managed by Plasma instead of fstab"
+msgstr "Konfigurasi kait yang dikelola oleh Plasma alih-alih fstab"
+
+#: src/sambamount.desktop:87
+msgctxt "X-KDE-Keywords"
+msgid "Samba,Mount,Fstab"
+msgstr ""
+
+#: src/sambamounterapp.desktop:40
+msgctxt "GenericName"
+msgid "Network Drives"
+msgstr ""
+
+#: src/sambamounterapp.desktop:77
+msgctxt "Comment"
+msgid "Network Samba Drives"
+msgstr ""

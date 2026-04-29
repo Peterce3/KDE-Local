@@ -1,0 +1,82 @@
+# Wantoyo <wantoyek@gmail.com>, 2018, 2019.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2026-04-09 00:44+0000\n"
+"PO-Revision-Date: 2019-08-12 18:33+0700\n"
+"Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.calligra.sheets.metainfo.xml:6
+msgid "Calligra Sheets"
+msgstr "Calligra Sheets"
+
+#. (itstool) path: component/summary
+#: org.kde.calligra.sheets.metainfo.xml:7
+msgid "Spreadsheet"
+msgstr "Lembar-sebar"
+
+#. (itstool) path: description/p
+#: org.kde.calligra.sheets.metainfo.xml:9
+msgid ""
+"Calligra Sheets is a fully-featured calculation and spreadsheet tool. Use it "
+"to quickly create and calculate various business-related spreadsheets, such "
+"as income and expenditure, employee working hours, etc."
+msgstr ""
+"Calligra Sheets adalah alat penghitungan dan lembar-kerja berfitur lengkap. "
+"Gunakanlah ini agar secara cepat untuk membuat dan menghitung berbagai "
+"lembar-kerja yang terkait dengan bisnis, seperti pendapatan dan pengeluaran, "
+"jam kerja karyawan, dll"
+
+#. (itstool) path: description/p
+#: org.kde.calligra.sheets.metainfo.xml:13
+msgid "Features:"
+msgstr "Fitur:"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:15
+msgid "Use shapes to take notes or mind maps"
+msgstr "Gunakan shapes untuk membuat catatan atau rancangan"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:16
+msgid "Large range of pre-defined templates"
+msgstr "Berbagai macam templat yang telah ditentukan sebelumnya"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:17
+msgid "Powerful and comprehensive formula list"
+msgstr "Daftar rumus komprehensif dan kuat"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:18
+msgid "Work in a familiar environment"
+msgstr "Bekerja dalam lingkungan yang familiar"
+
+#. (itstool) path: description/p
+#: org.kde.calligra.sheets.metainfo.xml:63
+msgid "This release add flatpak support to the Calligra Office suite."
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.calligra.sheets.metainfo.xml:69
+msgid ""
+"The most significant changes are that Calligra has been fully transitioned "
+"to Qt6 and KF6, along with a major overhaul of its user interface."
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.calligra.sheets.metainfo.xml:70
+msgid ""
+"As part of the Qt6 port, Sheets lost its scripting system based on the "
+"unmaintained Kross framework. Visually a noticable change is that the cell "
+"editor moved from a docker positioned on the left of the spreadsheet view by "
+"default to a normal widget on the top. This takes a lot less space which can "
+"be used by the spreadsheet."
+msgstr ""

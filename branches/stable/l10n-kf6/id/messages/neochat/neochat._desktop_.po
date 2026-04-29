@@ -1,0 +1,75 @@
+# Linerly <linerly@protonmail.com>, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-09 03:41+0000\n"
+"PO-Revision-Date: 2022-06-14 17:04+0700\n"
+"Last-Translator: Linerly <linerly@protonmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 22.04.2\n"
+
+#: org.kde.neochat.desktop:5 src/app/neochat.notifyrc:3
+#: src/app/plasma-runner-neochat.desktop:4
+msgctxt "Name"
+msgid "NeoChat"
+msgstr "NeoChat"
+
+#: org.kde.neochat.desktop:49
+msgctxt "GenericName"
+msgid "Matrix Client"
+msgstr "Klien Matrix"
+
+#: org.kde.neochat.desktop:92
+msgctxt "Comment"
+msgid "Chat on Matrix"
+msgstr ""
+
+#: src/app/neochat.notifyrc:48
+msgctxt "Comment"
+msgid "A client for matrix, the decentralized communication protocol"
+msgstr "Sebuah klien untuk matrix, protokol komunikasi terdecentralisasi"
+
+#: src/app/neochat.notifyrc:94
+msgctxt "Name"
+msgid "New message"
+msgstr "Pesan baru"
+
+#: src/app/neochat.notifyrc:137
+msgctxt "Comment"
+msgid "There is a new message"
+msgstr "Ada pesan baru"
+
+#: src/app/neochat.notifyrc:182
+msgctxt "Name"
+msgid "New Invitation"
+msgstr "Undangan Baru"
+
+#: src/app/neochat.notifyrc:225
+msgctxt "Comment"
+msgid "There is a new invitation to a room"
+msgstr "Ada undangan baru ke sebuah ruangan"
+
+#: src/app/neochat.notifyrc:271
+msgctxt "Name"
+msgid "Share"
+msgstr ""
+
+#: src/app/neochat.notifyrc:309
+msgctxt "Comment"
+msgid "The result of sharing a piece of content"
+msgstr ""
+
+#: src/app/plasma-runner-neochat.desktop:48
+msgctxt "Comment"
+msgid "Find rooms in NeoChat"
+msgstr "Cari ruangan di NeoChat"
+
+#~ msgctxt "Comment"
+#~ msgid "Client for the Matrix protocol"
+#~ msgstr "Klien untuk protokol Matrix"

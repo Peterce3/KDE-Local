@@ -1,0 +1,108 @@
+# Wantoyo <wantoyek@gmail.com>, 2019.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-10 01:02+0000\n"
+"PO-Revision-Date: 2019-11-07 08:24+0700\n"
+"Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: data/org.kde.kmines.desktop:2
+msgctxt "Name"
+msgid "KMines"
+msgstr "KMines"
+
+#: data/org.kde.kmines.desktop:80
+msgctxt "GenericName"
+msgid "Minesweeper-like Game"
+msgstr "Permainan Seperti Minesweeper"
+
+#: data/org.kde.kmines.desktop:146
+msgctxt "Comment"
+msgid "Minesweeper-like Game"
+msgstr "Permainan Seperti Minesweeper"
+
+#: themes/classic.desktop:2
+msgctxt "Name"
+msgid "Classic"
+msgstr "Klassic"
+
+#: themes/classic.desktop:66
+msgctxt "Description"
+msgid "Classic theme for KMines"
+msgstr "Tema klasik untuk KMines"
+
+#: themes/clean_blue_dark.desktop:5
+#, fuzzy
+#| msgctxt "Description"
+#| msgid "Classic theme for KMines"
+msgctxt "Description"
+msgid "A dark, high contrast theme for KMines."
+msgstr "Tema klasik untuk KMines"
+
+#: themes/clean_blue_dark.desktop:40
+msgctxt "Name"
+msgid "Clean Blue Dark"
+msgstr ""
+
+#: themes/clean_blue.desktop:5
+#, fuzzy
+#| msgctxt "Description"
+#| msgid "Classic theme for KMines"
+msgctxt "Description"
+msgid "A light, high contrast theme for KMines."
+msgstr "Tema klasik untuk KMines"
+
+#: themes/clean_blue.desktop:40
+msgctxt "Name"
+msgid "Clean Blue"
+msgstr ""
+
+#: themes/default.desktop:2
+msgctxt "Name"
+msgid "Default"
+msgstr "Default"
+
+#: themes/default.desktop:68
+msgctxt "Description"
+msgid "KMines Oxygen theme"
+msgstr "Tema Oxygen KMines"
+
+#: themes/graveyard-mayhem.desktop:2
+msgctxt "Name"
+msgid "Graveyard Mayhem"
+msgstr "Graveyard Mayhem"
+
+#: themes/graveyard-mayhem.desktop:52
+msgctxt "Description"
+msgid ""
+"A spooky theme for KMines. Don't get caught by the zombies in the graveyard!"
+msgstr ""
+"Sebuah tema spooky untuk KMines. Jangan sampai tertangkap oleh zombi di "
+"dalam kuburan!"
+
+#: themes/green.desktop:2
+msgctxt "Name"
+msgid "Gardens of Danger"
+msgstr "Gardens of Danger"
+
+#: themes/green.desktop:56
+msgctxt "Description"
+msgid "A funny theme for KMines"
+msgstr "Sebuah tema lucu untuk KMines"
+
+#: themes/kmines_waste2.desktop:2
+msgctxt "Name"
+msgid "Cig Waste No. 2"
+msgstr ""
+
+#: themes/kmines_waste2.desktop:38
+msgctxt "Description"
+msgid "The cleaning of the Earth begins"
+msgstr ""

@@ -1,0 +1,356 @@
+# SPDX-FileCopyrightText: 2021, 2022, 2024 Wantoyo <wantoyek@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2026-02-14 02:25+0000\n"
+"PO-Revision-Date: 2024-10-15 07:35+0700\n"
+"Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
+"Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 24.05.2\n"
+
+#. (itstool) path: component/name
+#: org.kde.kid3.appdata.xml:11
+msgid "Kid3"
+msgstr "Kid3"
+
+#. (itstool) path: component/summary
+#: org.kde.kid3.appdata.xml:12
+msgid "Edit audio file metadata"
+msgstr "Edit metadata file audio"
+
+#. (itstool) path: description/p
+#: org.kde.kid3.appdata.xml:14
+msgid ""
+"With Kid3, an audio tag editor, you can edit tags in MP3, Ogg/Vorbis, DSF, "
+"FLAC, Opus, MPC, APE, MP4/AAC, MP2, Speex, TrueAudio, WavPack, WMA, WAV, "
+"AIFF and tracker files."
+msgstr ""
+"Dengan Kid3, sebuah pengedit tag audio, kamu bisa mengedit tag-tag di dalam "
+"file-file MP3, Ogg/Vorbis, DSF, FLAC, Opus, MPC, APE, MP4/AAC, MP2, Speex, "
+"TrueAudio, WavPack, WMA, WAV, AIFF dan sebagai pelacak."
+
+#. (itstool) path: description/p
+#: org.kde.kid3.appdata.xml:19
+msgid ""
+"All frames in the ID3 tags of MP3 files can be edited, and it is possible to "
+"convert between ID3v1.1, ID3v2.3 and ID3v2.4. Synchronized lyrics can be "
+"edited, imported and exported to LRC Karaoke files."
+msgstr ""
+"Semua bingkai dalam tag ID3 pada file MP3 bisa diedit, dan dimungkinkan "
+"untuk konversi antara ID3v1.1, ID3v2.3 dan ID3v2.4. Lirik yang disinkronkan "
+"bisa diedit, diimpor dan diekspor ke file Karaoke LRC."
+
+#. (itstool) path: description/p
+#: org.kde.kid3.appdata.xml:24
+msgid ""
+"The tags of multiple files can be set together. It is possible to generate "
+"tags from file names or the contents of other tag fields and to generate "
+"file names from tags and rename folders from tags. Automatic case conversion "
+"and string replacement help to keep tags consistent."
+msgstr ""
+"Tag dari beberapa file bisa disatukan. Yang memungkinkan untuk membuat tag "
+"dari nama file atau konten kolom tag lainnya dan untuk menghasilkan nama "
+"file dari tag dan mengganti nama folder dari tag. Konversi otomatis dan "
+"penggantian string membantu menjaga konsistensi tag."
+
+#. (itstool) path: description/p
+#: org.kde.kid3.appdata.xml:30
+msgid ""
+"Album data can be imported from gnudb.org, MusicBrainz, Discogs, Amazon; "
+"automatic batch import is available for multiple folders. It is also "
+"possible to export data and generate play lists."
+msgstr ""
+"Data album bisa diimpor dari gnudb.org, MusicBrainz, Discogs, Amazon; impor "
+"batch otomatis telah tersedia untuk multipel folder. Yang juga memungkinkan "
+"untuk mengekspor data dan menghasilkan daftar playlist."
+
+#. (itstool) path: description/p
+#: org.kde.kid3.appdata.xml:35
+msgid ""
+"Kid3 uses the KDE Frameworks. Users of other desktop environments may prefer "
+"Kid3-qt instead, which is without KDE dependencies."
+msgstr ""
+"Kid3 menggunakan KDE Frameworks. Pengguna lingkungan desktop lain mungkin "
+"alih-alih lebih memilih Kid3-qt, yang tidak memiliki ketergantungan pada KDE."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kid3.appdata.xml:43
+msgid "Kid3 main window"
+msgstr "Jendela utama Kid3"
+
+#. (itstool) path: description/p
+#: org.kde.kid3.appdata.xml:67 org.kde.kid3.appdata.xml:93
+#: org.kde.kid3.appdata.xml:118 org.kde.kid3.appdata.xml:141
+msgid "Fixed"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:69
+msgid "KDE: Avoid excessive width of file dialog."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:70
+msgid "Make Chapters frames accessible via kid3-cli."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:71
+msgid "Superfluous imported tracks can be deleted before import."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:72
+msgid "Fix creation of wrong editor in frame table after selection change."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:73
+msgid ""
+"Completions with different values when selecting multiple files now also "
+"support genre."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:74
+msgid "Do not leave temporary cover art files on the system."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:75
+msgid "EmbedLyrics.qml: Remove illegal characters for query parameters."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:76
+msgid ""
+"Scripting: Fix crash if execute @qml is used from kid3-cli, fix "
+"isStandalone() when running non-interactively with kid3-cli, add new script "
+"SelectChapterTags.qml."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:77
+msgid ""
+"Build system: Don't hardcode WITH_DATAROOTDIR_DEFAULT path, support CMake "
+"option BUILD_WITH_QT5 to force using Qt5, support Qt 6/KDE 6 on Debian, add "
+"various new CI/CD targets, improve Snap support."
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.kid3.appdata.xml:83 org.kde.kid3.appdata.xml:107
+#: org.kde.kid3.appdata.xml:129
+msgid "New"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:85
+msgid "Show preview for multiple embedded pictures."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:86
+msgid ""
+"Simplified editing of MP3 audiobooks in a \"Chapters\" frame edit dialog."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:87
+msgid "Arabic, Esperanto, Galician and Georgian translations."
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.kid3.appdata.xml:89 org.kde.kid3.appdata.xml:113
+#: org.kde.kid3.appdata.xml:134
+msgid "Improved"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:91
+msgid "macOS: Building, signing and notarizing packages."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:95
+msgid "Embed lyrics action."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:96
+msgid ""
+"gnudb.org import, a registered e-mail address can be set in the \"Token\" UI "
+"control."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:97
+msgid "KDE 6: Install directory for kid3ui.rc."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:98
+msgid "Android: Building with arm64-v8a and x86_64 architectures."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:99
+msgid ""
+"Android: Use MANAGE_EXTERNAL_STORAGE permission to manage all files on a "
+"storage device."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:100
+msgid "Android: Saving picture tags."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:101
+msgid "Haiku: Installation paths."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:109
+msgid "Keyboard shortcuts for play toolbar."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:110
+msgid "Option \"Audio output\" in \"User Actions\" settings tab."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:111
+msgid "Support WebP format for pictures."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:115
+msgid "Clicking again on 1 star makes star rating disappear."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:116
+msgid "Support '\\|' to escape string list separators."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:120
+msgid "Support multiple values in APE text items."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:121
+msgid "Building with TagLib 2.0."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:122
+msgid "Building from macOS with arm64."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:123
+msgid "Building snap packages."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:131
+msgid ""
+"All the official binaries are built with Qt 6. For macOS, the Darwin-amd64."
+"dmg file is now the Qt 6 version, whereas systems older than Mojave need the "
+"package Darwin-Qt5.dmg. The string replacement settings stored by Qt 6 are "
+"not compatible with Qt 5 because a different encoding is used."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:132
+msgid "Option \"Select file on play\" in \"User Actions\" settings tab."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:136
+msgid "Click on play tool bar time toggles between elapsed and remaining time."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:137
+msgid "The visibility and docked area of the play tool bar are restored."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:138
+msgid "ID3v1: When setting multiple genres, use first supported element."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:139
+msgid "Qt6: Use SVG icons for better performance in file list and dialog."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:143
+msgid ""
+"Do not mark all non-unified frames as modified if any non-unified frame is "
+"changed."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:144
+msgid "Crash in Id3libMetadata when clicking Edit on unsupported frame."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:145
+msgid "Setting text encoding on TXXX frames with TaglibMetadata."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:146
+msgid "Skip non letter characters for first letter uppercase format."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:147
+msgid ""
+"Discogs import: Fix values in Artist, Arranger and Performer frames, use "
+"\"genres\" if \"styles\" is empty, fetch correct cover art, support vinyl "
+"track numbers like A1."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:148
+msgid "Qt6: Crash when adding item to config table."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:149
+msgid ""
+"Qt6: Larger media player slider, do not repeat when last song has been "
+"played."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:150
+msgid "Windows, TaglibMetadata: Support files larger than 2 GB."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:151
+msgid "Windows, OggFlacMetadata: Build without libssp-0.dll."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kid3.appdata.xml:152
+msgid ""
+"Windows, Mp4v2Metadata: Fix saving with file names containing non ASCII "
+"characters."
+msgstr ""
+
+#~ msgid "Urs Fleisch"
+#~ msgstr "Urs Fleisch"

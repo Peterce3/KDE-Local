@@ -1,0 +1,50 @@
+# SPDX-FileCopyrightText: 2025 Wantoyo <wantoyek@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-10 03:17+0000\n"
+"PO-Revision-Date: 2025-05-12 06:09+0700\n"
+"Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
+"Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.04.0\n"
+
+#: src/frontend/kcm/auth/kcm_plasmalogin.actions:2
+msgctxt "Name"
+msgid "PlasmaLogin"
+msgstr "PlasmaLogin"
+
+#: src/frontend/kcm/auth/kcm_plasmalogin.actions:40
+msgctxt "Name"
+msgid "Save Settings"
+msgstr "Simpan Pengaturan"
+
+#: src/frontend/kcm/auth/kcm_plasmalogin.actions:74
+msgctxt "Description"
+msgid "Save Settings in Plasma Login"
+msgstr "Simpan Pengaturan di Plasma Login"
+
+#: src/frontend/kcm/auth/kcm_plasmalogin.actions:111
+msgctxt "Name"
+msgid "Synchronize Settings"
+msgstr "Sinkronkan Pengaturan"
+
+#: src/frontend/kcm/auth/kcm_plasmalogin.actions:145
+msgctxt "Description"
+msgid "Synchronize user settings with Plasma Login settings"
+msgstr "Sinkronkan pengaturan pengguna dengan pengaturan Plasma Login"
+
+#: src/frontend/kcm/auth/kcm_plasmalogin.actions:182
+msgctxt "Name"
+msgid "Reset Settings"
+msgstr "Set ulang Pengaturan"
+
+#: src/frontend/kcm/auth/kcm_plasmalogin.actions:216
+msgctxt "Description"
+msgid "Reset Plasma Login settings to factory default state"
+msgstr "Set ulang pengaturan Plasma Login ke setelan pabrik"

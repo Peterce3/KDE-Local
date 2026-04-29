@@ -1,0 +1,194 @@
+# Wantoyo <wantoyek@gmail.com>, 2018, 2019, 2021, 2022.
+# Linerly <linerly@protonmail.com>, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2026-04-01 02:39+0000\n"
+"PO-Revision-Date: 2022-09-27 17:10+0700\n"
+"Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 21.12.3\n"
+
+#. (itstool) path: component/name
+#: org.kde.krita.appdata.xml:11
+msgid "Krita"
+msgstr "Krita"
+
+#. (itstool) path: component/summary
+#: org.kde.krita.appdata.xml:12
+msgid "Digital Painting, Creative Freedom"
+msgstr "Pelukisan Digital, Kebebasan Berkreatif"
+
+#. (itstool) path: description/p
+#: org.kde.krita.appdata.xml:14
+msgid "Krita is the full-featured digital art studio."
+msgstr "Krita adalah studio seni digital yang penuh dengan fitur."
+
+#. (itstool) path: description/p
+#: org.kde.krita.appdata.xml:15
+msgid ""
+"It is perfect for sketching and painting, and presents an end–to–end "
+"solution for creating digital painting files from scratch by masters."
+msgstr ""
+"Ini adalah sempurna untuk mensketsa dan melukis, dan menghadirkan sebuah "
+"solusi untuk menciptakan file-file pelukisan digital dari goresan si pelukis "
+"ulung."
+
+#. (itstool) path: description/p
+#: org.kde.krita.appdata.xml:16
+msgid ""
+"Krita is a great choice for creating concept art, comics, textures for "
+"rendering and matte paintings. Krita supports many colorspaces like RGB and "
+"CMYK at 8 and 16 bits integer channels, as well as 16 and 32 bits floating "
+"point channels."
+msgstr ""
+"Krita adalah pilihan yang cocok untuk menciptakan konsep seni, komik, "
+"tekstur untuk rendering dan lukisan matte. Krita mendukung banyak ruang "
+"warna seperti RGB dan CMYK pada channel integer 8 dan 16 bit, serta channel "
+"floating point 16 dan 32 bit."
+
+#. (itstool) path: description/p
+#: org.kde.krita.appdata.xml:20
+msgid ""
+"Have fun painting with the advanced brush engines, amazing filters and many "
+"handy features that make Krita enormously productive."
+msgstr ""
+"Bersenang-senanglah melukis dengan mesin kuas canggih, filter luar biasa dan "
+"banyak fitur berguna yang membuat Krita sangat produktif."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.krita.appdata.xml:30
+msgid "Krita is a full-featured digital painting studio"
+msgstr ""
+"Krita adalah sebuah aplikasi studio pelukisan digital yang berfitur lengkap"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.krita.appdata.xml:34
+msgid "The startup window now also gives you the latest news about Krita"
+msgstr ""
+"Jendela pemulaian kini juga memberikan kamu kabar terkini tentang Krita"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.krita.appdata.xml:38
+msgid "There are over ten immensely powerful brush engines"
+msgstr "Ada lebih dari sepuluh perkakas kuas yang sangat hebat"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.krita.appdata.xml:42
+msgid ""
+"Into animation? Krita provides everything you need for traditional, hand-"
+"drawn animation"
+msgstr ""
+"Soal animasi? Krita menyediakan apa pun yang kamu perlukan untuk animasi "
+"gambar-tangan, tradisional"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.krita.appdata.xml:46
+msgid ""
+"If you're new to digital painting, there's an extensive, up-to-date manual"
+msgstr ""
+"Jika kamu baru dalam pelukisan digital, di situ ada buku manual panjang-"
+"lebar yang ter-update"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.krita.appdata.xml:50
+msgid "Krita offers powerful filters"
+msgstr "Krita menawarkan saringan berdaya"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.krita.appdata.xml:54
+msgid ""
+"And, there is integration with G'Mic, too, which adds hundreds of filters "
+"more"
+msgstr ""
+"Dan, juga ada integrasi dengan G'Mic, yang menambahkan ratusan saringan "
+"lainnya"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.krita.appdata.xml:58
+msgid "Join our Youtube channel!"
+msgstr "Bergabung dengan saluran YouTube kami!"
+
+#. (itstool) path: caption/a
+#: org.kde.krita.appdata.xml:62
+msgid "Krita Artists community"
+msgstr "Komunitas Pelukis Krita"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.krita.appdata.xml:62
+msgid "Or the active <_:a-1/>"
+msgstr "Atau <_:a-1/> yang aktif"
+
+#. (itstool) path: description/p
+#: org.kde.krita.appdata.xml:85
+msgid ""
+"This release mainly fixes a slowdown issue for Windows users who use "
+"automation tools like Microsoft Windows Powertoys' Fancy Zones or the Google "
+"Drive plugin"
+msgstr ""
+
+#. (itstool) path: release/description
+#: org.kde.krita.appdata.xml:113
+msgid ""
+"A new major release featuring the new on-canvas text tool, gap-closing "
+"features, selection toolboar and the new knife tool"
+msgstr ""
+
+#. (itstool) path: release/description
+#: org.kde.krita.appdata.xml:140
+msgid ""
+"A bug fix release with a number of crash fixes and workarounds to improve "
+"use with the Xiaomi Pad"
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.krita.appdata.xml:196
+msgid ""
+"Only a little later than we had planned, this is the next feature release of "
+"Krita! With a whole slew of new fill layer types, including the really "
+"versatile SeExpr based scriptable fill layer type, exciting new options for "
+"Krita’s brushes like the gradient map mode for brushes, lightness and "
+"gradient modes for brush textures, support for dynamic use of colors in "
+"gradients, webm export for animations, new scripting features — and of "
+"course, hundreds of bug fixes that make this version of Krita better than "
+"ever. Especially exciting are all the fixes we made for Krita on ChromeOS "
+"and Android!"
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.krita.appdata.xml:201
+msgid ""
+"Three months after the release of Krita 4.2.9, we’ve got a major new feature "
+"release for you: Krita 4.3.0! We’ve spent the past year not just fixing "
+"bugs, even though we fixed over a thousand issues, but have also been busy "
+"adding cool new stuff to play with."
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.krita.appdata.xml:202
+msgid ""
+"There’s a whole new set of brush presets that evoke watercolor painting. "
+"There’s a color mode in the gradient map filter and a brand new palletize "
+"filter and a high pass filter. The scripting API has been extended. It’s now "
+"possible to adjust the opacity and lightness on colored brush tips "
+"separately. You can now create animated brush tips that select brush along "
+"multiple dimensions. We’ve made it possible to put the canvas area in a "
+"window of its own, so on a multi monitor setup, you can have all the "
+"controls on one monitor, and your images on the other. The color selector "
+"has had a big update. There’s a new snapshot docker that stores states of "
+"your image, and you can switch between those. There’s a brand new magnetic "
+"selection tool. Gradients can now be painting as spirals."
+msgstr ""
+
+#~ msgid "Krita Foundation"
+#~ msgstr "Yayasan Krita"
+
+#~ msgid "Create and use gamut masks to give your images a coherent feel"
+#~ msgstr ""
+#~ "Ciptakan dan gunakan masker gamut untuk memberikan citramu sebuah suasana "
+#~ "yang koheren"

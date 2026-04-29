@@ -1,0 +1,30 @@
+# SPDX-FileCopyrightText: 2022, 2023, 2024, 2025 Wantoyèk <wantoyek@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-10 01:02+0000\n"
+"PO-Revision-Date: 2025-05-04 09:34+0700\n"
+"Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
+"Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 25.04.0\n"
+
+#: data/org.kde.haruna.desktop:8
+msgctxt "Name"
+msgid "Haruna"
+msgstr "Haruna"
+
+#: data/org.kde.haruna.desktop:43
+msgctxt "GenericName"
+msgid "Media Player"
+msgstr "Pemutar Media"
+
+#: data/org.kde.haruna.desktop:76
+msgctxt "Comment"
+msgid "Open source media player built with Qt/QML and libmpv"
+msgstr "Pemutar media sumber terbuka yang dibangun dengan Qt/QML dan libmpv"

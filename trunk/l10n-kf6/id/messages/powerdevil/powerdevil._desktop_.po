@@ -1,0 +1,517 @@
+#
+# Wantoyo <wantoyo@yahoo.com>, 2014, 2017, 2018, 2019.
+# Andhika Padmawan <andhika.padmawan@gmail.com>, 2014.
+# Linerly <linerly@protonmail.com>, 2022.
+# Wantoyèk <wantoyek@gmail.com>, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-18 00:52+0000\n"
+"PO-Revision-Date: 2022-08-26 23:44+0700\n"
+"Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
+"Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 21.12.3\n"
+
+#: daemon/chargethreshold_helper_actions.actions:2
+#: daemon/controllers/backlight_helper_actions.actions:2
+#: daemon/discretegpu_helper_actions.actions:2
+#: daemon/wakeupsource_helper_actions.actions:2
+msgctxt "Name"
+msgid "KDE"
+msgstr "KDE"
+
+#: daemon/chargethreshold_helper_actions.actions:63
+msgctxt "Name"
+msgid "Get current battery charge limit"
+msgstr "Dapatkan batas cas baterai saat ini"
+
+#: daemon/chargethreshold_helper_actions.actions:110
+#, fuzzy
+#| msgctxt "Name"
+#| msgid "Get current battery charge limit"
+msgctxt "Description"
+msgid "Authenticate to see the current battery charge limit."
+msgstr "Dapatkan batas cas baterai saat ini"
+
+#: daemon/chargethreshold_helper_actions.actions:158
+msgctxt "Name"
+msgid "Set battery charge limit"
+msgstr "Atur batas pengisian baterai"
+
+#: daemon/chargethreshold_helper_actions.actions:205
+#, fuzzy
+#| msgctxt "Name"
+#| msgid "Get current battery charge limit"
+msgctxt "Description"
+msgid "Authenticate to set the battery charge limit."
+msgstr "Dapatkan batas cas baterai saat ini"
+
+#: daemon/chargethreshold_helper_actions.actions:253
+msgctxt "Name"
+msgid "Check battery conservation mode"
+msgstr ""
+
+#: daemon/chargethreshold_helper_actions.actions:297
+#, fuzzy
+#| msgctxt "Name"
+#| msgid "Get current battery charge limit"
+msgctxt "Description"
+msgid "Authenticate to check the current state of battery conservation mode."
+msgstr "Dapatkan batas cas baterai saat ini"
+
+#: daemon/chargethreshold_helper_actions.actions:345
+#, fuzzy
+#| msgctxt "Name"
+#| msgid "Set battery charge limit"
+msgctxt "Name"
+msgid "Set battery conservation mode"
+msgstr "Atur batas pengisian baterai"
+
+#: daemon/chargethreshold_helper_actions.actions:389
+#, fuzzy
+#| msgctxt "Name"
+#| msgid "Get current battery charge limit"
+msgctxt "Description"
+msgid "Authenticate to set the battery conservation mode."
+msgstr "Dapatkan batas cas baterai saat ini"
+
+#: daemon/controllers/backlight_helper_actions.actions:63
+msgctxt "Name"
+msgid "Get maximum brightness value"
+msgstr "Dapatkan nilai kecerahan maksimum"
+
+#: daemon/controllers/backlight_helper_actions.actions:119
+#, fuzzy
+#| msgctxt "Name"
+#| msgid "Get maximum brightness value"
+msgctxt "Description"
+msgid "Authenticate to see the maximum brightness level."
+msgstr "Dapatkan nilai kecerahan maksimum"
+
+#: daemon/controllers/backlight_helper_actions.actions:167
+msgctxt "Name"
+msgid "Get brightness"
+msgstr "Dapatkan kecerahan"
+
+#: daemon/controllers/backlight_helper_actions.actions:223
+#, fuzzy
+#| msgctxt "Description"
+#| msgid "System policies prevent you from setting the brightness level."
+msgctxt "Description"
+msgid "Authenticate to see the brightness level."
+msgstr "Kebijakan sistem mencegah kamu dari pengaturan tingkat kecerahan."
+
+#: daemon/controllers/backlight_helper_actions.actions:271
+msgctxt "Name"
+msgid "Set brightness"
+msgstr "Atur kecerahan"
+
+#: daemon/controllers/backlight_helper_actions.actions:327
+#, fuzzy
+#| msgctxt "Description"
+#| msgid "System policies prevent you from setting the brightness level."
+msgctxt "Description"
+msgid "Authenticate to set the brightness level."
+msgstr "Kebijakan sistem mencegah kamu dari pengaturan tingkat kecerahan."
+
+#: daemon/controllers/backlight_helper_actions.actions:374
+msgctxt "Name"
+msgid "Get syspath"
+msgstr "Dapatkan syspath"
+
+#: daemon/controllers/backlight_helper_actions.actions:428
+msgctxt "Description"
+msgid "Authenticate to see the syspath."
+msgstr ""
+
+#: daemon/discretegpu_helper_actions.actions:63
+#, fuzzy
+#| msgctxt "Name"
+#| msgid "Check existence of discrete gpu"
+msgctxt "Name"
+msgid "Check for existence of discrete GPU"
+msgstr "Periksa keberadaan gpu diskrit"
+
+#: daemon/discretegpu_helper_actions.actions:107
+#, fuzzy
+#| msgctxt "Description"
+#| msgid ""
+#| "System policies prevent you from checking the existence of discrete gpu."
+msgctxt "Description"
+msgid "Authenticate to check for the existence of a discrete GPU."
+msgstr "Kebijakan sistem mencegahmu dari pemeriksaan keberadaan gpu diskrit."
+
+#: daemon/powerdevil.desktop.cmake:4 powerdevil.notifyrc:2
+msgctxt "Name"
+msgid "Power Management"
+msgstr "Pengelolaan Daya"
+
+#: daemon/powerdevil.desktop.cmake:66
+msgctxt "Comment"
+msgid "Battery, Display and CPU power management and notification"
+msgstr "Baterai, Penampil dan pengelolaan daya CPU dan notifikasi"
+
+#: daemon/wakeupsource_helper_actions.actions:63
+msgctxt "Name"
+msgid "Set the wakeup count"
+msgstr ""
+
+#: daemon/wakeupsource_helper_actions.actions:99
+msgctxt "Description"
+msgid ""
+"This allows to read wakeup count on next wakeup to identify wakeup source"
+msgstr ""
+
+#: powerdevil.notifyrc:59
+msgctxt "Comment"
+msgid "Power Management System"
+msgstr "Sistem Pengelolaan Daya"
+
+#: powerdevil.notifyrc:118
+msgctxt "Name"
+msgid "Warning"
+msgstr "Peringatan"
+
+#: powerdevil.notifyrc:174
+msgctxt "Comment"
+msgid "Used for warning notifications"
+msgstr "Digunakan untuk notifikasi peringatan"
+
+#: powerdevil.notifyrc:231
+msgctxt "Name"
+msgid "Notification"
+msgstr "Notifikasi"
+
+#: powerdevil.notifyrc:288
+msgctxt "Comment"
+msgid "Used for standard notifications"
+msgstr "Digunakan untuk notifikasi standar"
+
+#: powerdevil.notifyrc:345
+msgctxt "Name"
+msgid "Critical notification"
+msgstr "Notifikasi kritis"
+
+#: powerdevil.notifyrc:401
+msgctxt "Comment"
+msgid "Notifies a critical event"
+msgstr "Notifikasi kejadian kritis"
+
+#: powerdevil.notifyrc:458
+msgctxt "Name"
+msgid "Battery Low"
+msgstr "Baterai Lemah"
+
+#: powerdevil.notifyrc:514
+#, fuzzy
+#| msgctxt "Comment"
+#| msgid "Your battery has reached low level"
+msgctxt "Comment"
+msgid "Battery has reached low level"
+msgstr "Bateraimu telah mencapai tingkat rendah"
+
+#: powerdevil.notifyrc:563
+msgctxt "Name"
+msgid "Battery Critical"
+msgstr "Baterai Kritis"
+
+#: powerdevil.notifyrc:619
+#, fuzzy
+#| msgctxt "Comment"
+#| msgid ""
+#| "Your battery has reached critical level. This notification triggers a "
+#| "countdown before doing the configured action, hence it is strongly "
+#| "advised to leave that on."
+msgctxt "Comment"
+msgid ""
+"Battery has reached critical level. This notification triggers a countdown "
+"before doing the configured action, hence it is strongly advised to leave it "
+"on."
+msgstr ""
+"Bateraimu telah mencapai tingkat kritis. Notifikasi ini picuan sebuah "
+"hitungan mundur sebelum melakukan aksi yang terkonfigurasi, maka sangat "
+"disarankan untuk menanggalkannya."
+
+#: powerdevil.notifyrc:669
+msgctxt "Name"
+msgid "Charge Complete"
+msgstr "Pengecasan Selesai"
+
+#: powerdevil.notifyrc:724
+msgctxt "Comment"
+msgid "The battery is fully charged"
+msgstr "Baterai sudah tercas penuh"
+
+#: powerdevil.notifyrc:785
+msgctxt "Name"
+msgid "Peripheral Battery Low"
+msgstr "Periferal Baterai Lemah"
+
+#: powerdevil.notifyrc:838
+msgctxt "Comment"
+msgid "The battery in a connected device, such as mouse or keyboard, is low"
+msgstr ""
+"Baterai di dalam sebuah peranti yang terkonek, seperti mouse atau keyboard, "
+"telah lemah"
+
+#: powerdevil.notifyrc:897
+msgctxt "Name"
+msgid "Power source connected"
+msgstr "Sumber daya terhubung"
+
+#: powerdevil.notifyrc:945
+msgctxt "Comment"
+msgid "The power source has been connected"
+msgstr "Sumber daya telah terhubung"
+
+#: powerdevil.notifyrc:999
+msgctxt "Name"
+msgid "Power source disconnected"
+msgstr "Sumber daya terputus"
+
+#: powerdevil.notifyrc:1047
+msgctxt "Comment"
+msgid "The power source has been disconnected"
+msgstr "Sumber daya telah terputus"
+
+#~ msgctxt "Name"
+#~ msgid "UPower PowerDevil Backend"
+#~ msgstr "Backend UPower PowerDevil"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "Use KDE Power Management system through freedesktop.org upower daemon"
+#~ msgstr ""
+#~ "Gunakan sistem Pengelolaan Daya KDE melalui freedesktop.org upower daemon"
+
+#~ msgctxt "Description"
+#~ msgid "System policies prevent you from getting the brightness level."
+#~ msgstr "Kebijakan sistem mencegah kamu dari mendapatkan tingkat kecerahan."
+
+#~ msgctxt "Description"
+#~ msgid "System policies prevent you from getting the syspath"
+#~ msgstr "Kebijakan sistem mencegah kamu dari pendapatan syspath."
+
+#~ msgctxt "Description"
+#~ msgid ""
+#~ "System policies prevent you from getting the current battery charge limit."
+#~ msgstr "Kebijakan sistem mencegah Anda dari mendapatkan tingkat kecerahan."
+
+#~ msgctxt "Description"
+#~ msgid "System policies prevent you from setting a battery charge limit."
+#~ msgstr ""
+#~ "Kebijakan sistem mencegah Anda dari mengatur sebuah batas pengisian "
+#~ "baterai."
+
+#~ msgctxt "Comment"
+#~ msgid "Power Management Action Extension"
+#~ msgstr "Ekstensi Aksi Pengelolaan Daya"
+
+#~ msgctxt "Name"
+#~ msgid "Screen brightness"
+#~ msgstr "Kecerahan layar"
+
+#~ msgctxt "Comment"
+#~ msgid "Basic Controls for brightness"
+#~ msgstr "Kendali Dasar pada kecerahan"
+
+#~ msgctxt "Name"
+#~ msgid "Dim screen"
+#~ msgstr "Layar redup"
+
+#~ msgctxt "Comment"
+#~ msgid "Dims gradually the display on a time basis"
+#~ msgstr "Meredupkan layar secara bertahap atas dasar waktu"
+
+#~ msgctxt "Name"
+#~ msgid "Screen Energy Saving"
+#~ msgstr "Layar Hemat Energi"
+
+#~ msgctxt "Comment"
+#~ msgid "Controls DPMS settings"
+#~ msgstr "Pengesetan Kendali DPMS"
+
+#~ msgctxt "Name"
+#~ msgid "Button events handling"
+#~ msgstr "Penanganan mengenai tombol"
+
+#~ msgctxt "Comment"
+#~ msgid "Performs an action whenever a button is pressed"
+#~ msgstr "Melakukan suatu tindakan setiap kali tombol ditekan"
+
+#~ msgctxt "Name"
+#~ msgid "Keyboard backlight"
+#~ msgstr "Lampu papan keyboard"
+
+#~ msgctxt "Comment"
+#~ msgid "Basic Controls for the keyboard backlight brightness"
+#~ msgstr "Kendali dasar untuk kecerahan cahayabelakang keyboard"
+
+#~ msgctxt "Name"
+#~ msgid "Power management profile"
+#~ msgstr "Profil pengelolaan daya"
+
+#~ msgctxt "Comment"
+#~ msgid "Apply a power management profile"
+#~ msgstr "Terapkan sebuah profil pengelola daya"
+
+#~ msgctxt "Name"
+#~ msgid "Run script"
+#~ msgstr "Jalankan skrip"
+
+#~ msgctxt "Comment"
+#~ msgid "Runs a custom script"
+#~ msgstr "Menjalankan sebuah skrip kustom"
+
+#~ msgctxt "Name"
+#~ msgid "Suspend session"
+#~ msgstr "Suspensi sesi"
+
+#~ msgctxt "Comment"
+#~ msgid "Suspends the session"
+#~ msgstr "Mensuspensikan sesi"
+
+#~ msgctxt "Name"
+#~ msgid "Wireless"
+#~ msgstr "Nirkabel"
+
+#~ msgctxt "Comment"
+#~ msgid "Turns off signal-transmitting devices"
+#~ msgstr "Matikan perangkat sinyal transmisi"
+
+#~ msgctxt "Name"
+#~ msgid "Activity Power Settings"
+#~ msgstr "Pengaturan Aktivitas Daya"
+
+#~ msgctxt "Comment"
+#~ msgid "Per-Activity Power Management"
+#~ msgstr "Pengelolaan Daya Per-Aktivitas"
+
+#~ msgctxt "Name"
+#~ msgid "Advanced Power Settings"
+#~ msgstr "Pengaturan Daya Tingkat Lanjut"
+
+#~ msgctxt "Comment"
+#~ msgid "Advanced Power Management Settings"
+#~ msgstr "Pengaturan Pengelolaan Daya Tingkat-lanjut"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "system,power,power management,advanced,energy,laptop,battery,suspension,"
+#~ "AC,suspend,hibernate,lid,charge,charging,limit,charge limit,charging "
+#~ "limit,suspending,hibernating,discharge,discharging,turn off,battery "
+#~ "levels,low battery,low level,critical level,power notifications"
+#~ msgstr ""
+#~ "sistem,daya,pengelolaan daya,tingkat lanjut,energi,laptop,notebook,"
+#~ "baterai,suspensi,AC,suspensian,hibernasi,layar,lid,tutup,cas,isi,mengisi,"
+#~ "pengecasan,batas,batasan,batasan pengisian,batasan casan,mengsuspensi,"
+#~ "discharge,discharging,matikan,tingkat baterai,baterai lemah,tingkat lemah,"
+#~ "tingkat kritis,notifikasi daya"
+
+#~ msgctxt "Name"
+#~ msgid "Energy Saving"
+#~ msgstr "Hemat Energi"
+
+#~ msgctxt "Comment"
+#~ msgid "Energy Saving"
+#~ msgstr "Hemat Energi"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "system,power,power management,energy,laptop,battery,suspension,AC,suspend,"
+#~ "suspending,hibernating,hibernate,brightness,performance,lid,power saving,"
+#~ "charging,charge,discharge,discharging,dim screen,sleep,lock screen,"
+#~ "lockscreen,turn screen off,turn off,power button,power buttons,low "
+#~ "battery,plug,unplug"
+#~ msgstr ""
+#~ "sistem,daya,pengelolaan daya,energi,laptop,notebook,baterai,suspensi,AC,"
+#~ "suspensian,mengsuspensi,hibernasian,hibernasi,kecerahan,performa,lid,"
+#~ "tutup,penghematan daya,mengisi,mengecas,isi,cas,discharge,discharging,"
+#~ "layar redup,tidur,kunci layar,lockscreen,matikan layar,matikan,tombol "
+#~ "daya,tombol-tombol daya,baterai lemah,colok,colokkan,pengcolokal,lepaskan "
+#~ "colokan"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "system,power,power management,energy,laptop,battery,suspension,AC,suspend,"
+#~ "hibernate,brightness,performance,lid,activity,activities"
+#~ msgstr ""
+#~ "sistem,daya,pengelolaan daya,energi,laptop,batterai,suspensi,AC,suspen,"
+#~ "hibernasi,kecerahan,kinerja,penutup,activitas,kegiatan"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid ""
+#~| "system,power,power management,energy,laptop,battery,suspension,AC,"
+#~| "suspend,hibernate,brightness,performance,lid"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "system,power,power management,energy,laptop,battery,suspension,AC,suspend,"
+#~ "hibernate,brightness,performance,lid,screen"
+#~ msgstr ""
+#~ "sistem,daya,pengelolaan daya,energi,laptop,baterai,suspensi, AC,suspen,"
+#~ "hibernasi,kecerahan,kinerja,penutup"
+
+#~ msgctxt "Name"
+#~ msgid "AC adaptor plugged in"
+#~ msgstr "Adaptor AC tercolok"
+
+#~ msgctxt "Comment"
+#~ msgid "The power adaptor has been plugged in"
+#~ msgstr "Adaptor daya telah dicolokkan"
+
+#~ msgctxt "Name"
+#~ msgid "AC adaptor unplugged"
+#~ msgstr "Adaptor AC tercabut"
+
+#~ msgctxt "Name"
+#~ msgid "KDE Power Management System"
+#~ msgstr "Sistem Pengelolaan Daya KDE"
+
+#~ msgctxt "Name"
+#~ msgid "Internal Error"
+#~ msgstr "Error Internal"
+
+#~ msgctxt "Comment"
+#~ msgid "The KDE Power Management System has triggered an internal error"
+#~ msgstr "Sistem Pengelolaan Daya KDE telah dipicu oleh sebuah error internal"
+
+#~ msgctxt "Name"
+#~ msgid "HAL PowerDevil Backend"
+#~ msgstr "Ujung Belakang HAL PowerDevil "
+
+#~ msgctxt "Comment"
+#~ msgid "Use KDE Power Management system through freedesktop.org HAL daemon"
+#~ msgstr ""
+#~ "Gunakan sistem Manajemen Daya KDE melalui freedesktop.org HAL daemon"
+
+#~ msgctxt "Name"
+#~ msgid "Broken battery notification"
+#~ msgstr "Pemberitahuan baterai rusak"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "KDE Power Management System has detected some troubles with one of your "
+#~ "batteries"
+#~ msgstr ""
+#~ "Sistem Manajemen Daya KDE telah mendeteksi beberapa masalah dengan salah "
+#~ "satu dari baterai Anda"
+
+#~ msgctxt "Name"
+#~ msgid "Suspension inhibited"
+#~ msgstr "Suspensi dihambat"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "The suspension has been inhibited because an application requested it"
+#~ msgstr "Suspensi telah dihambat karena aplikasi memintanya"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure Energy Saving"
+#~ msgstr "Atur Hemat Energi"

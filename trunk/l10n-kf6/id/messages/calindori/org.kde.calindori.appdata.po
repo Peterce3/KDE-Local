@@ -1,0 +1,206 @@
+# Wantoyo <wantoyek@gmail.com>, 2019, 2021, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2026-04-09 00:47+0000\n"
+"PO-Revision-Date: 2022-08-26 23:44+0700\n"
+"Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
+"Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 21.12.3\n"
+
+#. (itstool) path: component/name
+#: org.kde.calindori.appdata.xml:14
+msgid "Calindori"
+msgstr "Calindori"
+
+#. (itstool) path: component/summary
+#: org.kde.calindori.appdata.xml:15
+msgid "Calendar application"
+msgstr "Aplikasi kalender"
+
+#. (itstool) path: description/p
+#: org.kde.calindori.appdata.xml:17
+msgid ""
+"Calindori is a touch friendly calendar application. It has been designed for "
+"mobile devices but it can also run on desktop environments. Users of "
+"Calindori are able to check previous and future dates and manage tasks and "
+"events."
+msgstr ""
+"Calindori adalah sebuah aplikasi kalender sentuhan yang akrab. Ini sudah "
+"dirancang untuk peranti genggam tetapi juga bisa berjalan pada lingkungan "
+"desktop. Penggunaan Calindori bisa untuk memeriksa sebelumnya dan  keakanan "
+"tanggal dan mengelola tugas dan peristiwa."
+
+#. (itstool) path: description/p
+#: org.kde.calindori.appdata.xml:18
+msgid ""
+"When executing the application for the first time, a new calendar file is "
+"created that follows the ical standard. Alternatively, users may create "
+"additional calendars or import existing ones."
+msgstr ""
+"Ketika pengeksekusian aplikasi saat pertama kali, sebuah file kalender baru "
+"telah diciptakan yang mengikuti standar ical. Selain itu, pengguna bisa "
+"menciptakan kalender tambahan atau mengimpor yang sudah ada."
+
+#. (itstool) path: description/p
+#: org.kde.calindori.appdata.xml:19
+msgid "Features:"
+msgstr "Fitur:"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:21
+msgid "Agenda"
+msgstr "Agenda"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:22
+msgid "Events"
+msgstr "Peristiwa"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:23
+msgid "Todos"
+msgstr "Kegiatan"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:24
+msgid "Multiple calendars"
+msgstr "Multipel kalender"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:25
+msgid "Import calendar"
+msgstr "Impor kalender"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.calindori.appdata.xml:43
+msgid "Calindori on Mobile"
+msgstr "Calindori di Ponsel"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.calindori.appdata.xml:47
+msgid "Calindori on Desktop"
+msgstr "Calindori di Desktop"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:108 org.kde.calindori.appdata.xml:116
+msgid "General user interface improvements and backend rework"
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.calindori.appdata.xml:131
+msgid "Improvements and fixes"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:133
+msgid ""
+"Ensure that the footer inline message is displayed on top of the content"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:134
+msgid "Show events by default only on wide screens"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:135
+msgid ""
+"On desktop, ensure that no more than two page columns are visible at the "
+"same time"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:136
+msgid "Update translations"
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.calindori.appdata.xml:144
+msgid "New features, improvements and fixes"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:146
+msgid "Show progress of month swipes"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:147
+msgid "Improve calendar month performance"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:148
+msgid "Directly open calendar files"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:149
+msgid "Show import notifications in the app footer"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:150
+msgid "Fix inline message display on desktop"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:151
+msgid "Introduce the import-calendar-data action"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:152
+msgid "Fix scheduling of repeating events"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:153
+msgid "Fix time picker display"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:154
+msgid "Add attendees support to events"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:155
+msgid "Refactor event and task editor pages"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:156
+msgid "Prevent accidental task or event deletion"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:157
+msgid "Offer attendee role editing"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:158
+msgid "Solve string puzzles"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:159
+msgid "Add a proper generic name for the application"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:160
+msgid "Offer export functionality"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:161
+msgid "Offer import on specific calendars"
+msgstr ""

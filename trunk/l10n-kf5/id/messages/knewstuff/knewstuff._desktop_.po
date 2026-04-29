@@ -1,0 +1,561 @@
+# Wantoyo <wantoyek@gmail.com>, 2018, 2019, 2020, 2021, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-10 02:43+0000\n"
+"PO-Revision-Date: 2022-09-27 17:14+0700\n"
+"Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 21.12.3\n"
+
+#: data/kmoretools-desktopfiles/angrysearch.desktop:3
+msgctxt "Name"
+msgid "ANGRYsearch"
+msgstr "ANGRYsearch"
+
+#: data/kmoretools-desktopfiles/angrysearch.desktop:48
+msgctxt "GenericName"
+msgid "Linux file search, instant results as you type"
+msgstr "Pencarian file Linux, hasil instan saat kamu mengetik"
+
+#: data/kmoretools-desktopfiles/catfish.desktop:2
+msgctxt "Name"
+msgid "Catfish File Search"
+msgstr "Catfish File Search"
+
+#: data/kmoretools-desktopfiles/catfish.desktop:47
+msgctxt "GenericName"
+msgid "File search"
+msgstr "Pencarian File"
+
+#: data/kmoretools-desktopfiles/catfish.desktop:93
+msgctxt "Comment"
+msgid "Search the file system"
+msgstr "Pencarian si sistem file"
+
+#: data/kmoretools-desktopfiles/com.obsproject.Studio.desktop:2
+msgctxt "Name"
+msgid "OBS Studio"
+msgstr "OBS Studio"
+
+#: data/kmoretools-desktopfiles/com.obsproject.Studio.desktop:42
+msgctxt "GenericName"
+msgid "Streaming/Recording Software"
+msgstr "Perangkat Lunak Perekaman/Streaming"
+
+#: data/kmoretools-desktopfiles/com.obsproject.Studio.desktop:83
+msgctxt "Comment"
+msgid "Free and Open Source Streaming/Recording Software"
+msgstr "Perangkat Lunak Perekaman/Streaming yang Gratis dan Open Source"
+
+#: data/kmoretools-desktopfiles/com.uploadedlobster.peek.desktop:2
+msgctxt "Name"
+msgid "Peek"
+msgstr "Peek"
+
+#: data/kmoretools-desktopfiles/com.uploadedlobster.peek.desktop:48
+msgctxt "GenericName"
+msgid "Animated GIF recorder"
+msgstr "Perekam GIF teranimasi"
+
+#: data/kmoretools-desktopfiles/com.uploadedlobster.peek.desktop:94
+msgctxt "Comment"
+msgid "Record short animated GIF images from your screen"
+msgstr "Pendek rekaman citra GIF teranimasi dari layarmu"
+
+#: data/kmoretools-desktopfiles/ding.desktop:4
+msgctxt "Name"
+msgid "ding"
+msgstr "ding"
+
+#: data/kmoretools-desktopfiles/ding.desktop:50
+msgctxt "GenericName"
+msgid "German<=>English Dictionary"
+msgstr "Jerman<=>Kamus Bahasa Inggris"
+
+#: data/kmoretools-desktopfiles/disk.desktop:20
+msgctxt "Name"
+msgid "Partitioner"
+msgstr "Partitioner"
+
+#: data/kmoretools-desktopfiles/disk.desktop:68
+msgctxt "GenericName"
+msgid "Partition hard disks (a YaST module)"
+msgstr "Partisi hard disk (sebuah modul YaST)"
+
+#: data/kmoretools-desktopfiles/fontinst.desktop:13
+msgctxt "Name"
+msgid "Font Management"
+msgstr "Font Management"
+
+#: data/kmoretools-desktopfiles/fontinst.desktop:61
+msgctxt "Comment"
+msgid "Font Installation, Preview and Removal"
+msgstr "Penginstalan Font, Pratinjau dan Penghapusan"
+
+#: data/kmoretools-desktopfiles/fontinst.desktop:108
+msgctxt "X-KDE-Keywords"
+msgid "font,fonts,installer,truetype,type1,bitmap"
+msgstr "font,fon,pemasang,truetype,type1,bitmap"
+
+#: data/kmoretools-desktopfiles/fontmatrix.desktop:5
+msgctxt "Name"
+msgid "Fontmatrix"
+msgstr "Fontmatrix"
+
+#: data/kmoretools-desktopfiles/fontmatrix.desktop:50
+msgctxt "Comment"
+msgid "A font manager"
+msgstr "Sebuah pengelola fon"
+
+#: data/kmoretools-desktopfiles/fontmatrix.desktop:100
+msgctxt "GenericName"
+msgid "Font Manager"
+msgstr "Pengelola Font"
+
+#: data/kmoretools-desktopfiles/fsearch.desktop:4
+msgctxt "Name"
+msgid "FSearch"
+msgstr "FSearch"
+
+#: data/kmoretools-desktopfiles/fsearch.desktop:49
+msgctxt "Comment"
+msgid "A file search application focusing on performance and advanced features"
+msgstr ""
+"Sebuah aplikasi pencarian file berfokus pada kinerja dan fitur lanjutan"
+
+#: data/kmoretools-desktopfiles/fsearch.desktop:97
+msgctxt "Keywords"
+msgid ""
+"search;fsearch;files;folders;music;video;documents;find;tool;everything;"
+msgstr "cari;fsearch;file;folder;musik;video;dokumen;temukan;alat;segalanya;"
+
+#: data/kmoretools-desktopfiles/giggle.desktop:2
+#: data/kmoretools-desktopfiles/gitg.desktop:2
+msgctxt "GenericName"
+msgid "Git repository viewer"
+msgstr "Penampil repositori Git"
+
+#: data/kmoretools-desktopfiles/giggle.desktop:53
+msgctxt "Name"
+msgid "Giggle"
+msgstr "Giggle"
+
+#: data/kmoretools-desktopfiles/giggle.desktop:100
+msgctxt "Comment"
+msgid "Git repository viewer"
+msgstr "Penampil repositori Git"
+
+#: data/kmoretools-desktopfiles/git-cola.desktop:2
+#: data/kmoretools-desktopfiles/git-cola-folder-handler.desktop:2
+msgctxt "Name"
+msgid "Git Cola"
+msgstr "Git Cola"
+
+#: data/kmoretools-desktopfiles/git-cola.desktop:50
+msgctxt "Comment"
+msgid "The highly caffeinated Git GUI"
+msgstr "Si GUI Git berkafein tinggi"
+
+#: data/kmoretools-desktopfiles/git-cola-view-history.kmt-edition.desktop:5
+msgctxt "Name"
+msgid "Git Cola (View History)"
+msgstr "Git Cola (Histori Tampilan)"
+
+#: data/kmoretools-desktopfiles/gitg.desktop:51
+msgctxt "Name"
+msgid "gitg"
+msgstr "gitg"
+
+#: data/kmoretools-desktopfiles/gitg.desktop:99
+msgctxt "Comment"
+msgid "Git repository browser"
+msgstr "Penelusur repositori Git"
+
+#: data/kmoretools-desktopfiles/gitk.kmt-edition.desktop:5
+msgctxt "Name"
+msgid "gitk"
+msgstr "gitk"
+
+#: data/kmoretools-desktopfiles/gitk.kmt-edition.desktop:53
+msgctxt "GenericName"
+msgid "gitk"
+msgstr "gitk"
+
+#: data/kmoretools-desktopfiles/gnome-search-tool.desktop:2
+msgctxt "Name"
+msgid "Search for Files..."
+msgstr "Search for Files..."
+
+#: data/kmoretools-desktopfiles/gnome-search-tool.desktop:50
+msgctxt "Comment"
+msgid "Locate documents and folders on this computer by name or content"
+msgstr ""
+"Lokasikan dokumen dan folder pada komputer ini berdasarkan nama atau konten"
+
+#: data/kmoretools-desktopfiles/gparted.desktop:3
+msgctxt "Name"
+msgid "GParted"
+msgstr "GParted"
+
+#: data/kmoretools-desktopfiles/gparted.desktop:51
+#: data/kmoretools-desktopfiles/org.kde.partitionmanager.desktop:51
+msgctxt "GenericName"
+msgid "Partition Editor"
+msgstr "Pengedit Partisi"
+
+#: data/kmoretools-desktopfiles/gparted.desktop:156
+msgctxt "Comment"
+msgid "Create, reorganize, and delete partitions"
+msgstr "Menciptakan, mengatur dan menghapus partisi"
+
+#: data/kmoretools-desktopfiles/gparted.desktop:209
+msgctxt "Keywords"
+msgid "Partition;"
+msgstr "Partisi;"
+
+#: data/kmoretools-desktopfiles/gucharmap.desktop:2
+msgctxt "GenericName"
+msgid "Character Map"
+msgstr "Peta Karakter"
+
+#: data/kmoretools-desktopfiles/gucharmap.desktop:48
+msgctxt "Name"
+msgid "GNOME Character Map"
+msgstr "GNOME Character Map"
+
+#: data/kmoretools-desktopfiles/gucharmap.desktop:93
+msgctxt "Comment"
+msgid "Insert special characters into documents"
+msgstr "Sisipkan karakter spesial ke dalam dokumen"
+
+#: data/kmoretools-desktopfiles/gucharmap.desktop:138
+msgctxt "Keywords"
+msgid "font;unicode;"
+msgstr "fon;kode unik;"
+
+#: data/kmoretools-desktopfiles/hotshots.desktop:2
+msgctxt "Name"
+msgid "HotShots"
+msgstr "HotShots"
+
+#: data/kmoretools-desktopfiles/hotshots.desktop:50
+msgctxt "Comment"
+msgid "Screenshot manager"
+msgstr "Pengelola screenshot"
+
+#: data/kmoretools-desktopfiles/hotshots.desktop:100
+msgctxt "GenericName"
+msgid "Screenshot manager"
+msgstr "Pengelola screenshot"
+
+#: data/kmoretools-desktopfiles/htop.desktop:3
+msgctxt "Name"
+msgid "Htop"
+msgstr "Htop"
+
+#: data/kmoretools-desktopfiles/htop.desktop:52
+msgctxt "Comment"
+msgid "Show System Processes"
+msgstr "Tampilkan Proses Sistem"
+
+#: data/kmoretools-desktopfiles/htop.desktop:105
+msgctxt "GenericName"
+msgid "Process Viewer"
+msgstr "Penampil Proses"
+
+#: data/kmoretools-desktopfiles/htop.desktop:154
+msgctxt "Keywords"
+msgid "system;process;task;"
+msgstr "sistem;proses;tugas;"
+
+#: data/kmoretools-desktopfiles/kaption.desktop:3
+msgctxt "Name"
+msgid "Kaption"
+msgstr "Kaption"
+
+#: data/kmoretools-desktopfiles/kaption.desktop:51
+msgctxt "Comment"
+msgid "Screen capture and editor"
+msgstr "Pengedit dan tangkapan layar"
+
+#: data/kmoretools-desktopfiles/kding.desktop:4
+msgctxt "Name"
+msgid "KDing"
+msgstr "KDing"
+
+#: data/kmoretools-desktopfiles/kding.desktop:49
+msgctxt "GenericName"
+msgid "German-English Translator"
+msgstr "Jerman-Penerjemah Inggris"
+
+#: data/kmoretools-desktopfiles/kding.desktop:95
+msgctxt "Comment"
+msgid "Translator"
+msgstr "Penerjemah"
+
+#: data/kmoretools-desktopfiles/org.gnome.clocks.desktop:2
+msgctxt "Name"
+msgid "Clocks"
+msgstr "Clocks"
+
+#: data/kmoretools-desktopfiles/org.gnome.clocks.desktop:50
+msgctxt "GenericName"
+msgid "Clocks"
+msgstr "Jam"
+
+#: data/kmoretools-desktopfiles/org.gnome.clocks.desktop:166
+msgctxt "Comment"
+msgid "Clocks for world times, plus alarms, stopwatch and a timer"
+msgstr "Jam untuk waktu dunia, plus alarm, penghitung detik dan pewaktu"
+
+#: data/kmoretools-desktopfiles/org.gnome.clocks.desktop:214
+msgctxt "Keywords"
+msgid "time;timer;alarm;world clock;stopwatch;time zone;"
+msgstr "waktu;pewaktu;alarm;jam dunia;penghitung detik;zona waktu;"
+
+#: data/kmoretools-desktopfiles/org.kde.filelight.desktop:3
+msgctxt "Name"
+msgid "Filelight"
+msgstr "Filelight"
+
+#: data/kmoretools-desktopfiles/org.kde.filelight.desktop:51
+msgctxt "GenericName"
+msgid "Disk Usage Statistics"
+msgstr "Statistik penggunaan Disk"
+
+#: data/kmoretools-desktopfiles/org.kde.filelight.desktop:103
+msgctxt "Comment"
+msgid "View disk usage information"
+msgstr "Tampilan informasi penggunaan disk"
+
+#: data/kmoretools-desktopfiles/org.kde.kcharselect.desktop:2
+msgctxt "GenericName"
+msgid "Character Selector"
+msgstr "Pemilih Karakter"
+
+#: data/kmoretools-desktopfiles/org.kde.kcharselect.desktop:54
+msgctxt "Name"
+msgid "KCharSelect"
+msgstr "KCharSelect"
+
+#: data/kmoretools-desktopfiles/org.kde.kdf.desktop:2
+msgctxt "Name"
+msgid "KDiskFree"
+msgstr "KDiskFree"
+
+#: data/kmoretools-desktopfiles/org.kde.kdf.desktop:53
+msgctxt "GenericName"
+msgid "View Disk Usage"
+msgstr "Tampilan Penggunaan Disk"
+
+#: data/kmoretools-desktopfiles/org.kde.kfind.desktop:7
+msgctxt "Name"
+msgid "KFind"
+msgstr "KFind"
+
+#: data/kmoretools-desktopfiles/org.kde.kfind.desktop:52
+msgctxt "GenericName"
+msgid "Find Files/Folders"
+msgstr "Temukan File/Folder"
+
+#: data/kmoretools-desktopfiles/org.kde.kmousetool.desktop:6
+msgctxt "Comment"
+msgid "Clicks the mouse for you, reducing the effects of RSI"
+msgstr "Pengeklikan mouse untukmu, mengurangi pengaruh RSI"
+
+#: data/kmoretools-desktopfiles/org.kde.kmousetool.desktop:54
+msgctxt "Name"
+msgid "KMouseTool"
+msgstr "KMouseTool"
+
+#: data/kmoretools-desktopfiles/org.kde.kmousetool.desktop:100
+msgctxt "GenericName"
+msgid "Automatic Mouse Click"
+msgstr "Klik Mouse Otomatis"
+
+#: data/kmoretools-desktopfiles/org.kde.ksysguard.desktop:2
+msgctxt "Name"
+msgid "KSysGuard"
+msgstr "KSysGuard"
+
+#: data/kmoretools-desktopfiles/org.kde.ksysguard.desktop:50
+msgctxt "GenericName"
+msgid "System Monitor"
+msgstr "Pemantau Sistem"
+
+#: data/kmoretools-desktopfiles/org.kde.ksysguard.desktop:99
+msgctxt "Comment"
+msgid "Monitor running processes and system performance"
+msgstr "Pemantau proses berjalan dan kinerja sistem"
+
+#: data/kmoretools-desktopfiles/org.kde.ksystemlog.desktop:10
+msgctxt "Name"
+msgid "KSystemLog"
+msgstr "KSystemLog"
+
+#: data/kmoretools-desktopfiles/org.kde.ksystemlog.desktop:59
+msgctxt "Comment"
+msgid "System log viewer tool"
+msgstr "Alat penampil catatan sistem"
+
+#: data/kmoretools-desktopfiles/org.kde.ksystemlog.desktop:108
+msgctxt "GenericName"
+msgid "System Log Viewer"
+msgstr "Penampil Catatan Sistem"
+
+#: data/kmoretools-desktopfiles/org.kde.ktimer.desktop:2
+msgctxt "GenericName"
+msgid "Countdown Launcher"
+msgstr "Peluncur Penghitungan"
+
+#: data/kmoretools-desktopfiles/org.kde.ktimer.desktop:55
+msgctxt "Name"
+msgid "KTimer"
+msgstr "KTimer"
+
+#: data/kmoretools-desktopfiles/org.kde.partitionmanager.desktop:3
+msgctxt "Name"
+msgid "KDE Partition Manager"
+msgstr "KDE Partition Manager"
+
+#: data/kmoretools-desktopfiles/org.kde.partitionmanager.desktop:100
+msgctxt "Comment"
+msgid "Manage disks, partitions and file systems"
+msgstr "Kelola disk, partisi dan sistem file "
+
+#: data/kmoretools-desktopfiles/org.kde.plasma.cuttlefish.kmt-edition.desktop:2
+msgctxt "Comment"
+msgid "List and preview available icons"
+msgstr "Daftar dan pratinjau ikon-ikon yang tersedia"
+
+#: data/kmoretools-desktopfiles/org.kde.plasma.cuttlefish.kmt-edition.desktop:50
+msgctxt "GenericName"
+msgid "Icon Browser"
+msgstr "Penelusur Ikon"
+
+#: data/kmoretools-desktopfiles/org.kde.plasma.cuttlefish.kmt-edition.desktop:101
+msgctxt "Name"
+msgid "Cuttlefish"
+msgstr "Cuttlefish"
+
+#: data/kmoretools-desktopfiles/org.kde.spectacle.desktop:2
+msgctxt "GenericName"
+msgid "Screenshot Capture Utility"
+msgstr "Utilitas Tangkapan Screenshot"
+
+#: data/kmoretools-desktopfiles/org.kde.spectacle.desktop:51
+msgctxt "Name"
+msgid "Spectacle"
+msgstr "Spectacle"
+
+#: data/kmoretools-desktopfiles/org.kde.spectacle.desktop:107
+msgctxt "Name"
+msgid "Capture Entire Desktop"
+msgstr "Capture Entire Desktop"
+
+#: data/kmoretools-desktopfiles/org.kde.spectacle.desktop:156
+msgctxt "Name"
+msgid "Capture Current Monitor"
+msgstr "Capture Current Monitor"
+
+#: data/kmoretools-desktopfiles/org.kde.spectacle.desktop:205
+msgctxt "Name"
+msgid "Capture Active Window"
+msgstr "Capture Active Jendela"
+
+#: data/kmoretools-desktopfiles/org.kde.spectacle.desktop:254
+msgctxt "Name"
+msgid "Capture Rectangular Region"
+msgstr "Capture Rectangular Region"
+
+#: data/kmoretools-desktopfiles/qgit.kmt-edition.desktop:10
+msgctxt "Name"
+msgid "QGit"
+msgstr "QGit"
+
+#: data/kmoretools-desktopfiles/qgit.kmt-edition.desktop:58
+msgctxt "GenericName"
+msgid "QGit"
+msgstr "QGit"
+
+#: data/kmoretools-desktopfiles/qgit.kmt-edition.desktop:106
+msgctxt "Comment"
+msgid "git repository browser"
+msgstr "penelusur repositori git"
+
+#: data/kmoretools-desktopfiles/shutter.desktop:3
+msgctxt "Name"
+msgid "Shutter"
+msgstr "Shutter"
+
+#: data/kmoretools-desktopfiles/shutter.desktop:51
+msgctxt "GenericName"
+msgid "Screenshot Tool"
+msgstr "Alat Screenshot"
+
+#: data/kmoretools-desktopfiles/shutter.desktop:100
+msgctxt "Comment"
+msgid "Capture, edit and share screenshots"
+msgstr "Tangkap, edit dan berbagi screenshot"
+
+#: data/kmoretools-desktopfiles/simplescreenrecorder.desktop:3
+msgctxt "Name"
+msgid "SimpleScreenRecorder"
+msgstr "SimpleScreenRecorder"
+
+#: data/kmoretools-desktopfiles/simplescreenrecorder.desktop:47
+msgctxt "Comment"
+msgid "A feature-rich screen recorder that supports X11 and OpenGL"
+msgstr "Sebuah perekam layar kaya fitur yang mendukung X11 dan OpenGL"
+
+#: data/kmoretools-desktopfiles/simplescreenrecorder.desktop:95
+msgctxt "Keywords"
+msgid "screen recorder;screencast;live streaming;"
+msgstr "perekam layar;screencast;streaming live;"
+
+#: data/kmoretools-desktopfiles/vokoscreenNG.desktop:2
+msgctxt "Comment"
+msgid "screencast"
+msgstr "screencast"
+
+#: data/kmoretools-desktopfiles/vokoscreenNG.desktop:43
+msgctxt "Name"
+msgid "VokoscreenNG"
+msgstr "VokoscreenNG"
+
+#: data/kmoretools-desktopfiles/vokoscreenNG.desktop:87
+msgctxt "Keywords"
+msgid "Audio;Video;Recorder;Screencast;"
+msgstr "Audio;Video;Recorder;Screencast;"
+
+#: data/kmoretools-desktopfiles/xfce4-taskmanager.desktop:2
+msgctxt "Name"
+msgid "Task Manager"
+msgstr "Task Manager"
+
+#: data/kmoretools-desktopfiles/xfce4-taskmanager.desktop:50
+msgctxt "Comment"
+msgid "Easy to use task manager"
+msgstr "Mudah menggunakan task manager"
+
+#: data/kmoretools-desktopfiles/xfce4-taskmanager.desktop:99
+msgctxt "GenericName"
+msgid "Task Manager"
+msgstr "Task Manager"
+
+#: src/tools/knewstuff-dialog/org.kde.knewstuff-dialog.desktop:5
+msgctxt "Comment"
+msgid "Showcase for KNewStuff add-on downloading functionality"
+msgstr ""
+
+#: src/tools/knewstuff-dialog/org.kde.knewstuff-dialog.desktop:42
+msgctxt "Name"
+msgid "KNewStuff Dialog"
+msgstr ""

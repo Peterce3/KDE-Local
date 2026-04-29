@@ -1,0 +1,1656 @@
+#
+# wantoyo <wantoyek@gmail.com>, 2019, 2020, 2021, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 16:24+0000\n"
+"PO-Revision-Date: 2022-10-27 14:04+0700\n"
+"Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 22.08.1\n"
+
+#. Tag: title
+#: index.docbook:8
+#, no-c-format
+msgid "<title>Custom Shortcuts</title>"
+msgstr "<title>Pintasan Kustom</title>"
+
+#. Tag: author
+#: index.docbook:12
+#, no-c-format
+msgid "<firstname>Subhashish</firstname> <surname>Pradhan</surname>"
+msgstr "<firstname>Subhashish</firstname> <surname>Pradhan</surname>"
+
+#. Tag: author
+#: index.docbook:13
+#, no-c-format
+msgid "&TC.Hollingsworth; &TC.Hollingsworth.mail;"
+msgstr "&TC.Hollingsworth; &TC.Hollingsworth.mail;"
+
+#. Tag: trans_comment
+#: index.docbook:14
+#, no-c-format
+msgid "ROLES_OF_TRANSLATORS"
+msgstr ""
+"<othercredit role=\"translator\"><firstname>Wantoyo</firstname><surname></"
+"surname><affiliation><address><email>wantoyek@gmail.com</email></address></"
+"affiliation><contrib>Terjemahan</contrib></othercredit>"
+
+#. Tag: holder
+#: index.docbook:19
+#, no-c-format
+msgid "Subhashish Pradhan"
+msgstr "Subhashish Pradhan"
+
+#. Tag: holder
+#: index.docbook:23
+#, no-c-format
+msgid "&TC.Hollingsworth;"
+msgstr "&TC.Hollingsworth;"
+
+#. Tag: date
+#: index.docbook:27
+#, no-c-format
+msgid "2021-12-21"
+msgstr ""
+
+#. Tag: releaseinfo
+#: index.docbook:28
+#, fuzzy, no-c-format
+#| msgid "Plasma 5.8"
+msgid "Plasma 5.24"
+msgstr "Plasma 5.8"
+
+#. Tag: keyword
+#: index.docbook:31
+#, no-c-format
+msgid "<keyword>KDE</keyword>"
+msgstr "<keyword>KDE</keyword>"
+
+#. Tag: keyword
+#: index.docbook:32
+#, no-c-format
+msgid "Systemsettings"
+msgstr "Systemsettings"
+
+#. Tag: keyword
+#: index.docbook:33
+#, no-c-format
+msgid "shortcuts"
+msgstr "pintasan"
+
+#. Tag: keyword
+#: index.docbook:34
+#, no-c-format
+msgid "hotkeys"
+msgstr "hotkeys"
+
+#. Tag: keyword
+#: index.docbook:35
+#, no-c-format
+msgid "<keyword>Custom Shortcuts</keyword>"
+msgstr "<keyword>Pintasan Kustom</keyword>"
+
+#. Tag: keyword
+#: index.docbook:36
+#, no-c-format
+msgid "khotkeys"
+msgstr "khotkeys"
+
+#. Tag: title
+#: index.docbook:41
+#, no-c-format
+msgid "Introduction"
+msgstr "Pengenalan"
+
+#. Tag: para
+#: index.docbook:43
+#, no-c-format
+msgid ""
+"The <application>Custom Shortcuts</application> &systemsettings; module "
+"allows you to configure custom keyboard shortcuts and mouse gestures. You "
+"can use them to control applications, run specific commands, and more."
+msgstr ""
+"Modul &systemsettings; <application>Pintasan Kustom</application> "
+"memungkinkanmu untuk mengkonfigurasikan pintasan keyboard dan gestur mouse. "
+"Kamu bisa menggunakannya untuk mengendalikan aplikasi, jalankan perintah "
+"tertentu, dan selebihnya."
+
+#. Tag: title
+#: index.docbook:51
+#, no-c-format
+msgid "Managing Shortcuts and Groups"
+msgstr "Mengelola Pintasan dan Grup"
+
+#. Tag: title
+#: index.docbook:54
+#, no-c-format
+msgid "Adding Groups"
+msgstr "Menambahkan Grup"
+
+#. Tag: para
+#: index.docbook:56
+#, no-c-format
+msgid ""
+"The module allows to you to sort related shortcuts into Groups. For "
+"instance, if you have some shortcuts that relate to your music player, you "
+"could create a group for them called <replaceable>Music Player</replaceable>."
+msgstr ""
+"Modul ini memungkinkanmu untuk mengurutkan pintasan terkait ke dalam Grup. "
+"Misalnya, jika kamu memiliki beberapa pintasan yang terkait dengan pemutar "
+"musikmu, kamu bisa ciptakan grup untuk mereka yang disebut "
+"<replaceable>Pemutar Musik</replaceable>."
+
+#. Tag: para
+#: index.docbook:61
+#, no-c-format
+msgid ""
+"To add a new group, click on the <guibutton>Edit</guibutton> button below "
+"the left pane and select the <guimenuitem>New Group</guimenuitem> option."
+msgstr ""
+"Untuk menambahkan sebuah grup baru, klik pada tombol <guibutton>Edit</"
+"guibutton> bagian bawah panel kiri dan pilih opsi <guimenuitem>Grup Baru</"
+"guimenuitem>."
+
+#. Tag: title
+#: index.docbook:67
+#, no-c-format
+msgid "Adding Shortcuts"
+msgstr "Menambahkan Pintasan"
+
+#. Tag: para
+#: index.docbook:69
+#, no-c-format
+msgid ""
+"To add a new shortcut, click on the <guibutton>Edit</guibutton> button below "
+"the left pane and select the <guisubmenu>New</guisubmenu> option."
+msgstr ""
+"Untuk menambahkan pintasan baru, klik pada tombol <guibutton>Edit</"
+"guibutton> bagian bawah panel kiri dan pilih opsi <guisubmenu>New</"
+"guisubmenu>."
+
+#. Tag: para
+#: index.docbook:72
+#, no-c-format
+msgid ""
+"The first menu that appears allows you to select the type of trigger. The "
+"following options are available:"
+msgstr ""
+"Menu pertama yang muncul memungkinkanmu untuk memilih tipe pemicu. Berikut "
+"ini opsi yang tersedia:"
+
+#. Tag: guisubmenu
+#: index.docbook:78
+#, no-c-format
+msgid "<guisubmenu>Global Shortcut</guisubmenu>"
+msgstr "<guisubmenu>Pintasan Global</guisubmenu>"
+
+#. Tag: para
+#: index.docbook:79
+#, no-c-format
+msgid ""
+"These are standard keyboard shortcuts that will be recognized anywhere, as "
+"long as a &kde; &plasma; Workspace is running."
+msgstr ""
+"Ini adalah pintasan keyboard standar yang akan dikenali di mana saja, selama "
+"&plasma; &kde; Workspace sedang berjalan."
+
+#. Tag: guisubmenu
+#: index.docbook:84
+#, no-c-format
+msgid "<guisubmenu>Window Action</guisubmenu>"
+msgstr "<guisubmenu>Aksi Jendela</guisubmenu>"
+
+#. Tag: para
+#: index.docbook:85
+#, no-c-format
+msgid ""
+"Window Actions are triggers that occur when something happens to a "
+"particular window, like when it appears, gains focus, or is closed."
+msgstr ""
+"Aksi Jendela adalah pemicu yang terjadi ketika sesuatu terjadi pada jendela "
+"tertentu, seperti ketika ia muncul, mendapatkan fokus, atau ditutup."
+
+#. Tag: guisubmenu
+#: index.docbook:91
+#, no-c-format
+msgid "Mouse Gesture Action"
+msgstr "Aksi Gestur Mouse"
+
+#. Tag: para
+#: index.docbook:92
+#, no-c-format
+msgid ""
+"A mouse gesture action is triggered when a particular movement of the mouse "
+"(or touchpad or touchscreen) is performed."
+msgstr ""
+"Sebuah aksi gestur mouse yang dipicu ketika sedang menggerakkan mouse (atau "
+"touchpad atau touchscreen) yang telah dilakukan."
+
+#. Tag: para
+#: index.docbook:98
+#, no-c-format
+msgid ""
+"Once you've selected the type of trigger, another submenu appears that "
+"allows you to select an action type. The following types are available:"
+msgstr ""
+"Setelah kamu memilih jenis pemicu, muncul submenu lain yang memungkinkanmu "
+"memilih jenis aksi. Jenis berikut ini yang tersedia:"
+
+#. Tag: guimenuitem
+#: index.docbook:104
+#, no-c-format
+msgid "Command/URL"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:105
+#, no-c-format
+msgid ""
+"This action will launch a command or open a &URL; when the shortcut is "
+"triggered."
+msgstr ""
+"Aksi ini akan meluncurkan sebuah perintah atau membuka sebuah &URL; ketika "
+"pintasan dipicu."
+
+#. Tag: guimenuitem
+#: index.docbook:110
+#, fuzzy, no-c-format
+#| msgid "<term>&DBus; Command</term>"
+msgid "D-Bus Command"
+msgstr "<term>Perintah &DBus;</term>"
+
+#. Tag: para
+#: index.docbook:111
+#, fuzzy, no-c-format
+#| msgid ""
+#| "This action will call a &DBus; method in a running application or system "
+#| "daemon. For more information on &DBus;, see the <ulink url=\"http://"
+#| "techbase.kde.org/Development/Tutorials/D-Bus/Introduction\">&DBus; "
+#| "Introduction on &kde; TechBase</ulink>."
+msgid ""
+"This action will call a &DBus; method in a running application or system "
+"daemon. For more information, see the <ulink url=\"https://develop.kde.org/"
+"docs/d-bus/introduction_to_dbus/\">Introduction to &DBus; on &kde; developer "
+"platform</ulink>."
+msgstr ""
+"Aksi ini akan memanggil sebuah metode &DBus; dalam aplikasi yang berjalan "
+"atau daemon sistem. Untuk informasi selebihnya pada &DBus;, lihatlah <ulink "
+"url=\"http://techbase.kde.org/Development/Tutorials/D-Bus/Introduction"
+"\">&DBus; Introduction pada &kde; TechBase</ulink>."
+
+#. Tag: guimenuitem
+#: index.docbook:118
+#, no-c-format
+msgid "<guimenuitem>Send Keyboard Input</guimenuitem>"
+msgstr "<guimenuitem>Kirim Input Keyboard</guimenuitem>"
+
+#. Tag: para
+#: index.docbook:119
+#, no-c-format
+msgid ""
+"This action will send keyboard input to the currently running application, "
+"just as if you had typed it in yourself."
+msgstr ""
+"Aksi ini akan mengirimkan input keyboard ke aplikasi yang berjalan saat ini, "
+"sama seperti jika kamu mengetiknya sendiri."
+
+#. Tag: para
+#: index.docbook:125
+#, no-c-format
+msgid ""
+"Once you've selected the action type, you can then edit the shortcut to your "
+"liking. See <xref linkend=\"shortcuts\"/> for more information."
+msgstr ""
+"Setelah kamu memilih tipe aksi, kemudian kamu bisa mengedit pintasan yang "
+"kamu sukai. Lihatlah <xref linkend=\"shortcuts\"/> untuk informasi "
+"selebihnya."
+
+#. Tag: title
+#: index.docbook:131
+#, no-c-format
+msgid "Deleting Shortcuts and Groups"
+msgstr "Menghapus Pintasan dan Grup"
+
+#. Tag: para
+#: index.docbook:133
+#, no-c-format
+msgid ""
+"To delete a shortcut or group, select it, then click on the <guibutton>Edit</"
+"guibutton> button below the left pane, and select the <guimenuitem>Delete</"
+"guimenuitem> option."
+msgstr ""
+"Untuk menghapus pintasan atau grup, pilihlah itu, kemudian klik pada tombol "
+"<guibutton>Edit</guibutton> bagian bawah panel kiri, dan pilihlah opsi "
+"<guimenuitem>Hapus</guimenuitem>."
+
+#. Tag: title
+#: index.docbook:140
+#, no-c-format
+msgid "Exporting Groups"
+msgstr "Mengekspor Grup"
+
+#. Tag: para
+#: index.docbook:142
+#, no-c-format
+msgid ""
+"You can export a group, so you can save the shortcuts contained within and "
+"use them on another computer or maintain a backup."
+msgstr ""
+"Kamu bisa mengekspor sebuah grup, sehingga kamu bisa menyimpan seisi "
+"pintasan dan menggunakannya pada komputer lainnya atau memelihara sebuah "
+"cadangan."
+
+#. Tag: para
+#: index.docbook:145
+#, no-c-format
+msgid ""
+"To export a group, select the group to be exported, then click on the "
+"<guibutton>Edit</guibutton> button below the left pane and select the "
+"<guimenuitem>Export Group...</guimenuitem> option, which opens a new window "
+"that lets you define some options about the exported group. The following "
+"options are available:"
+msgstr ""
+"Untuk mengekspor grup, pilih grup yang akan diekspor, lalu klik pada tombol "
+"<guibutton>Edit</guibutton> di bawah panel kiri dan pilih opsi "
+"<guimenuitem>Ekspor Grup...</guimenuitem>, yang membuka jendela baru yang "
+"memungkinkanmu menentukan beberapa opsi tentang grup yang diekspor. Berikut "
+"ini opsi yang tersedia:"
+
+#. Tag: guilabel
+#: index.docbook:154
+#, no-c-format
+msgid "Export Actions"
+msgstr "Aksi Ekspor"
+
+#. Tag: para
+#: index.docbook:155
+#, no-c-format
+msgid ""
+"This allows you to select the state the shortcuts will be in when they are "
+"imported later. Select <guilabel>Actual State</guilabel> to maintain their "
+"current state, <guilabel>Enabled</guilabel> to ensure they are all enabled, "
+"or <guilabel>Disabled</guilabel> to ensure they are all disabled."
+msgstr ""
+"Ini memungkinkan kamu untuk memilih status pintasan ketika diimpor nanti. "
+"Pilih <guilabel>Keadaan Sebenarnya</guilabel> untuk memelihara kondisi saat "
+"ini, <guilabel>Difungsikan</guilabel> untuk memastikan semuanya difungsikan, "
+"atau <guilabel>Dinonfungsikan</guilabel> untuk memastikan semuanya "
+"dinonfungsikan."
+
+#. Tag: guilabel
+#: index.docbook:163
+#, no-c-format
+msgid "<guilabel>Id</guilabel>"
+msgstr "<guilabel>Id</guilabel>"
+
+#. Tag: para
+#: index.docbook:164
+#, no-c-format
+msgid ""
+"Here you may enter text to identify the group. If the group is included by "
+"default, this text may be filled in by default."
+msgstr ""
+"Di sini kamu bisa memasukkan teks untuk mengidentifikasi grup. Jika grup "
+"disertakan menurut bakunya, teks ini dapat diisi secara baku."
+
+#. Tag: guilabel
+#: index.docbook:169
+#, no-c-format
+msgid "Allow Merging"
+msgstr "Bolehkan Penggabungan"
+
+#. Tag: para
+#: index.docbook:170
+#, no-c-format
+msgid ""
+"This defines what happens if the group already exists on the system the "
+"exported group is imported to. When enabled, any new actions will be added "
+"to the group on the target system, while actions that have the same name but "
+"a different configuration will updated with the configuration from the "
+"imported file. When disabled, the module will refuse to import the file."
+msgstr ""
+"Ini menentukan apa yang terjadi jika grup sudah ada pada sistem, grup yang "
+"diekspor maupun yang diimpor. Saat difungsikan, aksi baru apa pun akan "
+"ditambahkan ke grup pada sistem target, sementara aksi yang memiliki nama "
+"yang sama tetapi konfigurasi yang berbeda akan diperbarui dengan konfigurasi "
+"dari file yang diimpor. Saat dinonfungsikan, modul akan menolak untuk "
+"mengimpor file."
+
+#. Tag: guilabel
+#: index.docbook:179
+#, no-c-format
+msgid "Filename"
+msgstr "Nama-file"
+
+#. Tag: para
+#: index.docbook:180
+#, no-c-format
+msgid ""
+"Here you may enter the filename you wish to export the shortcut to. You may "
+"also select the <inlinemediaobject><imageobject><imagedata fileref="
+"\"document-open.png\" format=\"PNG\"/></imageobject></inlinemediaobject> "
+"button to the right of the text box to open the File dialog and select a "
+"file from there."
+msgstr ""
+"Di sini kamu bisa memasukkan nama file yang ingin kamu ekspor pintasannya. "
+"Kamu juga dapat memilih tombol <inlinemediaobject><imageobject><imagedata "
+"fileref=\"document-open.png\" format=\"PNG\"/></imageobject></"
+"inlinemediaobject> ke sebelah kanan kotak teks untuk membuka dialog File dan "
+"memilih file dari situ."
+
+#. Tag: para
+#: index.docbook:186
+#, fuzzy, no-c-format
+#| msgid ""
+#| "Exported files use the extension <literal>.khotkeys</literal> by default."
+msgid ""
+"Exported files use the extension <literal role=\"extension\">.khotkeys</"
+"literal> by default."
+msgstr ""
+"File-file yang diekspor menggunakan ekstensi <literal>.khotkeys</literal> "
+"secara bakunya."
+
+#. Tag: screeninfo
+#: index.docbook:194
+#, no-c-format
+msgid "Exporting a Group"
+msgstr "Mengekspor sebuah Grup"
+
+#. Tag: phrase
+#: index.docbook:197
+#, no-c-format
+msgid "The Export Group dialog."
+msgstr "Dialog Ekspor Grup."
+
+#. Tag: para
+#: index.docbook:198
+#, no-c-format
+msgid "Exporting a group of shortcuts."
+msgstr "Mengekspor sebuah grup pintasan."
+
+#. Tag: title
+#: index.docbook:205
+#, no-c-format
+msgid "Importing Groups"
+msgstr "Mengimpor Grup"
+
+#. Tag: para
+#: index.docbook:207
+#, fuzzy, no-c-format
+#| msgid ""
+#| "To import a group, click the <guibutton>Edit</guibutton> button below the "
+#| "left pane and select <guilabel>Import...</guilabel>. A file selection "
+#| "dialog opens that permits you to locate a file previously created using "
+#| "the Export function."
+msgid ""
+"To import a group, click the <guibutton>Edit</guibutton> button below the "
+"left pane and select <guimenuitem>Import...</guimenuitem>. A file selection "
+"dialog opens that permits you to locate a file previously created using the "
+"Export function."
+msgstr ""
+"Untuk mengimpor sebuah grup, klik tombol <guibutton>Edit</guibutton> bagian "
+"bawah panel kiri dan pilih <guilabel>Impor...</guilabel>. Sebuah dialog "
+"pemilihan file membukakan izin kamu untuk menempatkan file yang diciptakan "
+"sebelumnya yang menggunakan fungsi Ekspor."
+
+#. Tag: title
+#: index.docbook:218
+#, no-c-format
+msgid "Modifying Groups"
+msgstr "Memodifikasi Grup"
+
+#. Tag: para
+#: index.docbook:220 index.docbook:271
+#, no-c-format
+msgid ""
+"In the left section of the window, the default shortcuts are categorized "
+"into groups. These groups can be expanded by clicking the arrow beside them "
+"to reveal the shortcuts."
+msgstr ""
+"Di bagian kiri jendela, pintasan baku dikategorikan ke dalam grup. Grup "
+"tersebut dapat diperluas dengan mengeklik panah di sebelahnya untuk membuka "
+"pintasan."
+
+#. Tag: para
+#: index.docbook:224
+#, no-c-format
+msgid ""
+"When you click on a group, you are presented with two tabs to configure the "
+"group itself. The <guilabel>Comment</guilabel> allows you to store notes "
+"about the group, and are not actually used by the system for anything. The "
+"<guilabel>Conditions</guilabel> tab allows you to restrict which windows a "
+"group of shortcuts works with."
+msgstr ""
+"Ketika kamu mengeklik pada sebuah grup, kamu akan diberikan dua tab untuk "
+"mengkonfigurasi grup itu sendiri. <guilabel>Komentar</guilabel> memungkinkan "
+"kamu untuk menyimpan catatan tentang grup, dan sebenarnya tidak digunakan "
+"oleh sistem untuk apa pun. Tab <guilabel>Kondisi</guilabel> memungkinkan "
+"kamu untuk membatasi jendela di mana sebuah pintasan grup yang bekerja "
+"dengannya."
+
+#. Tag: screeninfo
+#: index.docbook:231
+#, no-c-format
+msgid "<screeninfo>The Comment Tab</screeninfo>"
+msgstr "<screeninfo>Tab Komentar</screeninfo>"
+
+#. Tag: phrase
+#: index.docbook:234
+#, no-c-format
+msgid "The Comment tab in a group."
+msgstr "Tab Komentar dalam sebuah grup."
+
+#. Tag: para
+#: index.docbook:235
+#, no-c-format
+msgid "Modifying a group's comment."
+msgstr "Memodifikasi sebuah komentar grup."
+
+#. Tag: para
+#: index.docbook:239
+#, no-c-format
+msgid ""
+"Conditions are displayed in a tree, the top level of which is <guilabel>And</"
+"guilabel>. All conditions beneath <guilabel>And</guilabel> must be satisfied "
+"for shortcuts in the group to be triggered."
+msgstr ""
+"Kondisi ditampilkan dalam sebuah ranting, tingkat atas adalah <guilabel>Dan</"
+"guilabel>. Semua kondisi di bawah <guilabel>Dan</guilabel> mestinya dipenuhi "
+"agar pintasan dalam grup dipicu."
+
+#. Tag: para
+#: index.docbook:243
+#, no-c-format
+msgid ""
+"You may add additional groups of conditions by clicking the <guibutton>New</"
+"guibutton> drop down box to the right of the tree of conditions. Types of "
+"groups include the aforementioned <guimenuitem>And</guimenuitem>, "
+"<guimenuitem>Or</guimenuitem>, in which only one member of the group must be "
+"satisfied, or <guimenuitem>Not</guimenuitem>, in which the inverse of all "
+"members will trigger the shortcuts in the group."
+msgstr ""
+"Kamu bisa menambahkan kondisi grup tambahan dengan mengeklik "
+"<guibutton>Baru</guibutton> kotak tarik turun di sebelah kanan pada ranting "
+"kondisi. Tipe grup tersebut di atas termasuk <guimenuitem>Dan</guimenuitem>, "
+"<guimenuitem>Atau</guimenuitem>, yang mana hanya satu anggota grup yang "
+"harus puas, atau <guimenuitem>Tidak</guimenuitem>, yang mana kebalikan dari "
+"semua anggota akan memicu pintasan di dalam grup."
+
+#. Tag: para
+#: index.docbook:250
+#, no-c-format
+msgid ""
+"To add a window definition to the list, press the <guibutton>New</guibutton> "
+"button. You may select <guimenuitem>Active Window...</guimenuitem> if you "
+"want the shortcut to be triggered only if the specified window currently has "
+"focus, or you may select <guimenuitem>Existing Window...</guimenuitem> if "
+"you want the shortcut to be triggered as long as that window is open , "
+"regardless of whether or not you are using it. Selecting either of these "
+"options opens a window where you can edit the window definitions."
+msgstr ""
+"Untuk menambahkan definisi jendela ke daftar, tekan tombol <guibutton>Baru</"
+"guibutton>. Kamu bisa memilih <guimenuitem>Jendela Aktif...</guimenuitem> "
+"jika kamu ingin pintasan dipicu hanya apakah jendela yang ditentukan saat "
+"ini fokus, atau kamu bisa memilih <guimenuitem>Jendela yang Ada...</"
+"guimenuitem> jika kamu ingin pintasan terpicu selama jendela itu terbuka, "
+"terlepas dari apakah kamu menggunakannya atau tidak. Memilih salah satu dari "
+"opsi ini membuka jendela tempat kamu bisa mengedit definisi jendela."
+
+#. Tag: para
+#: index.docbook:258
+#, no-c-format
+msgid ""
+"Click the <guibutton>Edit...</guibutton> button to edit an existing set of "
+"window definitions. A window opens with the window definition editor. For "
+"more information, see <xref linkend=\"windows\"/>."
+msgstr ""
+"Klik tombol <guibutton>Edit...</guibutton> untuk mengedit sebuah set yang "
+"ada pada definisi jendela. Sebuah jendela terbuka dengan pengedit definisi "
+"jendela. Untuk informasi selebihnya, lihat see <xref linkend=\"windows\"/>."
+
+#. Tag: para
+#: index.docbook:262
+#, no-c-format
+msgid ""
+"To remove a window definition from the conditions list, click the "
+"<guibutton>Delete</guibutton> button."
+msgstr ""
+"Untuk menghapus sebuah definisi jendela dari daftar kondisi, klik tombol "
+"<guibutton>Hapus</guibutton>."
+
+#. Tag: title
+#: index.docbook:269
+#, no-c-format
+msgid "Modifying Shortcuts"
+msgstr "Memodifikasi Pintasan"
+
+#. Tag: para
+#: index.docbook:275
+#, no-c-format
+msgid ""
+"By default the groups <guilabel>KMenuEdit</guilabel>, <guilabel>Konqueror "
+"Gestures</guilabel> and <guilabel>Examples</guilabel> are installed. "
+"Applications can provide additional shortcuts, &eg; &spectacle; adds a group "
+"<guilabel>Screenshots</guilabel>. This group, when expanded, reveals several "
+"shortcut configurations like <guilabel>Start Screenshot Tool</guilabel> "
+"which, when selected, reveals section on the right side, with three tabs:"
+msgstr ""
+"Sebagai baku, grup <guilabel>KMenuEdit</guilabel>, <guilabel>Gestur "
+"Konqueror</guilabel> dan <guilabel>Examples</guilabel> telah terinstal. "
+"Aplikasi bisa menyediakan pintasan tambahan, &eg; &spectacle; menambahkan "
+"sebuah grup <guilabel>Screenshots</guilabel>. Grup ini, ketika diperluas, "
+"mengungkapkan macam konfigurasi pintasan seperti <guilabel>Mulaikan Alat "
+"Screenshot</guilabel> yang mana, ketika dipilih, mengungkapkan bagian pada "
+"sisi yang benar, dengan tiga tab:"
+
+#. Tag: title
+#: index.docbook:284
+#, no-c-format
+msgid "<title>The Comment Tab</title>"
+msgstr "<title>Tab Komentar</title>"
+
+#. Tag: para
+#: index.docbook:286
+#, no-c-format
+msgid ""
+"The <guilabel>Comment</guilabel> tab allows you to describe how to use the "
+"shortcut, what it does, or anything else you might want to include."
+msgstr ""
+"Tab <guilabel>Komentar</guilabel> memungkinkanmu menjelaskan bagaimana cara "
+"menggunakan pintasan, apa fungsinya, atau apa pun yang mungkin ingin kamu "
+"sertakan."
+
+#. Tag: title
+#: index.docbook:292
+#, no-c-format
+msgid "The Trigger Tab"
+msgstr "Tab Pemicu"
+
+#. Tag: para
+#: index.docbook:293
+#, no-c-format
+msgid ""
+"The <guilabel>Trigger</guilabel> tab contains the trigger configuration, "
+"which depends on the type of trigger specified:"
+msgstr ""
+"Tab <guilabel>Pemicu</guilabel> berisi konfigurasi pemicu, yang tergantung "
+"pada tipe pemicu yang ditentukan:"
+
+#. Tag: term
+#: index.docbook:299
+#, no-c-format
+msgid "<term>Global Shortcut</term>"
+msgstr "<term>Pintasan Global</term>"
+
+#. Tag: para
+#: index.docbook:302
+#, no-c-format
+msgid ""
+"To modify a keyboard shortcut, click on the button that contains a wrench, "
+"and then enter the desired keyboard shortcut. To erase the shortcut, click "
+"on the button with the <inlinemediaobject><imageobject><imagedata fileref="
+"\"oxygen-22x22-edit-clear-locationbar-rtl.png\" format=\"PNG\"/></"
+"imageobject></inlinemediaobject> icon to the right of the change shortcut "
+"button."
+msgstr ""
+"Untuk memodifikasi pintasan keyboard, klik tombol yang bergambar kunci "
+"inggris, lalu masukkan pintasan keyboard yang diinginkan. Untuk menghapus "
+"pintasan, klik pada tombol dengan ikon "
+"<inlinemediaobject><imageobject><imagedata fileref=\"oxygen-22x22-edit-clear-"
+"locationbar-rtl.png\" format=\"PNG\"/></imageobject></inlinemediaobject> di "
+"sebelah kanan tombol pengubah pintasan."
+
+#. Tag: screeninfo
+#: index.docbook:308
+#, no-c-format
+msgid "Modifying a Keyboard Trigger"
+msgstr "Memodifikasi sebuah Pemicu Keyboard"
+
+#. Tag: phrase
+#: index.docbook:311
+#, no-c-format
+msgid "The Trigger tab for a keyboard shortcut."
+msgstr "Tab Pemicu untuk sebuah pintasan keyboard."
+
+#. Tag: para
+#: index.docbook:312
+#, no-c-format
+msgid "Modifying a trigger for a keyboard shortcut."
+msgstr "Memodifikasi pemicu untuk pintasan keyboard."
+
+#. Tag: term
+#: index.docbook:320
+#, no-c-format
+msgid "<term>Window Action</term>"
+msgstr "<term>Aksi Jendela</term>"
+
+#. Tag: para
+#: index.docbook:323
+#, no-c-format
+msgid "Window actions contain several options:"
+msgstr "Aksi jendela berisi bermacam opsi:"
+
+#. Tag: guilabel
+#: index.docbook:328
+#, no-c-format
+msgid "Trigger When"
+msgstr "Picu Ketika"
+
+#. Tag: para
+#: index.docbook:331
+#, no-c-format
+msgid ""
+"This configures the particular window action that must occur for the "
+"shortcut to be triggered. The following options are available:"
+msgstr ""
+"Ini mengkonfigurasikan aksi jendela tertentu yang harus terjadi untuk "
+"pintasan yang akan dipicu. Opsi berikut ini yang tersedia:"
+
+#. Tag: para
+#: index.docbook:336
+#, no-c-format
+msgid ""
+"<guilabel>Window appears</guilabel> - Triggered when a window is opened."
+msgstr ""
+"<guilabel>Jendela muncul</guilabel> - Dipicu ketika sebuah jendela dibuka."
+
+#. Tag: para
+#: index.docbook:339
+#, no-c-format
+msgid ""
+"<guilabel>Window disappears</guilabel> - Triggered when a window is closed."
+msgstr ""
+"<guilabel>Jendela menghilang</guilabel> - Dipicu ketika sebuah jendela "
+"ditutup."
+
+#. Tag: para
+#: index.docbook:342
+#, no-c-format
+msgid ""
+"<guilabel>Window gets focus</guilabel> - Triggered when you switch to a "
+"window."
+msgstr ""
+"<guilabel>Jendela mendapatkan fokus</guilabel> - Dipicu ketika kamu beralih "
+"ke sebuah jendela."
+
+#. Tag: para
+#: index.docbook:345
+#, no-c-format
+msgid ""
+"<guilabel>Window loses focus</guilabel> - Triggered when you switch away "
+"from a window."
+msgstr ""
+"<guilabel>Jendela kehilangan fokus</guilabel> - Dipicu ketika kamu beralih "
+"meninggalkan dari sebuah jendela."
+
+#. Tag: guilabel
+#: index.docbook:354
+#, no-c-format
+msgid "Window"
+msgstr "Jendela"
+
+#. Tag: para
+#: index.docbook:355
+#, no-c-format
+msgid ""
+"This is where you define the actual window or windows the trigger applies "
+"to. For more information, see <xref linkend=\"windows\"/>"
+msgstr ""
+"Ini adalah di mana kamu menentukan jendela yang sebenarnya atau jendela yang "
+"diterapkan pemicunya. Untuk informasi selebihnya, lihatlah <xref linkend="
+"\"windows\"/>"
+
+#. Tag: term
+#: index.docbook:365
+#, no-c-format
+msgid "Mouse Gesture"
+msgstr "Gestur Mouse"
+
+#. Tag: para
+#: index.docbook:368
+#, no-c-format
+msgid ""
+"A mouse gesture can be changed by clicking the <guibutton>Edit</guibutton> "
+"button below the area that displays the mouse gesture, which will open a "
+"window. Hold down the &LMB; and draw the desired mouse gesture in the area "
+"provided. The gesture will be saved when you release the &LMB;."
+msgstr ""
+"Gestur mouse bisa diubah dengan mengeklik tombol <guibutton>Edit</guibutton> "
+"di bawah area yang menampilkan gestur mouse, yang akan membuka jendela. "
+"Tekan tahan &LMB; dan gambari gestur mouse yang diinginkan di area yang "
+"disediakan. Gestur itu akan disimpan ketika kamu melepaskan &LMB;."
+
+#. Tag: screeninfo
+#: index.docbook:374
+#, no-c-format
+msgid "Modifying a Mouse Gesture Trigger"
+msgstr "Memodifikasi sebuah Pemicu Gestur Mouse"
+
+#. Tag: phrase
+#: index.docbook:377
+#, no-c-format
+msgid "The Trigger tab for a mouse gesture shortcut."
+msgstr "Tab Pemicu untuk sebuah pintasan gestur mouse."
+
+#. Tag: para
+#: index.docbook:378
+#, no-c-format
+msgid "Modifying a trigger for a mouse gesture."
+msgstr "Memodifikasi sebuah pemicu untuk gestur mouse."
+
+#. Tag: title
+#: index.docbook:390
+#, no-c-format
+msgid "The Action Tab"
+msgstr "Tab Aksi"
+
+#. Tag: para
+#: index.docbook:392
+#, no-c-format
+msgid ""
+"The <guilabel>Action</guilabel> tab is where you configure the action that "
+"will be performed when the shortcut is triggered. There are several types of "
+"actions that have different configuration options:"
+msgstr ""
+"Tab <guilabel>Aksi</guilabel> adalah tempat kamu mengkonfigurasi aksi yang "
+"akan dilakukan ketika pintasan dipicu. Ada beberapa tipe aksi yang memiliki "
+"opsi konfigurasi yang berbeda:"
+
+#. Tag: term
+#: index.docbook:399
+#, fuzzy, no-c-format
+#| msgid "<term>Command/&URL;</term>"
+msgid "Command/&URL;"
+msgstr "<term>Perintah/&URL;</term>"
+
+#. Tag: para
+#: index.docbook:402
+#, fuzzy, no-c-format
+#| msgid ""
+#| "When using a Command or &URL; is a trigger, a text box is provided where "
+#| "you may enter the command to run or &URL; to open when the shortcut is "
+#| "triggered. You may also click the <guibutton>Browse</guibutton> button to "
+#| "the right of the text box to open a file selection dialog in which you "
+#| "can select a file on your local or a remote system."
+msgid ""
+"When using a Command or &URL; is a trigger, a text box is provided where you "
+"may enter the command to run or &URL; to open when the shortcut is "
+"triggered. You may also click the <inlinemediaobject><imageobject><imagedata "
+"fileref=\"document-open.png\" format=\"PNG\"/></imageobject></"
+"inlinemediaobject> button to the right of the text box to open a file "
+"selection dialog in which you can select a file on your local or a remote "
+"system."
+msgstr ""
+"Ketika menggunakan Perintah atau &URL; adalah sebuah pemicu, kotak teks "
+"disediakan di mana kamu bisa memasukkan perintah untuk menjalankan atau "
+"&URL; untuk dibuka ketika pintasan dipicu. Kamu juga bisa mengeklik tombol "
+"<guibutton>Telusuri</guibutton> di sebelah kanan kotak teks untuk membuka "
+"dialog pemilihan file di mana kamu bisa pilih file di sistem lokalmu atau "
+"jarak jauh."
+
+#. Tag: screeninfo
+#: index.docbook:410
+#, no-c-format
+msgid "Modifying a Command Action"
+msgstr "Memodifikasi sebuah Aksi Perintah"
+
+#. Tag: phrase
+#: index.docbook:413
+#, no-c-format
+msgid "The Action tab for a command."
+msgstr "Tab Aksi untuk perintah."
+
+#. Tag: para
+#: index.docbook:414
+#, no-c-format
+msgid "Modifying a command action."
+msgstr "Memodifikasi aksi perintah."
+
+#. Tag: term
+#: index.docbook:422
+#, fuzzy, no-c-format
+#| msgid "<term>&DBus; Command</term>"
+msgid "&DBus; Command"
+msgstr "<term>Perintah &DBus;</term>"
+
+#. Tag: screeninfo
+#: index.docbook:426
+#, no-c-format
+msgid "Modifying a &DBus; Action"
+msgstr "Memodifikasi Aksi &DBus;"
+
+#. Tag: phrase
+#: index.docbook:429
+#, no-c-format
+msgid "The Action tab for a &DBus; command."
+msgstr "Tab Aksi untuk sebuah perintah &DBus;."
+
+#. Tag: para
+#: index.docbook:430
+#, no-c-format
+msgid "Modifying a &DBus; action."
+msgstr "Memodifikasi sebuah aksi &DBus;."
+
+#. Tag: para
+#: index.docbook:434
+#, no-c-format
+msgid ""
+"The following options are provided that allow you to specify a &DBus; method "
+"to be performed:"
+msgstr ""
+"Opsi berikut ini yang disediakan yang  memungkinkanmu untuk menentukan "
+"sebuah metode &DBus; yang akan dilakukan:"
+
+#. Tag: guilabel
+#: index.docbook:440
+#, fuzzy, no-c-format
+#| msgid "Remote application"
+msgid "Remote application:"
+msgstr "Aplikasi jarak jauh"
+
+#. Tag: para
+#: index.docbook:441
+#, no-c-format
+msgid ""
+"The service name of the remote application the method is to be performed on, "
+"for instance <userinput>org.kde.spectacle</userinput> if you wanted to "
+"perform it on the &spectacle; screenshots utility."
+msgstr ""
+"Nama layanan untuk aplikasi jarak jauh yang akan dijalankan, misalnya "
+"<userinput>org.kde.spectacle</userinput> jika kamu ingin melakukannya pada "
+"&spectacle; utilitas screenshot."
+
+#. Tag: guilabel
+#: index.docbook:447
+#, fuzzy, no-c-format
+#| msgid "Remote object"
+msgid "Remote object:"
+msgstr "Objek jarak jauh"
+
+#. Tag: para
+#: index.docbook:448
+#, no-c-format
+msgid ""
+"The path to the remote object the method is to be performed on, for instance "
+"<userinput>/</userinput> for screenshot actions using &spectacle; or "
+"<userinput>/Document/1</userinput>, if you wanted to perform it on the first "
+"document opened in &kate;."
+msgstr ""
+"Alur ke objek jarak jauh metodenya adalah dilakukan padanya, misalnya "
+"<userinput>/</userinput> untuk aksi screenshot menggunakan &spectacle; atau "
+"<userinput>/Document/1</userinput>, jika kamu ingin melakukannya pada "
+"dokumen pertama yang dibuka di &kate;."
+
+#. Tag: guilabel
+#: index.docbook:455
+#, fuzzy, no-c-format
+#| msgid "Function"
+msgid "Function:"
+msgstr "Fungsi"
+
+#. Tag: para
+#: index.docbook:456
+#, no-c-format
+msgid ""
+"The name of the &DBus; method to be called, for instance "
+"<userinput>Fullscreen</userinput> if you wanted to take a fullscreen "
+"screenshot or <userinput>print</userinput> if you wanted to print the "
+"document."
+msgstr ""
+"Nama dari metode &DBus; yang akan dipanggil, misalnya <userinput>Fullscreen</"
+"userinput> jika kamu ingin mengambil screenshot layar penuh atau "
+"<userinput>print</userinput> jika kamu ingin mencetak dokumen."
+
+#. Tag: guilabel
+#: index.docbook:462
+#, fuzzy, no-c-format
+#| msgid "Arguments"
+msgid "Arguments:"
+msgstr "Argumen"
+
+#. Tag: para
+#: index.docbook:463
+#, no-c-format
+msgid "Enter additional arguments for the &DBus; method to be called."
+msgstr "Masukkan arguman tambahan untuk metode &DBus; agar dipanggil."
+
+#. Tag: guilabel
+#: index.docbook:467
+#, no-c-format
+msgid "Call"
+msgstr "Panggil"
+
+#. Tag: para
+#: index.docbook:468
+#, no-c-format
+msgid "Use this button to verify that the action works as expected."
+msgstr ""
+"Gunakan tombol ini untuk memverifikasi bahwa aksi tersebut bekerja seperti "
+"yang diharapkan."
+
+#. Tag: guilabel
+#: index.docbook:472
+#, no-c-format
+msgid "Launch D-Bus Browser"
+msgstr "Luncurkan Penelusur D-Bus"
+
+#. Tag: para
+#: index.docbook:473
+#, no-c-format
+msgid ""
+"Launch the application <application>QDBusViewer</application> so browse the "
+"&DBus; methods and arguments for a running application."
+msgstr ""
+"Luncurkan aplikasi <application>QDBusViewer</application> sehingga "
+"menelusuri metode-metode &DBus; dan argumen-argumen untuk aplikasi yang "
+"berjalan."
+
+#. Tag: para
+#: index.docbook:479
+#, fuzzy, no-c-format
+#| msgid ""
+#| "For more information on &DBus;, see the <ulink url=\"http://techbase.kde."
+#| "org/Development/Tutorials/D-Bus/Introduction\">&DBus; Introduction on "
+#| "&kde; TechBase</ulink>."
+msgid ""
+"For more information, see the <ulink url=\"https://develop.kde.org/docs/d-"
+"bus/introduction_to_dbus/\">Introduction to &DBus; on &kde; developer "
+"platform</ulink>."
+msgstr ""
+"Untuk informasi selebihnya pada &DBus;, lihatlah  <ulink url=\"http://"
+"techbase.kde.org/Development/Tutorials/D-Bus/Introduction\">&DBus; "
+"Introduction pada &kde; TechBase</ulink>."
+
+#. Tag: term
+#: index.docbook:487
+#, no-c-format
+msgid "<term>Send Keyboard Input</term>"
+msgstr "<term>Kirimkan Keyboard Input</term>"
+
+#. Tag: para
+#: index.docbook:490
+#, no-c-format
+msgid ""
+"At the top of the <guilabel>Action</guilabel> tab, there is a large text "
+"entry where you may enter the keystrokes you wish to be sent when the "
+"shortcut is triggered."
+msgstr ""
+"Di bagian atas pada tab <guilabel>Aksi</guilabel>, yang terdapat entri teks "
+"yang besar di mana kamu dapat memasukkan keystrokes yang ingin kamu kirim "
+"saat pintasan dipicu."
+
+#. Tag: para
+#: index.docbook:494
+#, no-c-format
+msgid ""
+"Most keys contain a single character, and to enter them here you just enter "
+"that character. For instance, to type an <quote>A</quote>, just enter "
+"<userinput>A</userinput>. Some keys have longer names, and you can also use "
+"those names. For instance, to press the &Alt; key, simply enter "
+"<userinput>Alt</userinput>."
+msgstr ""
+"Kebanyakan kunci berisi satu karakter, dan untuk memasukkannya di sini kamu "
+"cukup masukkan karakter itu. Misalnya, untuk mengetikkan <quote>A</quote>, "
+"cukup masukkan <userinput>A</userinput>. Beberapa kunci memiliki nama yang "
+"lebih panjang, dan kamu juga bisa menggunakan nama-nama itu. Misalnya, untuk "
+"penekanan tuts &Alt; cukup masukkan <userinput>Alt</userinput>."
+
+#. Tag: para
+#: index.docbook:501
+#, no-c-format
+msgid ""
+"Individual keystrokes should be separated by a colon (<userinput>:</"
+"userinput>). For instance, to type <quote>foo</quote>, enter <userinput>F:O:"
+"O</userinput>."
+msgstr ""
+"Keysteokes individual seharusnya dipisahkan dengan tanda-titik-dua "
+"(<userinput>:</userinput>). Misalnya, untuk mengetik <quote>foo</quote>, "
+"masukkan <userinput>F:O:O</userinput>."
+
+#. Tag: para
+#: index.docbook:505
+#, no-c-format
+msgid ""
+"Keys that need to pressed at the same time should be separated by a plus "
+"sign. For instance, to press <keycombo action=\"simul\">&Ctrl;<keycap>C</"
+"keycap></keycombo>, enter <userinput>Ctrl+C</userinput>."
+msgstr ""
+"Tuts yang diperlukan untuk ditekan pada saat yang sama seharusnya dipisahkan "
+"dengan tanda plus. Misalnya, untuk menekan <keycombo action=\"simul\">&Ctrl;"
+"<keycap>C</keycap></keycombo>, masukkan <userinput>Ctrl+C</userinput>."
+
+#. Tag: para
+#: index.docbook:511
+#, no-c-format
+msgid ""
+"Remember, you must enter keystrokes here exactly as you would on a keyboard. "
+"To capitalize letters, you must enter the &Shift; key. For instance, to type "
+"<quote>Hello</quote>, enter <userinput>Shift+H:E:L:L:O</userinput>."
+msgstr ""
+"Ingat, kamu harus memasukkan keystrokes di sini tepat seperti apa yang kamu "
+"harapkan pada keyboard. Untuk mengkapitalkan huruf, untuk mengetik "
+"<quote>Hello</quote>, masukkan <userinput>Shift+H:E:L:L:O</userinput>."
+
+#. Tag: para
+#: index.docbook:515
+#, no-c-format
+msgid ""
+"This also applies to special characters. For instance, to type the at-sign "
+"on the U.S. English keyboard layout, enter <userinput>Shift+2</userinput>."
+msgstr ""
+"Ini juga menerapkan karakter khusus. Misalnya, untuk mengetik tanda at pada "
+"tataletak keyboard U.S. English, masukkan <userinput>Shift+2</userinput>."
+
+#. Tag: para
+#: index.docbook:521
+#, no-c-format
+msgid ""
+"The action that is performed is dependent on the currently selected keyboard "
+"layout. If you change keyboard layouts and trigger a shortcut, it may have "
+"undesired consequences."
+msgstr ""
+"Aksi yang dilakukan adalah bergantung pada tataletak keyboard yang dipilih "
+"saat ini. Jika kamu mengubah tataletak keyboard dan pemicu sebuah pintasan, "
+"itu mungkin memiliki konsekuensi yang tidak diinginkan."
+
+#. Tag: para
+#: index.docbook:526
+#, no-c-format
+msgid ""
+"Beneath the keystroke entry text box, you may select which window the "
+"keystrokes will be directed to. You may choose from the following options:"
+msgstr ""
+"Di bawah kotak teks entri keystroke, kamu bisa memilih jendela mana yang "
+"keystroke akan diarahkan ke mana. Kamu bisa memilih dari opsi berikut ini:"
+
+#. Tag: para
+#: index.docbook:531
+#, no-c-format
+msgid "<guilabel>Active window</guilabel> - The window that is currently open."
+msgstr "<guilabel>Jendela aktif</guilabel> - Jendela yang terbuka saat ini."
+
+#. Tag: para
+#: index.docbook:534
+#, no-c-format
+msgid ""
+"<guilabel>Specific window</guilabel> - The window that you describe using "
+"the form below. For more information on describing windows, see <xref "
+"linkend=\"windows\"/>."
+msgstr ""
+"<guilabel>Jendela spesifik</guilabel> - Jendela yang kamu deskripsikan "
+"menggunakan formulir di  bagian bawah. Untuk informasi selebihnya pada "
+"pendeskripsian jendela, lihatlah <xref linkend=\"windows\"/>."
+
+#. Tag: para
+#: index.docbook:538
+#, no-c-format
+msgid ""
+"<guilabel>Action window</guilabel> - When using the Window Actions trigger "
+"type, enter the keystrokes in the window that triggered the shortcut."
+msgstr ""
+"<guilabel>Jendela aksi</guilabel> - Ketika menggunakan tipe pemicu Aksi "
+"Jendela, masukkan keystroke di dalam jendela yang dipicu si pintasan."
+
+#. Tag: screeninfo
+#: index.docbook:545
+#, no-c-format
+msgid "Modifying a Keyboard Input Action"
+msgstr "Memodifikasi sebuah Aksi Keyboard Input"
+
+#. Tag: phrase
+#: index.docbook:548
+#, no-c-format
+msgid "The Action tab for keyboard input."
+msgstr "Tab Aksi untuk keyboard input."
+
+#. Tag: para
+#: index.docbook:549
+#, no-c-format
+msgid "Modifying the keyboard input action for a shortcut."
+msgstr "Memodifikasi aksi keyboard input untuk sebuah pintasan."
+
+#. Tag: title
+#: index.docbook:564
+#, no-c-format
+msgid "Defining Windows"
+msgstr "Mendefinisikan Jendela"
+
+#. Tag: para
+#: index.docbook:566
+#, no-c-format
+msgid ""
+"Several areas of the module allow you to define a list of windows. They all "
+"use the same interface, which contains the following options:"
+msgstr ""
+"Bermacam area pada modul memungkinkanmu untuk mendefinisikan sebuah daftar "
+"dari jendela. Mereka semua menggunakan antarmuka yang sama, yang berisi opsi-"
+"opsi berikut:"
+
+#. Tag: guilabel
+#: index.docbook:572
+#, fuzzy, no-c-format
+#| msgid "Comment"
+msgid "Comment:"
+msgstr "Komentar"
+
+#. Tag: para
+#: index.docbook:573
+#, no-c-format
+msgid ""
+"This is merely an informational text box you can use to explain what the "
+"trigger applies to or save other useful information. It is not actually used "
+"by the system for anything."
+msgstr ""
+"Ini hanyalah sebuah kotak teks informasi kamu bisa gunakan untuk memperjelas "
+"menerapkan pemicu apa untuk apa atau menyimpan informasi yang berguna "
+"lainnya. Itu tdaklah sebenarnya digunakan oleh sistem untuk apa pun."
+
+#. Tag: term
+#: index.docbook:579
+#, no-c-format
+msgid "Window List"
+msgstr "Daftar Jendela"
+
+#. Tag: para
+#: index.docbook:580
+#, no-c-format
+msgid ""
+"Beneath the <guilabel>Comment</guilabel> box on the left is the list of all "
+"window definitions currently present in the trigger. Simply click on one to "
+"perform an operation on it."
+msgstr ""
+"Di bawah kotak <guilabel>Komentar</guilabel> di sebelah kiri adalah daftar "
+"semua definisi jendela saat ini yang ada di dalam pemicu. Cukup klik "
+"salahsatu untuk melakukan operasi padanya."
+
+#. Tag: guibutton
+#: index.docbook:586
+#, no-c-format
+msgid "Edit..."
+msgstr "Edit..."
+
+#. Tag: para
+#: index.docbook:589
+#, no-c-format
+msgid ""
+"Press this button to modify the currently selected window definition. A new "
+"window is opened that allows you to edit it. This window contains the "
+"following options:"
+msgstr ""
+"Tekan tombol ini untuk memodifikasi definisi jendela yang dipilih saat ini. "
+"Sebuah jendela baru akan terbuka yang memungkinkanmu untuk mengeditnya. "
+"Jendela ini berisi opsi-opsi berikut:"
+
+#. Tag: guilabel
+#: index.docbook:596
+#, no-c-format
+msgid "Window Data"
+msgstr "Data Jendela"
+
+#. Tag: para
+#: index.docbook:599
+#, no-c-format
+msgid "This is where you describe the window the trigger should apply to."
+msgstr ""
+"Ini adalah di mana kamu mendeskripsikan jendela yang seharusnya pemicu "
+"diterapkan."
+
+#. Tag: para
+#: index.docbook:601
+#, fuzzy, no-c-format
+#| msgid ""
+#| "At the top, there is a <guilabel>Comment</guilabel> field, which is "
+#| "informational just like the one in the main <guilabel>Trigger</guilabel> "
+#| "tab."
+msgid ""
+"At the top, there is a <guilabel>Comment:</guilabel> field, which is "
+"informational just like the one in the main <guilabel>Trigger</guilabel> tab."
+msgstr ""
+"Di bagian atas, ada sebuah bidang <guilabel>Komentar</guilabel>, yang mana "
+"adalah informasi seperti sesuatu di dalam tab <guilabel>Pemicu</guilabel> "
+"utama."
+
+#. Tag: para
+#: index.docbook:604
+#, no-c-format
+msgid "Three window characteristics are available:"
+msgstr "Tiga karakteristik jendela yang tersedia:"
+
+#. Tag: para
+#: index.docbook:608
+#, no-c-format
+msgid ""
+"<guilabel>Window title:</guilabel> - The title that appears at the top of "
+"the window."
+msgstr ""
+"<guilabel>Judul jendela:</guilabel> - Judul yang muncul di bagian atas "
+"jendela."
+
+#. Tag: para
+#: index.docbook:611
+#, fuzzy, no-c-format
+#| msgid ""
+#| "<guilabel>Window class</guilabel> - Usually the name of the application."
+msgid ""
+"<guilabel>Window class:</guilabel> - Usually the name of the application."
+msgstr "<guilabel>Kelas window</guilabel> - Biasanya nama dari aplikasi."
+
+#. Tag: para
+#: index.docbook:614
+#, no-c-format
+msgid ""
+"<guilabel>Window role:</guilabel> - Usually the name of the &Qt; class that "
+"makes up the window."
+msgstr ""
+"<guilabel>Peran jendela:</guilabel> - Bisanya nama dari kelas &Qt; yang "
+"menghiasi jendela. "
+
+#. Tag: para
+#: index.docbook:619
+#, no-c-format
+msgid ""
+"Each window characteristic provides a drop-down box, and a text box below "
+"it. Enter the value you wish to test windows for in the text box. From the "
+"drop-down box, select which kind of test you wish to apply. You can use "
+"<guilabel>Is</guilabel> to require an exact match, <guilabel>Contains</"
+"guilabel> to require that the text entered be somewhere inside the full "
+"value, or <guilabel>Matches Regular Expression</guilabel> to use a regular "
+"expression to define the match. You may also perform the inverse of all "
+"these operations. Select <guilabel>Is Not Important</guilabel> if you do not "
+"wish for that particular characteristic to be examined."
+msgstr ""
+"Setiap karakteristik jendela menyediakan kotak tarik-turun, dan kotak teks "
+"di bawahnya. Masukkan nilai yang kamu inginkan untuk menguji jendela di "
+"dalam kotak teks. Dari kotak tarik-turun, pilih tipe uji yang ingin kamu "
+"terapkan. Kamu bisa menggunakan <guilabel>Is</guilabel> untuk meminta "
+"kecocokan yang tepat, <guilabel>Berisi</guilabel> untuk meminta agar teks "
+"yang dimasukkan berada di suatu tempat di dalam nilai yang lengkap, atau "
+"<guilabel>Ekspresi Reguler Yang Cocok</guilabel> untuk menggunakan ekspresi "
+"regular untuk menentukan kecocokan. Kamu juga bisa melakukan kebalikan dari "
+"semua operasi ini. Pilih <guilabel>Tidak Usah</guilabel> jika kamu tidak "
+"ingin karakteristik khusus itu diperiksa."
+
+#. Tag: para
+#: index.docbook:629
+#, no-c-format
+msgid ""
+"The easiest way to fill in this information is to open the desired window, "
+"then click the <guibutton>Autodetect</guibutton> button at the bottom of "
+"this section, and finally click on the desired trigger window. All three "
+"window characteristics will be populated with the information from that "
+"window, and you can then adjust the settings as necessary."
+msgstr ""
+"Cara termudah untuk mengisi informasi ini adalah dengan membuka jendela yang "
+"diinginkan, lalu klik tombol <guibutton>Autodetect</guibutton> di bagian "
+"bawah bagian ini, dan kemudian klik pada jendela pemicu yang diinginkan. "
+"Ketiganya karakteristik jendela akan diisi dengan informasi dari jendela "
+"itu, dan kemudian kamu bisa menyesuaikan pengaturan yang diperlukan."
+
+#. Tag: guilabel
+#: index.docbook:639
+#, no-c-format
+msgid "Window Types"
+msgstr "Tipe Jendela"
+
+#. Tag: para
+#: index.docbook:642
+#, no-c-format
+msgid ""
+"This lets you restrict the match to a particular type of window. The "
+"following options are available:"
+msgstr ""
+"Ini membiarkanmu membatasi kecocokan untuk tipe jendela tertentu. Opsi-opsi "
+"berikut adalah yang tersedia:"
+
+#. Tag: para
+#: index.docbook:647
+#, no-c-format
+msgid "<guilabel>Normal</guilabel> - A regular application window."
+msgstr "<guilabel>Normal</guilabel> - Sebuah jendela aplikasi biasa."
+
+#. Tag: para
+#: index.docbook:650
+#, no-c-format
+msgid ""
+"<guilabel>Desktop</guilabel> - The main desktop is actually a special window "
+"all its own."
+msgstr ""
+"<guilabel>Desktop</guilabel> - Desktop utama sebenarnya adalah jendela "
+"khusus sendiri."
+
+#. Tag: para
+#: index.docbook:653
+#, no-c-format
+msgid ""
+"<guilabel>Dialog</guilabel> - A small window that is part of a normal "
+"application, such as a message box or a configuration screen."
+msgstr ""
+"<guilabel>Dialog</guilabel> - Jendela kecil yang merupakan bagian dari "
+"aplikasi normal, seperti kotak pesan atau layar konfigurasi."
+
+#. Tag: para
+#: index.docbook:657
+#, no-c-format
+msgid ""
+"<guilabel>Dock</guilabel> - A small window that can be attached or detached "
+"from a main application window."
+msgstr ""
+"<guilabel>Dock</guilabel> - Jendela kecil yang dapat dilampirkan atau "
+"dilepas dari jendela aplikasi utama."
+
+#. Tag: guibutton
+#: index.docbook:672
+#, no-c-format
+msgid "New..."
+msgstr "Baru..."
+
+#. Tag: para
+#: index.docbook:673
+#, no-c-format
+msgid ""
+"Create a new window definition. This opens the edit dialog described above."
+msgstr ""
+"Ciptakan sebuah definisi jendela baru. Ini membukakan dialog edit yang "
+"dideskripsikan di atas."
+
+#. Tag: guibutton
+#: index.docbook:678
+#, no-c-format
+msgid "Duplicate..."
+msgstr "Duplikat..."
+
+#. Tag: para
+#: index.docbook:679
+#, no-c-format
+msgid ""
+"This creates a new window definition with the exact same specifications as "
+"the currently selected window definition. It will open the edit dialog "
+"described above so you may make further changes."
+msgstr ""
+"Ini menciptakan sebuah definisi jendela baru dengan ketepatan spesifikasi "
+"yang sama sebagai definisi jendela yang dipilih saat ini. Ini akan membuka "
+"dialog edit yang dideskripsikan di atas sehingga kamu dapat membuat beberapa "
+"perubahan lebih lanjut."
+
+#. Tag: guibutton
+#: index.docbook:685
+#, no-c-format
+msgid "Delete"
+msgstr "Hapus"
+
+#. Tag: para
+#: index.docbook:686
+#, no-c-format
+msgid "Removes the currently selected window definition."
+msgstr "Menyingkirkan definisi jendela yang dipilih saat ini."
+
+#. Tag: title
+#: index.docbook:695
+#, no-c-format
+msgid "<title>Settings</title>"
+msgstr "<title>Pengaturan</title>"
+
+#. Tag: para
+#: index.docbook:697
+#, no-c-format
+msgid ""
+"When you first enter the module, or when you click the <guibutton>Settings</"
+"guibutton> button below the left pane, there will be several configuration "
+"options in the right pane:"
+msgstr ""
+"Ketika kamu pertama kali memasuki modul, atau ketika kamu klik tombol "
+"<guibutton>Pengaturan</guibutton> di bawah panel kiri, di situ akan ada "
+"bermacam opsi konfigurasi di sebelah kanan panel."
+
+#. Tag: guilabel
+#: index.docbook:704
+#, no-c-format
+msgid "Start the Input Actions daemon on login"
+msgstr "Mulaikan daemon Aksi Input saat login"
+
+#. Tag: para
+#: index.docbook:705
+#, no-c-format
+msgid ""
+"This configures whether or not to activate the background application that "
+"monitors for keyboard shortcuts and triggers configured actions. It is "
+"enabled by default."
+msgstr ""
+"Konfigurasi-konfigurasi ini apakah iya atau tidak untuk mengaktifkan "
+"aplikasi latarbelakang yang memantau pintasan-pintasan keyboard dan pemicu-"
+"pemicu aksi yang dikonfigurasi. Sebagai bakunya ini adalah difungsikan."
+
+#. Tag: guilabel
+#: index.docbook:711
+#, no-c-format
+msgid "Gestures"
+msgstr "Gestur"
+
+#. Tag: para
+#: index.docbook:713
+#, no-c-format
+msgid "Select this check box to enable mouse gestures."
+msgstr "Pilihlah kotak centang ini untuk memfungsikan gestur mouse."
+
+#. Tag: para
+#: index.docbook:715
+#, no-c-format
+msgid "There are two options specific to mouse gestures:"
+msgstr "Ada dua opsi spesifik untuk gestur mouse:"
+
+#. Tag: guilabel
+#: index.docbook:720
+#, fuzzy, no-c-format
+#| msgid "Timeout"
+msgid "Timeout:"
+msgstr "Timeout"
+
+#. Tag: para
+#: index.docbook:721
+#, no-c-format
+msgid ""
+"This specifies the maximum time interval during which the mouse gesture will "
+"be monitored and recognized by the system, in milliseconds."
+msgstr ""
+"Ini menentukan interval waktu maksimum selama gestur mouse akan dipantau dan "
+"dikenali oleh sistem, dalam milidetik."
+
+#. Tag: guilabel
+#: index.docbook:727
+#, fuzzy, no-c-format
+#| msgid "Mouse Button"
+msgid "Mouse button:"
+msgstr "Tombol Mouse"
+
+#. Tag: para
+#: index.docbook:728
+#, fuzzy, no-c-format
+#| msgid ""
+#| "This specifies the mouse button to be used for mouse gestures. Usually, "
+#| "<userinput>1</userinput> is the &LMB;, <userinput>2</userinput> is the "
+#| "&RMB;, and <userinput>3</userinput> is the middle or wheel button. If "
+#| "your mouse has more buttons, you can also use those instead."
+msgid ""
+"This specifies the mouse button to be used for mouse gestures. If your mouse "
+"has more buttons, you can also use those instead."
+msgstr ""
+"Ini menentukan tombol mouse yang akan digunakan untuk gestur mouse. "
+"Biasanya, <userinput>1</userinput> adalah &LMB;, <userinput>2</userinput> "
+"adalah &RMB;, dan <userinput>3</userinput> adalah tombol tengah atau roda. "
+"Jika mouse-mu memiliki tombol lebih banyak, kamu juga bisa alih-alih "
+"menggunakannya."
+
+#. Tag: para
+#: index.docbook:732
+#, fuzzy, no-c-format
+#| msgid ""
+#| "Button 1 is unavailable, so mouse gestures do not interfere with the "
+#| "normal operation of your system."
+msgid ""
+"Left button is unavailable, so mouse gestures do not interfere with the "
+"normal operation of your system."
+msgstr ""
+"Tombol 1 adalah taktersedia, sehingga gestur mouse tidaklah mengganggu "
+"dengan operasi normal sistemmu."
+
+#. Tag: screeninfo
+#: index.docbook:745
+#, no-c-format
+msgid "<screeninfo>Settings</screeninfo>"
+msgstr "<screeninfo>Pengaturan</screeninfo>"
+
+#. Tag: phrase
+#: index.docbook:748
+#, no-c-format
+msgid "The Settings screen."
+msgstr "Pengaturan layar."
+
+#. Tag: para
+#: index.docbook:749
+#, no-c-format
+msgid "Editing Custom Shortcuts settings."
+msgstr "Mengedit pengaturan Pintasan Kustom."
+
+#. Tag: title
+#: index.docbook:757
+#, no-c-format
+msgid "Credits and License"
+msgstr "Kredit dan Lisensi"
+
+#. Tag: para
+#: index.docbook:759
+#, no-c-format
+msgid ""
+"Special thanks to Google Code-In 2011 participant Subhashish Pradhan for "
+"writing much of this article."
+msgstr ""
+"Terima kasih khususnya kepada Subhashish Pradhan peserta Google Code-In 2011 "
+"atas banyaknya penulisan artikel ini."
+
+#. Tag: trans_comment
+#: index.docbook:762
+#, no-c-format
+msgid "CREDIT_FOR_TRANSLATORS"
+msgstr "<para>Wantoyo<email>wantoyek@gmail.com</email></para>"
+
+#. Tag: sect1
+#: index.docbook:762
+#, no-c-format
+msgid "&underFDL; &underGPL;"
+msgstr "&underFDL; &underGPL;"
+
+#~ msgid "2017-01-22"
+#~ msgstr "22-01-2017"
+
+#~ msgid "<guimenuitem>Command/&URL;</guimenuitem>"
+#~ msgstr "<guimenuitem>Perintah/&URL;</guimenuitem>"
+
+#~ msgid "<guimenuitem>&DBus; Command</guimenuitem>"
+#~ msgstr "<guimenuitem>Perintah &DBus;</guimenuitem>"

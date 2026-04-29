@@ -1,0 +1,219 @@
+# SPDX-FileCopyrightText: 2021, 2022, 2024 Wantoyo <wantoyek@gmail.com>
+# Linerly <linerly@protonmail.com>, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2026-04-09 03:37+0000\n"
+"PO-Revision-Date: 2024-10-15 07:20+0700\n"
+"Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
+"Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 24.05.2\n"
+
+#. (itstool) path: component/name
+#: org.kde.kclock.appdata.xml:12
+msgid "Clock"
+msgstr "Clock"
+
+#. (itstool) path: component/summary
+#: org.kde.kclock.appdata.xml:13
+msgid "Keep time and set alarms"
+msgstr "Jaga waktu dan setel alarm"
+
+#. (itstool) path: description/p
+#: org.kde.kclock.appdata.xml:18
+msgid ""
+"A universal clock application for desktop and mobile. Clock includes a "
+"stopwatch and a world clock, and allows you to set multiple alarms and "
+"timers."
+msgstr ""
+"Aplikasi jam universal untuk desktop dan ponsel. Jam ini dilengkapi dengan "
+"stopwatch dan jam dunia, serta memungkinkan Anda menyetel beberapa alarm dan "
+"pengatur waktu."
+
+#. (itstool) path: description/p
+#: org.kde.kclock.appdata.xml:19
+msgid ""
+"It contains alarm, timer, stopwatch and timezone functionalities. Alarms and "
+"timers are able to wake the device from suspend on Plasma."
+msgstr ""
+"Berisi fungsionalitas alarm, timer, stopwatch, dan zona waktu. Alarm dan "
+"timer juga dapat membangunkan peranti dari tidur di Plasma."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:33
+msgid "Mobile view"
+msgstr "Tampilan ponsel"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:37
+msgid "Desktop view"
+msgstr "Tampilan desktop"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:41
+msgid "Timers page"
+msgstr "Halaman timer"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:45
+msgid "Timer page"
+msgstr "Halaman timer"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:49
+msgid "Stopwatch page"
+msgstr "Halaman stopwatch"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:53
+msgid "Alarms page"
+msgstr "Halaman alarm"
+
+#. (itstool) path: description/p
+#: org.kde.kclock.appdata.xml:112
+msgid "New features and bugfixes in this release:"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:114
+msgid "Fixed timer add one minute button."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:115
+msgid "Switched to tab bar based sidebar (similar to bottom navigation bar)."
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:132
+msgid "Support for background daemon when using flatpak"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:133
+msgid "Fix excessive log generation on non-Plasma system"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:141
+msgid "Fix \"Clock daemon not found\" popup message"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:142
+msgid "Various bugfixes and user interface improvements"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:143
+msgid "Add a sound picker component for listing alarm sounds"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:144
+msgid "Start snooze only after button is pressed"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:145
+msgid "Fix alarms not working on PinePhone"
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.kclock.appdata.xml:151 org.kde.kclock.appdata.xml:168
+msgid "Changes:"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:153
+msgid "Kirigami's bottom navigation bar component is now used for mobile"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:154
+msgid "A Plasma style sidebar is now used on desktop"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:155
+msgid "The system tray item now only shows when alarms are pending"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:156
+msgid "The daemon automatically stops if no alarms and timers are pending"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:157
+msgid "Action bars are now used on the timer and alarms forms page"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:158
+msgid "The settings button has been moved to the top actions bar"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:170
+msgid ""
+"Watch DBus for PowerDevil, so wake from suspend always works if PowerDevil "
+"is found"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:171
+msgid "Use consistent dialog style on the settings page"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:172
+msgid "After editing an alarm, the alarm now automatically is activated"
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.kclock.appdata.xml:179
+msgid "New features and bugfixes:"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:181
+msgid "Added the ability to set timer presets"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:182
+msgid "Added ability to increase timer duration by 1m as timer is running"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:183
+msgid ""
+"Fixed multiple alarm sounds and notifications being played for one alarm"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:184
+msgid "Fixed errors that prevented the application from working in a Flatpak"
+msgstr ""
+
+#~ msgid "Set alarms and timers, use a stopwatch, and manage world clocks"
+#~ msgstr "Setel alarm dan timer, gunakan stopwatch, dan kelola jam dunia"
+
+#~ msgid "A universal clock application for desktop and mobile."
+#~ msgstr "Sebuah aplikasi jam universal untuk desktop dan mobile."
+
+#~ msgid "KDE Community"
+#~ msgstr "Komunitas KDE"
+
+#~ msgid ""
+#~ "KClock is a mobile friendly clock application, that includes a stopwatch, "
+#~ "timer and alarms"
+#~ msgstr ""
+#~ "KClock adalah aplikasi jam ramah seluler, yang mencakup stopwatch, timer, "
+#~ "dan alarm"

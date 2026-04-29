@@ -1,0 +1,47 @@
+# Rania Amina <reaamina@gmail.com>, 2019.
+# Andika Triwidada <andika@gmail.com>, 2020.
+# Iwan S Tahari <iwantahari@gmail.com>, 2020.
+# Sokibi <istanalinux@gmail.com>, 2020.
+msgid ""
+msgstr ""
+"Project-Id-Version: gcompris-id\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 14:46+0000\n"
+"PO-Revision-Date: 2020-09-14 11:56-0400\n"
+"Last-Translator: Andika Triwidada <andika@gmail.com>\n"
+"Language-Team: Indonesian\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Crowdin-Project: gcompris-id\n"
+"X-Crowdin-Project-ID: 481873\n"
+"X-Crowdin-Language: id\n"
+"X-Crowdin-File: /gcompris-id/26.0/gcompris._desktop_.po\n"
+"X-Crowdin-File-ID: 150\n"
+
+#: org.kde.gcompris.desktop:4 platforms/ubuntutouch/gcompris.desktop:2
+msgctxt "Name"
+msgid "GCompris"
+msgstr "GCompris"
+
+#: org.kde.gcompris.desktop:56 platforms/ubuntutouch/gcompris.desktop:54
+msgctxt "GenericName"
+msgid "Educational Game for Children"
+msgstr "Permainan Pendidikan untuk Anak"
+
+#: org.kde.gcompris.desktop:108 platforms/ubuntutouch/gcompris.desktop:106
+msgctxt "Comment"
+msgid "Multi-Activity Educational game for children 2 to 10"
+msgstr ""
+"GCompris adalah kumpulan permainan kegiatan pendidikan untuk anak usia 2  "
+"sampai 10 tahun"
+
+#~ msgctxt "Name"
+#~ msgid "GCompris Educational Game"
+#~ msgstr "Permainan Pendidikan GCompris"
+
+#~ msgctxt "GenericName"
+#~ msgid "Educational game"
+#~ msgstr "Permainan Pendidikan"

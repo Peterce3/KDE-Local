@@ -1,0 +1,1309 @@
+# Ahmad Haris <ahmadharis1982@gmail.com>, 2017. #zanata.
+# Andika Triwidada <andika@gmail.com>, 2017. #zanata.
+# Wantoyo <wantoyek@gmail.com>, 2017, 2018, 2019, 2020, 2021, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-03-07 02:50+0000\n"
+"PO-Revision-Date: 2022-09-27 23:06+0700\n"
+"Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 21.12.3\n"
+
+#. Tag: title
+#: index.docbook:19
+#, no-c-format
+msgid "The &gcompris; Administration Handbook"
+msgstr "Buku Petunjuk Administrasi &gcompris;"
+
+#. Tag: personname
+#: index.docbook:23
+#, no-c-format
+msgid "<firstname>Johnny</firstname> <surname>Jazeix</surname>"
+msgstr ""
+
+#. Tag: personname
+#: index.docbook:29
+#, no-c-format
+msgid "<firstname>Timothée</firstname> <surname>Giet</surname>"
+msgstr ""
+
+#. Tag: othername
+#: index.docbook:36
+#, fuzzy, no-c-format
+#| msgid "&gcompris;"
+msgid "The &gcompris; Team"
+msgstr "&gcompris;"
+
+#. Tag: contrib
+#: index.docbook:37
+#, no-c-format
+msgid "Developers"
+msgstr ""
+
+#. Tag: trans_comment
+#: index.docbook:40
+#, no-c-format
+msgid "ROLES_OF_TRANSLATORS"
+msgstr ""
+"<othercredit role=\"translator\"><firstname>Andika</"
+"firstname><surname>Triwidada</"
+"surname><affiliation><address><email>andika@gmail.com</email></address></"
+"affiliation><contrib>Kooreksi Terjemahan</contrib></othercredit>"
+
+#. Tag: date
+#: index.docbook:49
+#, no-c-format
+msgid "2026-03-11"
+msgstr ""
+
+#. Tag: releaseinfo
+#: index.docbook:54
+#, no-c-format
+msgid "26.1"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:59
+#, no-c-format
+msgid "&gcompris; is a multi-activity educational software."
+msgstr "&gcompris; adalah perangkat lunak pendidikan multi aktivitas."
+
+#. Tag: keyword
+#: index.docbook:65
+#, no-c-format
+msgid "<keyword>KDE</keyword>"
+msgstr "<keyword>KDE</keyword>"
+
+#. Tag: keyword
+#: index.docbook:66
+#, no-c-format
+msgid "education"
+msgstr "pendidikan"
+
+#. Tag: keyword
+#: index.docbook:67
+#, no-c-format
+msgid "children"
+msgstr "anak-anak"
+
+#. Tag: keyword
+#: index.docbook:68
+#, no-c-format
+msgid "games"
+msgstr "permainan"
+
+#. Tag: title
+#: index.docbook:74
+#, no-c-format
+msgid "Administration Handbook"
+msgstr "Buku Petunjuk Administrasi"
+
+#. Tag: title
+#: index.docbook:77
+#, no-c-format
+msgid "Introduction"
+msgstr "Pengenalan"
+
+#. Tag: para
+#: index.docbook:78
+#, fuzzy, no-c-format
+#| msgid ""
+#| "&gcompris; is a completely free educational software suite which contains "
+#| "a wide range of activities."
+msgid ""
+"&gcompris; is a rich educational software suite which contains a wide range "
+"of activities."
+msgstr ""
+"&gcompris; adalah rangkaian perangkat lunak pendidikan gratis yang berisi "
+"berbagai aktifitas. "
+
+#. Tag: para
+#: index.docbook:79
+#, no-c-format
+msgid ""
+"It offers various activities aimed at covering a variety of fields. The "
+"topics include reading and typing, arithmetics, geography, sciences, and "
+"other topics. It is meant to be used both at home and at school."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:80
+#, fuzzy, no-c-format
+#| msgid ""
+#| "The purpose of &gcompris; is to provide a development platform for "
+#| "educational activities."
+msgid ""
+"The purpose of &gcompris; is to provide playful activities but always "
+"educational."
+msgstr ""
+"Tujuan dari &gcompris; adalah untuk menyediakan platform pengembangan untuk "
+"kegiatan pendidikan."
+
+#. Tag: para
+#: index.docbook:81
+#, fuzzy, no-c-format
+#| msgid ""
+#| "&gcompris; is part of &kde; project and is placed under the <ulink url="
+#| "\"http://www.gnu.org/licenses/gpl.html\">GPL license</ulink>."
+msgid ""
+"&gcompris; is part of &kde; project and is placed under the <ulink url="
+"\"https://www.gnu.org/licenses/agpl-3.0.html\">AGPLv3 license</ulink>. All "
+"the code, except the engine for analog electricity activity is under <ulink "
+"url=\"https://www.gnu.org/licenses/gpl.html\">GPLv3 license</ulink>."
+msgstr ""
+"&gcompris; adalah bagian dari proyek &kde; dan ditempatkan di bawah <ulink "
+"url=\"http://www.gnu.org/licenses/gpl.html\">lisensi GPL</ulink>."
+
+#. Tag: para
+#: index.docbook:82
+#, fuzzy, no-c-format
+#| msgid ""
+#| "&gcompris; is available on the following operating systems: &GNU;/"
+#| "&Linux;, &BSD;, MacOSX, &Windows;, Android. It requires a 3D card with "
+#| "support of <emphasis>OpenGL 2.1</emphasis> or higher is required. 32 bits "
+#| "color depth mandatory"
+msgid ""
+"&gcompris; is available on the following operating systems: &GNU;/&Linux;, "
+"&BSD;, &macOS;, &Windows;, Android. It requires a 3D card with support of "
+"<emphasis>OpenGL 2.1</emphasis> or higher. 32 bits color depth is mandatory."
+msgstr ""
+"&gcompris; telah tersedia pada operasi sistem berikut ini: &GNU;/&Linux;, "
+"&BSD;, &Windows;, Android. Itu memerlukan kartu 3D dengan dukungan "
+"<emphasis>OpenGL 2.1</emphasis> atau lebih tinggi. Dengan kedalaman warna 32 "
+"bit"
+
+#. Tag: title
+#: index.docbook:87
+#, no-c-format
+msgid "Installation"
+msgstr "Penginstalan"
+
+#. Tag: para
+#: index.docbook:88
+#, no-c-format
+msgid ""
+"The software is delivered under several forms. Follow the process according "
+"to your case."
+msgstr ""
+"Perangkat lunak ini disampaikan dalam beberapa bentuk. Ikuti proses sesuai "
+"dengan kasus kamu."
+
+#. Tag: para
+#: index.docbook:90
+#, fuzzy, no-c-format
+#| msgid ""
+#| "&GNU;/&Linux; : Use the packages delivered by your &GNU;/&Linux; "
+#| "distribution. You may have to install the package gcompris-sound-en to "
+#| "have the English voices. If &gcompris; is not packaged in your &Linux; "
+#| "distribution, please contact them to ask for the inclusion of &gcompris; "
+#| "in your &Linux; distribution."
+msgid ""
+"&GNU;/&Linux;: use the packages delivered by your &GNU;/&Linux; "
+"distribution. If &gcompris; is not packaged in your &Linux; distribution, "
+"please contact them to ask for the inclusion of &gcompris;."
+msgstr ""
+"&GNU;/&Linux;: Gunakan paket yang dibawakan oleh distribusi &GNU;/&Linux;mu. "
+"Kamu mungkin harus menginstal paket gcompris-sound-id untuk mendapatkan "
+"suara berbahasa Indonesia. Jika &gcompris; tidak dikemas pada distribusi "
+"&Linux;mu, Silahkan hubungi mereka untuk meminta dimasukannya &gcompris; "
+"pada distribusi &Linux;mu."
+
+#. Tag: para
+#: index.docbook:91
+#, fuzzy, no-c-format
+#| msgid ""
+#| "&Windows;: Delivered under a classic installer for &Windows; or via the "
+#| "Microsoft Store."
+msgid ""
+"&Windows;: delivered under a classic installer for &Windows; or via the "
+"Microsoft Store."
+msgstr ""
+"&Windows;: Disebarkan menggunakan pemasang klasik &Windows; atau via "
+"Microsoft Store."
+
+#. Tag: para
+#: index.docbook:92
+#, fuzzy, no-c-format
+#| msgid ""
+#| "MacOSX : Delivered under a classic installer. This version requires an "
+#| "activation code."
+msgid "&macOS;: delivered under a classic installer."
+msgstr ""
+"MacOSX: Disebarkan menggunakan installer klasik. Pada versi ini membutuhkan "
+"kode aktivasi."
+
+#. Tag: para
+#: index.docbook:93
+#, no-c-format
+msgid ""
+"Android: distributed by the F-Droid store or Google Play Store. APK file is "
+"also available."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:98
+#, no-c-format
+msgid "The User Interface"
+msgstr "Antarmuka pengguna"
+
+#. Tag: para
+#: index.docbook:99
+#, fuzzy, no-c-format
+#| msgid ""
+#| "The interface is designed for easy use by small children. &gcompris; is "
+#| "controlled with a mouse, it cannot be used without a mouse or a pointing "
+#| "system."
+msgid ""
+"The interface is designed for easy use by small children. &gcompris; is "
+"controlled with a mouse. Keyboard navigation is also available on most of "
+"the activities."
+msgstr ""
+"Antarmuka dirancang agar mudah digunakan untuk anak kecil. &gcompris; "
+"dikendalikan dengan mouse, tidak bisa digunakan tanpa mouse atau sistem "
+"penunjuk. "
+
+#. Tag: title
+#: index.docbook:102
+#, no-c-format
+msgid "Main window"
+msgstr "Jendela Utama"
+
+#. Tag: para
+#: index.docbook:103
+#, fuzzy, no-c-format
+#| msgid ""
+#| "When you start the program, &gcompris; shows a graphic interface which "
+#| "presents the list of activities with a control bar at the bottom."
+msgid ""
+"When you start the program, &gcompris; shows a graphical interface which "
+"presents the list of activities with a control bar at the bottom."
+msgstr ""
+"Ketika kamu menjalankan program, &gcompris; menunjukan antarmuka grafis yang "
+"menyajikan daftar aktifitas dengan bar kendali di bagian bawah."
+
+#. Tag: screeninfo
+#: index.docbook:105
+#, fuzzy, no-c-format
+#| msgid "Here's a screenshot of &gcompris; Main Window"
+msgid "Here’s a screenshot of &gcompris; main window"
+msgstr "Berikut tangkapan layar dari Jendela Utama &gcompris;"
+
+#. Tag: phrase
+#: index.docbook:111
+#, no-c-format
+msgid "&gcompris; Main Window"
+msgstr "Jendela Utama &gcompris;"
+
+#. Tag: para
+#: index.docbook:116
+#, fuzzy, no-c-format
+#| msgid ""
+#| "Each icon represents an activity. Around each one, you can find small "
+#| "icons which give additional information about the activity. A simple "
+#| "click on the icon will lead you to an activity or a menu of activities. "
+#| "There are 8 sections (categories) of activities, which placed on the top "
+#| "or on the left (only if your orientation is portrait). For example, there "
+#| "is section \"Board games\", which includes board games, like chess, tic "
+#| "tac toe or align four"
+msgid ""
+"Each icon represents an activity. Around each one, you can find small icons "
+"which give additional information about the activity. A simple click on the "
+"icon will lead you to an activity or a menu of activities. There are 8 "
+"sections (categories) of activities, which are placed on the top or on the "
+"left (only if your orientation is portrait). For example, there is section "
+"“Board Games”, which includes board games, like Chess, Tic-Tac-Toe or Align "
+"Four."
+msgstr ""
+"Setiap ikon mewakili setiap aktifitas. Di sekitar masing-masing, kamu bisa "
+"menemukan ikon kecil yang memberikan informasi tambahan tentang aktivitas "
+"tersebut. Klik pada ikon akan membawa kamu ke aktivitas atau menu aktivitas. "
+"Ada 8 bagian (kategori) dari aktivitas, yang ditempatkan pada bagian atas "
+"atau kiri (hanya jika orientasi anda portrait). Misalnya, ada bagian "
+"\"Permainan Papan\", yang meliputi permainan papan, seperti catur, tic tac "
+"toe atau align four. "
+
+#. Tag: para
+#: index.docbook:120
+#, no-c-format
+msgid ""
+"Some categories have subcategories to better filter the activities. For math "
+"activities, we have three subcategories: numeration, arithmetic and measures."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:121
+#, fuzzy, no-c-format
+#| msgid "The stars indicates the age group for which each game is designed:"
+msgid "The stars indicate the age group for which each game is designed:"
+msgstr ""
+"Bintang-bintang menunjukkan kelompok usia di mana tiap permainan dirancang:"
+
+#. Tag: para
+#: index.docbook:123
+#, fuzzy, no-c-format
+#| msgid "1, 2 or 3 yellow stars - for 2 to 6 years old."
+msgid "1, 2 or 3 yellow stars — for 2 to 6 years old."
+msgstr ""
+"1, 2 atau 3 bintang berwarna kuning - untuk anak berusia 2 hingga 6 tahun."
+
+#. Tag: para
+#: index.docbook:125
+#, fuzzy, no-c-format
+#| msgid "1, 2 or 3 red stars - greater than 6 years old."
+msgid "1, 2 or 3 red stars — greater than 6 years old."
+msgstr ""
+"1, 2 atau 3 bintang berwana merah - untuk anak berumur lebih dari 6 tahun."
+
+#. Tag: para
+#: index.docbook:129
+#, fuzzy, no-c-format
+#| msgid ""
+#| "At the bottom of the screen there is a control bar for &gcompris;. The "
+#| "following icons are described below from the right to the left (the icons "
+#| "are only displayed if they are available in the activity):"
+msgid ""
+"At the bottom of the screen there is a control bar for &gcompris;. The "
+"possible icons are (the icons are only displayed if they are available in "
+"the activity):"
+msgstr ""
+"Di bagian bawah layar terdapat panel kendali untuk &gcompris;. Ikon berikut "
+"dijelaskan di bawah dari kanan ke kiri (ikon hanya ditampilkan jika tersedia "
+"dalam aktivitas):"
+
+#. Tag: para
+#: index.docbook:131
+#, fuzzy, no-c-format
+#| msgid "Home - Leaves the current activity, returns to the previous menu."
+msgid "Home — Leaves the current activity, returns to the previous menu."
+msgstr "Beranda - Meninggalkan aktivitas saat ini, kembali ke menu sebelumnya."
+
+#. Tag: para
+#: index.docbook:133
+#, fuzzy, no-c-format
+#| msgid ""
+#| "\"OK\" - Validate, confirm your answer. Some activities do not detect "
+#| "automatically whether or not the child has completed the task. In this "
+#| "case, you have to click on this icon. You can also use the &Enter; key on "
+#| "your keyboard."
+msgid ""
+"“OK” — Validate, confirm your answer. Some activities do not detect "
+"automatically whether or not the child has completed the task. In this case, "
+"you have to click on this icon. You can also use the &Enter; key on your "
+"keyboard."
+msgstr ""
+"\"OK\" - Absahkan, konfirmasikan jawabanmu. Beberapa aktivitas tidak "
+"mendeteksi secara otomatis apakah anak tersebut telah menyelesaikan tugas "
+"atau tidak. Pada kasus ini, kamu harus mengeklik pada ikon ini. Kamu juga "
+"bisa menggunakan tombol &Enter; pada keyboardmu. "
+
+#. Tag: para
+#: index.docbook:135
+#, no-c-format
+msgid ""
+"Light — Display a hint for the activity. We can help the children on some "
+"activities to guide them to find the answers."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:138
+#, fuzzy, no-c-format
+#| msgid ""
+#| "Arrows - The present level is displayed. Click on one of the arrows to "
+#| "select another level. Generally, the activities offer several levels "
+#| "whose numbers depend on the activity. In &gcompris;, it is possible to go "
+#| "to the next level without having completed the current level."
+msgid ""
+"Arrows — The present level is displayed. Click on one of the arrows to "
+"select another level. Generally, the activities offer several levels whose "
+"numbers depend on the activity. In &gcompris;, it is possible to go to the "
+"next level without having completed the current level."
+msgstr ""
+"Panahan - Tingkatan yang ditampikan sekarang. Klik salah satu anak panah "
+"untuk memilih tingkatan yang lainnya. Umumnya,  kegiatan menawarkan beberapa "
+"tingkatan yang jumlahnya bergantung pada aktifitas. Di &gcompris;, memungkin "
+"untuk menuju ke tingkat selanjutnya tanpa menyelesaikan tingkatan saat ini."
+
+#. Tag: para
+#: index.docbook:142
+#, fuzzy, no-c-format
+#| msgid "Lips - Ask &gcompris; to repeat the question."
+msgid "Lips — Ask &gcompris; to repeat the question."
+msgstr "Bibir - Tanya &gcompris; untuk mengulang pertanyaan."
+
+#. Tag: para
+#: index.docbook:144
+#, fuzzy, no-c-format
+#| msgid ""
+#| "Question mark - Display the help dialog box. Sometimes, an activity can "
+#| "be too complex to be described easily in the description area. In this "
+#| "case, this function gives access to additional information."
+msgid ""
+"Question mark — Display the help dialog box. Sometimes, an activity can be "
+"too complex to be described easily in the description area. In this case, "
+"this function gives access to additional information."
+msgstr ""
+"Tanda tanya - Menampilkan kotak dialog bantuan. Terkadang, aktifitas bisa "
+"terlalu rumit untuk dijelaskan dengan mudah diarea deskripsi. Dalam hal ini, "
+"fungsi ini memberi akses ke informasi tambahan."
+
+#. Tag: para
+#: index.docbook:146
+#, fuzzy, no-c-format
+#| msgid ""
+#| "Tool box - Configuration menu. The configuration is saved in the user "
+#| "repository (folder) under the name <filename>.config/gcompris/gcompris."
+#| "conf</filename>. This is a text file which can be edited manually."
+msgid ""
+"Tool box — Configuration menu. The configuration is saved in the user "
+"repository (folder) under the name <filename>.config/gcompris/gcompris-qt."
+"conf</filename>. This is a text file which can be edited manually."
+msgstr ""
+"Kotak Alat - Menu Konfigurasi. Konfigurasi disimpan dalam repositori "
+"pengguna (folder) dengan nama <filename>.config/gcompris/gcompris.conf</"
+"filename>. Ini adalah fail text yang bisa diedit secara manual."
+
+#. Tag: para
+#: index.docbook:148
+#, no-c-format
+msgid ""
+"List item — Display the activity settings menu. There are two possible tabs "
+"here. First one, “Dataset”, allows to choose the levels of the activities "
+"depending on several objectives and the second one, “Options”, allows to "
+"update the configuration of the activity if available."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:150
+#, fuzzy, no-c-format
+#| msgid ""
+#| "Capital \"G\" - Information box on &gcompris;, presents the main "
+#| "contributors and the version of the software."
+msgid ""
+"Capital “G” — Information box on &gcompris;, presents the main contributors "
+"and the version of the software."
+msgstr ""
+"Kapital \"G\" - Kontak informasi di &gcompris;, menyajikan kontributor utama "
+"dan versi perangkat\n"
+" lunak."
+
+#. Tag: para
+#: index.docbook:152
+#, fuzzy, no-c-format
+#| msgid ""
+#| "Power - Quit &gcompris;. You can also use the short cut on your keyboard "
+#| "<keycombo action=\"simul\">&Ctrl;<keycap>Q</keycap></keycombo>"
+msgid ""
+"Power — Quit &gcompris;. You can also use the shortcut on your keyboard "
+"<keycombo action=\"simul\">&Ctrl;<keycap>Q</keycap></keycombo>."
+msgstr ""
+"Power - Keluar &gcompris;. Kamu juga bisa menggunakan pintasan pada keyboard "
+"<keycombo action=\"simul\">&Ctrl;<keycap>Q</keycap></keycombo>"
+
+#. Tag: title
+#: index.docbook:158
+#, no-c-format
+msgid "Kiosk Mode"
+msgstr "Mode Kios"
+
+#. Tag: para
+#: index.docbook:159
+#, no-c-format
+msgid ""
+"When you use &gcompris; with small children or on a self-service kiosk, you "
+"can disable a certain number of options:"
+msgstr ""
+"Bila kamu menggunakan &gcompris; dengan anak kecil atau pada kios swakelola, "
+"kamu bisa menonaktifkan sejumlah opsi pilihan:"
+
+#. Tag: para
+#: index.docbook:161
+#, fuzzy, no-c-format
+#| msgid ""
+#| "<userinput><command>gcompris --disable-quit</command></userinput> : "
+#| "disable the <guiicon>Quit</guiicon> button."
+msgid ""
+"<userinput><command>gcompris --enable-kioskmode</command></userinput>: "
+"disable the <guiicon>Quit</guiicon> and <guiicon>Configuration</guiicon> "
+"buttons."
+msgstr ""
+"<userinput><command>gcompris --disable-quit</command></userinput> : "
+"nonaktifkan tombol <guiicon>Keluar</guiicon>."
+
+#. Tag: para
+#: index.docbook:162
+#, fuzzy, no-c-format
+#| msgid ""
+#| "<userinput><command>gcompris --disable-quit</command></userinput> : "
+#| "disable the <guiicon>Quit</guiicon> button."
+msgid ""
+"<userinput><command>gcompris --disable-kioskmode</command></userinput>: "
+"enable the <guiicon>Quit</guiicon> and <guiicon>Configuration</guiicon> "
+"buttons."
+msgstr ""
+"<userinput><command>gcompris --disable-quit</command></userinput> : "
+"nonaktifkan tombol <guiicon>Keluar</guiicon>."
+
+#. Tag: para
+#: index.docbook:163
+#, fuzzy, no-c-format
+#| msgid ""
+#| "<userinput><command>gcompris -f</command></userinput> : run &gcompris; in "
+#| "fullscreen mode"
+msgid ""
+"<userinput><command>gcompris -f</command></userinput>: run &gcompris; in "
+"fullscreen mode"
+msgstr ""
+"<userinput><command>gcompris -f</command></userinput> : menjalankan "
+"&gcompris; dalam moda layar penuh"
+
+#. Tag: para
+#: index.docbook:164
+#, fuzzy, no-c-format
+#| msgid ""
+#| "<userinput><command>gcompris -C</command></userinput> : disable the "
+#| "cursor (touch screen mode)"
+msgid ""
+"<userinput><command>gcompris -C</command></userinput>: disable the cursor "
+"(touch screen mode)"
+msgstr ""
+"<userinput><command>gcompris -C</command></userinput> : nonaktifkan kursor "
+"(moda layar sentuh)"
+
+#. Tag: para
+#: index.docbook:166
+#, no-c-format
+msgid "These options can of course be combined."
+msgstr "Opsi ini tentunya bisa digabungkan."
+
+#. Tag: title
+#: index.docbook:170
+#, no-c-format
+msgid "Keyboard Shortcuts"
+msgstr "Pintasan Keyboard"
+
+#. Tag: entry
+#: index.docbook:175
+#, no-c-format
+msgid "Shortcut"
+msgstr "Pintasan"
+
+#. Tag: entry
+#: index.docbook:176
+#, no-c-format
+msgid "Action"
+msgstr "Tindakan"
+
+#. Tag: entry
+#: index.docbook:179
+#, no-c-format
+msgid "&Esc; or <keycombo action=\"simul\">&Ctrl;<keycap>W</keycap></keycombo>"
+msgstr ""
+"&Esc; or <keycombo action=\"simul\">&Ctrl;<keycap>W</keycap></keycombo>"
+
+#. Tag: entry
+#: index.docbook:180
+#, fuzzy, no-c-format
+#| msgid "Quit the current activity or dialog then return to the main menu"
+msgid "Quit the current activity or dialog then return to the main menu."
+msgstr ""
+"Keluar dari aktifitas saat ini atau dialog kemudian kembali ke menu utama"
+
+#. Tag: keycombo
+#: index.docbook:183
+#, no-c-format
+msgid "&Ctrl;<keycap>Q</keycap>"
+msgstr "&Ctrl;<keycap>Q</keycap>"
+
+#. Tag: entry
+#: index.docbook:184
+#, fuzzy, no-c-format
+#| msgid "Quit &gcompris; without further notice"
+msgid "Quit &gcompris; without further notice."
+msgstr "Keluar &gcompris; tanpa pemberitahuan lebih lanjut"
+
+#. Tag: keycombo
+#: index.docbook:187
+#, no-c-format
+msgid "&Ctrl;<keycap>F</keycap>"
+msgstr "&Ctrl;<keycap>F</keycap>"
+
+#. Tag: entry
+#: index.docbook:188
+#, fuzzy, no-c-format
+#| msgid "Toggle fullscreen mode"
+msgid "Toggle fullscreen mode."
+msgstr "Beralih moda layar penuh"
+
+#. Tag: keycombo
+#: index.docbook:191
+#, no-c-format
+msgid "&Ctrl;<keycap>M</keycap>"
+msgstr "&Ctrl;<keycap>M</keycap>"
+
+#. Tag: entry
+#: index.docbook:192
+#, fuzzy, no-c-format
+#| msgid "Toggle sound mute"
+msgid "Toggle sound mute."
+msgstr "Beralih ke moda senyap"
+
+#. Tag: keycombo
+#: index.docbook:195
+#, no-c-format
+msgid "&Ctrl;<keycap>B</keycap>"
+msgstr "&Ctrl;<keycap>B</keycap>"
+
+#. Tag: entry
+#: index.docbook:196
+#, fuzzy, no-c-format
+#| msgid "Display or Hide the control bar"
+msgid "Display or hide the control bar."
+msgstr "Tampilkan atau Sembunyikan bilah kendali"
+
+#. Tag: title
+#: index.docbook:206
+#, no-c-format
+msgid "Notes on Internationalization"
+msgstr "Catatan tentang internasionalisasi"
+
+#. Tag: para
+#: index.docbook:207
+#, fuzzy, no-c-format
+#| msgid ""
+#| "&gcompris; is internationalized and is available in more than 50 "
+#| "languages. If you want to check if your language is available, you can "
+#| "start &gcompris; and select your language in the option of configuration."
+msgid ""
+"&gcompris; is internationalized and is available in more than 35 languages. "
+"If you want to check if your language is available, you can start &gcompris; "
+"and select your language in the option of configuration."
+msgstr ""
+"&gcompris; diinternasionalkan dan tersedia di lebih dari 50 bahasa. Jika "
+"kamu ingin memeriksa apakah bahasamu tersedia, kamu bisa memulai &gcompris; "
+"dan pilih bahasamu dipilihan konfigurasi."
+
+#. Tag: para
+#: index.docbook:210
+#, no-c-format
+msgid ""
+"Be careful, some languages need specific fonts to be displayed correctly."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:211
+#, fuzzy, no-c-format
+#| msgid ""
+#| "If your language is not supported, you can contribute to the software and "
+#| "add the translation of your language. If you are interested, you can "
+#| "contact the <ulink url=\"http://l10n.kde.org/teams\">translation team</"
+#| "ulink> of the &kde; project for your language. You can check the level of "
+#| "translation for your language on the <ulink url=\"http://l10n.kde.org/"
+#| "\">&kde; translation web site</ulink>."
+msgid ""
+"If your language is not supported, you can contribute to the software and "
+"add the translation of your language. If you are interested, you can contact "
+"the <ulink url=\"https://l10n.kde.org/teams\">translation team</ulink> of "
+"the &kde; project for your language. You can check the level of translation "
+"for your language on the <ulink url=\"https://l10n.kde.org/\">&kde; "
+"translation web site</ulink>."
+msgstr ""
+"Jika bahasamu tidak mendukung, kamu dapat berkontribusi ke perangkat lunak "
+"dan menambahkan terjemahan bahasamu. Jika kamu tertarik, kamu dapat "
+"menghubungi <ulink url=\"http://l10n.kde.org/teams\">tim penerjemah</ulink> "
+"dari proyek &kde; untuk bahasamu. Kamu dapat memeriksa tingkat terjemahan "
+"untuk bahasamu pada <ulink url=\"http://l10n.kde.org/\">web site penerjemah "
+"&kde;</ulink>."
+
+#. Tag: title
+#: index.docbook:219
+#, no-c-format
+msgid "Language learning"
+msgstr "Belajar bahasa"
+
+#. Tag: para
+#: index.docbook:220
+#, fuzzy, no-c-format
+#| msgid ""
+#| "You can use &gcompris; in a foreign language that you are learning. "
+#| "Select a foreign language in the configuration menu. Do not forget to "
+#| "install the optional audio modules for this language in your &GNU;/"
+#| "&Linux; distribution."
+msgid ""
+"You can use &gcompris; in a foreign language that you are learning. Select a "
+"foreign language in the configuration menu. Do not forget to download the "
+"optional audio modules for this language."
+msgstr ""
+"Kamu dapat menggunakan &gcompris; pada bahasa asing yang sedang kamu "
+"pelajari. Pilih bahasa asing pada menu konfigurasi. Jangan lupa untuk pasang "
+"modul suara opsional untuk bahasa ini pada &GNU;/distribusi &Linux;."
+
+#. Tag: title
+#: index.docbook:225
+#, no-c-format
+msgid "Customizing activities"
+msgstr "Menyesuaikan aktifitas"
+
+#. Tag: para
+#: index.docbook:226
+#, fuzzy, no-c-format
+#| msgid ""
+#| "You can customize some activities using tool button in them. For example, "
+#| "you can set lang in some text activities (like wordsgame), or make it "
+#| "show real car images instead of filled rectangles (traffic)"
+msgid ""
+"You can customize some activities using the configuration button in them. "
+"For example, you can set the locale in some text activities (like "
+"wordsgame), or make it show real car images instead of filled rectangles "
+"(traffic)."
+msgstr ""
+"Kamu bisa mengkustomisasikan beberapa aktivitas dengan menggunakan tombol "
+"alat di dalamnya. Misalnya, kamu bisa mengatur bahasa pada beberapa "
+"aktivitas teks (seperti wordsgame), atau membuatnya menampilkan gambar mobil "
+"sebagai pengganti dari persegi panjang yang diisi (traffic)"
+
+#. Tag: para
+#: index.docbook:230
+#, no-c-format
+msgid ""
+"For multiple activities, you can choose several datasets in the "
+"configuration. Each one has a specific objective which is described."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:232
+#, fuzzy, no-c-format
+#| msgid "<screeninfo>Select mode of activity \"Traffic\"</screeninfo>"
+msgid "<screeninfo>Dataset of activity “Count the items”</screeninfo>"
+msgstr "<screeninfo>Pilih mode aktifitas \"Trafik\"</screeninfo>"
+
+#. Tag: phrase
+#: index.docbook:238
+#, fuzzy, no-c-format
+#| msgid "<phrase>Select mode of activity \"Traffic\"</phrase>"
+msgid "<phrase>Dataset of activity “Count the items”</phrase>"
+msgstr "<phrase>Pilih mode aktifitas \"Trafik\"</phrase>"
+
+#. Tag: para
+#: index.docbook:243
+#, no-c-format
+msgid "You can choose the options for this activity."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:245
+#, fuzzy, no-c-format
+#| msgid "<screeninfo>Select mode of activity \"Traffic\"</screeninfo>"
+msgid "<screeninfo>Select mode of activity “Count the items”</screeninfo>"
+msgstr "<screeninfo>Pilih mode aktifitas \"Trafik\"</screeninfo>"
+
+#. Tag: phrase
+#: index.docbook:251
+#, fuzzy, no-c-format
+#| msgid "<phrase>Select mode of activity \"Traffic\"</phrase>"
+msgid "<phrase>Select mode of activity “Count the items”</phrase>"
+msgstr "<phrase>Pilih mode aktifitas \"Trafik\"</phrase>"
+
+#. Tag: title
+#: index.docbook:258
+#, fuzzy, no-c-format
+#| msgid "Console Switches"
+msgid "Console Parameters"
+msgstr "Saklar Konsol"
+
+#. Tag: para
+#: index.docbook:259
+#, fuzzy, no-c-format
+#| msgid ""
+#| "Running &gcompris; from a command console with the --help option will "
+#| "display all the parameters it accepts:"
+msgid ""
+"Running &gcompris; from a command console with the “--help” option will "
+"display all the parameters it accepts:"
+msgstr ""
+"Jalankan &gcompris; dari perintah konsol dengan opsi --help akan menampilkan "
+"seluruh parameter yang dibolehkan:"
+
+#. Tag: entry
+#: index.docbook:264
+#, no-c-format
+msgid "-f, --fullscreen"
+msgstr "-f, --fullscreen"
+
+#. Tag: entry
+#: index.docbook:265
+#, fuzzy, no-c-format
+#| msgid "Run &gcompris; in fullscreen mode"
+msgid "Run &gcompris; in fullscreen mode."
+msgstr "Jalankan &gcompris; pada layar penuh"
+
+#. Tag: entry
+#: index.docbook:268
+#, no-c-format
+msgid "-w, --window"
+msgstr "-w, --window"
+
+#. Tag: entry
+#: index.docbook:269
+#, no-c-format
+msgid "Run &gcompris; in window mode."
+msgstr "Jalankan &gcompris; dalam mode jendela."
+
+#. Tag: entry
+#: index.docbook:272
+#, no-c-format
+msgid "-s, --sound"
+msgstr "-s, --sound"
+
+#. Tag: entry
+#: index.docbook:273
+#, fuzzy, no-c-format
+#| msgid "Run &gcompris; with sound enabled"
+msgid "Run &gcompris; with sound enabled."
+msgstr "Jalankan &gcompris; dengan suara"
+
+#. Tag: entry
+#: index.docbook:276
+#, no-c-format
+msgid "-m, --mute"
+msgstr "-m, --mute"
+
+#. Tag: entry
+#: index.docbook:277
+#, fuzzy, no-c-format
+#| msgid "Run &gcompris; without sound"
+msgid "Run &gcompris; without sound."
+msgstr "Jalankan &gcompris; tanpa suara"
+
+#. Tag: entry
+#: index.docbook:280
+#, no-c-format
+msgid "-c, --cursor"
+msgstr "-c, --cursor"
+
+#. Tag: entry
+#: index.docbook:281
+#, fuzzy, no-c-format
+#| msgid "Run &gcompris; with the default system cursor"
+msgid "Run &gcompris; with the default system cursor."
+msgstr "Jalankan &gcompris; dengan kursor baku sistem"
+
+#. Tag: entry
+#: index.docbook:284
+#, no-c-format
+msgid "-C, --nocursor"
+msgstr "-C, --nocursor"
+
+#. Tag: entry
+#: index.docbook:285
+#, fuzzy, no-c-format
+#| msgid "Run &gcompris; without cursor (touch screen mode)"
+msgid "Run &gcompris; without cursor (touch screen mode)."
+msgstr "Jalankan &gcompris; tanpa kursor (moda sentuh)"
+
+#. Tag: entry
+#: index.docbook:288
+#, no-c-format
+msgid "-v, --version"
+msgstr "-v, --version"
+
+#. Tag: entry
+#: index.docbook:289
+#, fuzzy, no-c-format
+#| msgid "Print the version of &gcompris;"
+msgid "Print the version of &gcompris;."
+msgstr "Cetak versi &gcompris;"
+
+#. Tag: entry
+#: index.docbook:292
+#, no-c-format
+msgid "-l, --list-activities"
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:293
+#, no-c-format
+msgid "Outputs all the available activities on the standard output."
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:296
+#, no-c-format
+msgid "--launch activity"
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:297
+#, no-c-format
+msgid "Specify the activity when starting &gcompris;."
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:300
+#, no-c-format
+msgid "--start-level level"
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:301
+#, no-c-format
+msgid ""
+"Specify the level on which to start the activity specified by “--launch” "
+"option when starting &gcompris;. Ignored if no “--launch” option, or if "
+"level specified is invalid."
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:304
+#, no-c-format
+msgid "--difficulty {value|min-max}"
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:305
+#, no-c-format
+msgid ""
+"For the session, force &gcompris; activities difficulty to be either at "
+"value or between min and max values. The values must be between 1 and 6, and "
+"if the format is min-max, the min value must be lower than the max value. If "
+"it is not the case &gcompris; will not start."
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:308
+#, no-c-format
+msgid "--export-activities-as-sql"
+msgstr "--export-activities-as-sql"
+
+#. Tag: entry
+#: index.docbook:309
+#, fuzzy, no-c-format
+#| msgid "Export activities as SQL"
+msgid "Export activities as SQL."
+msgstr "Ekspor aktivitas sebagai SQL"
+
+#. Tag: entry
+#: index.docbook:312
+#, fuzzy, no-c-format
+#| msgid "--enable-config"
+msgid "--enable-kioskmode"
+msgstr "--enable-config"
+
+#. Tag: entry
+#: index.docbook:313
+#, fuzzy, no-c-format
+#| msgid "Enable the config button (default)"
+msgid "Enable the kiosk mode (hides Quit and Configuration buttons)."
+msgstr "Aktifkan tombol konfig (baku)"
+
+#. Tag: entry
+#: index.docbook:316
+#, fuzzy, no-c-format
+#| msgid "--disable-config"
+msgid "--disable-kioskmode"
+msgstr "--disable-config"
+
+#. Tag: entry
+#: index.docbook:317
+#, fuzzy, no-c-format
+#| msgid "Enable the config button (default)"
+msgid "Disable the kiosk mode (default)."
+msgstr "Aktifkan tombol konfig (baku)"
+
+#. Tag: entry
+#: index.docbook:320
+#, no-c-format
+msgid "--show-home-button"
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:321
+#, no-c-format
+msgid "Show the Home button in the bar (default)."
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:324
+#, no-c-format
+msgid "--hide-home-button"
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:325
+#, no-c-format
+msgid "Hide the Home button in the bar."
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:328
+#, no-c-format
+msgid "--renderer={renderer}"
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:329
+#, no-c-format
+msgid ""
+"Specify which graphical renderer to use. On all platforms, “opengl” and "
+"software are available. On Windows, you can use “direct3d11” or "
+"“direct3d12” (if it was compiled with Qt ≥ 6.6). On &macOS;, you can use "
+"“metal”."
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:332
+#, no-c-format
+msgid "--software-renderer"
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:333
+#, no-c-format
+msgid ""
+"Use software renderer instead of OpenGL (should work with any graphical "
+"card). Deprecated, use “--renderer=software” instead."
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:336
+#, no-c-format
+msgid "--opengl-renderer"
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:337
+#, no-c-format
+msgid ""
+"Use OpenGL renderer instead of software (faster and more graphical effects "
+"but can crash with some graphical cards). Deprecated, use “--"
+"renderer=opengl” instead."
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:340
+#, no-c-format
+msgid "--locale=locale"
+msgstr ""
+
+#. Tag: entry
+#: index.docbook:341
+#, fuzzy, no-c-format
+#| msgid "Run &gcompris; with sound enabled"
+msgid "Run &gcompris; with the specified locale."
+msgstr "Jalankan &gcompris; dengan suara"
+
+#. Tag: title
+#: index.docbook:348
+#, no-c-format
+msgid "&Windows; Example"
+msgstr "Contoh &Windows;"
+
+#. Tag: para
+#: index.docbook:349
+#, fuzzy, no-c-format
+#| msgid ""
+#| "You can add these switches in the desktop icon properties. Here is an "
+#| "example that runs &gcompris; in kiosk mode in full screen, without config "
+#| "button and cursor:"
+msgid ""
+"You can add these switches in the desktop icon properties. Here is an "
+"example that runs &gcompris; in kiosk mode in full screen, without "
+"Configuration button and cursor:"
+msgstr ""
+"Kamu dapat menambahkan saklar ini pada properti ikon desktop. Berikut adalah "
+"contoh &gcompris; yang berjalan dalam mode kios di layar penuh, tanpa tombol "
+"dan kursor konfigurasi:"
+
+#. Tag: command
+#: index.docbook:350
+#, fuzzy, no-c-format
+#| msgid ""
+#| "\"C:\\Program Files\\Gcompris\\gcompris-qt.exe\" --disable-config -f -C"
+msgid ""
+"\"C:\\Program Files\\GCompris-Qt\\bin\\GCompris.exe\" --enable-kioskmode -f -"
+"C"
+msgstr ""
+"\"C:\\Program Fails\\Gcompris\\gcompris-qt.exe\" --disable-config -f -C"
+
+#. Tag: title
+#: index.docbook:354
+#, no-c-format
+msgid "&GNU;/&Linux; Example"
+msgstr "Contoh &GNU;/&Linux; "
+
+#. Tag: para
+#: index.docbook:355
+#, fuzzy, no-c-format
+#| msgid ""
+#| "Create an application launcher and configure the command line parameters. "
+#| "Here is an example that runs &gcompris; in kiosk mode in full screen, "
+#| "without config button and cursor:"
+msgid ""
+"Create an application launcher and configure the command line parameters. "
+"Here is an example that runs &gcompris; in kiosk mode in fullscreen, without "
+"Configuration button and cursor:"
+msgstr ""
+"Ciptakan peluncur aplikasi dan konfigurasikan parameter baris perintah. "
+"Berikut adalah contoh &gcompris; yang berjalan dalam mode kios di layar "
+"penuh, tanpa tombol dan kursor konfigurasi:"
+
+#. Tag: command
+#: index.docbook:356
+#, fuzzy, no-c-format
+#| msgid "gcompris-qt --disable-config -f -C"
+msgid "gcompris-qt --enable-kioskmode -f -C"
+msgstr "gcompris-qt --disable-config -f -C"
+
+#. Tag: title
+#: index.docbook:364
+#, no-c-format
+msgid "Credits and License"
+msgstr "Kredit dan Lisensi"
+
+#. Tag: para
+#: index.docbook:366
+#, no-c-format
+msgid "&gcompris;"
+msgstr "&gcompris;"
+
+#. Tag: para
+#: index.docbook:369
+#, fuzzy, no-c-format
+#| msgid "Program copyright 2000-2015 Bruno Coudoin and others"
+msgid "Program copyright © 2000–2025 Timothée Giet and others"
+msgstr "Hak cipta program 2000-2015 Bruno Coudoin dan lainnya"
+
+#. Tag: trans_comment
+#: index.docbook:373
+#, no-c-format
+msgid "CREDIT_FOR_TRANSLATORS"
+msgstr "<para>Ahmad Haris<email>ahmadharis1982@gmail.com</email></para>"
+
+#. Tag: chapter
+#: index.docbook:373
+#, no-c-format
+msgid "&underFDL; &underGPL;"
+msgstr "&underFDL; &underGPL;"
+
+#, fuzzy
+#~| msgid "2016-01-24"
+#~ msgid "2025-06-10"
+#~ msgstr "24-01-2016"
+
+#, fuzzy
+#~| msgid ""
+#~| "<firstname>This documentation was converted from the <ulink url=\"http://"
+#~| "gcompris.net/wiki/Manual\">&gcompris; Manual</ulink> page.</firstname> "
+#~| "<surname></surname>"
+#~ msgid ""
+#~ "<firstname>This documentation was converted from the <ulink url=\"https://"
+#~ "gcompris.net/wiki/Manual\">&gcompris; Manual</ulink> page.</firstname> "
+#~ "<surname></surname>"
+#~ msgstr ""
+#~ "<firstname>Dokumen ini telah dikonversikan dari <ulink url=\"http://"
+#~ "gcompris.net/wiki/Manual\">&gcompris; Manual</ulink> halaman.</firstname> "
+#~ "<surname></surname>"
+
+#~ msgid "0.52"
+#~ msgstr "0.52"
+
+#, fuzzy
+#~ msgid ""
+#~ "It offers various activities aimed at covering a variety of fields such "
+#~ "as the functioning of the computer, using the mouse and keyboard, general "
+#~ "learning, reading, writing, foreign languages, algebra, as well as "
+#~ "various activities such as memory and logic games, scientific experiments "
+#~ "&etc;."
+#~ msgstr ""
+#~ "Ini menawarkan berbagai kegiatan yang bertujuan untuk meliput berbagai "
+#~ "bidang seperti berfungsinya komputer, menggunakan mouse dan keyboard, "
+#~ "belajar secara umum, membaca, menulis, bahasa asing, aljabar, serta "
+#~ "berbagai aktivitas seperti memori dan permainan logika, ilmiah. percobaan "
+#~ "dll.."
+
+#~ msgid ""
+#~ "In &gcompris; you will find many individual software packages which "
+#~ "together make up the complete &gcompris; suite of activities. "
+#~ "Unfortunately, it is difficult to follow and maintain them as each one "
+#~ "offers different graphic interfaces which vary widely in quality."
+#~ msgstr ""
+#~ "Di &gcompris; kamu bisa menemukan banyak paket perangkat lunak individual "
+#~ "yang bersama-sama membuat lengkap rangkaian kegiatan &gcompris;. "
+#~ "Sayangnya, sulit untuk mengikuti dan memeliharanya karena masing-masing "
+#~ "menawarkan antarmuka grafis yang berbeda yang sangat bervariasi "
+#~ "kualitasnya."
+
+#~ msgid "Minimal configuration"
+#~ msgstr "Konfigurasi Minimal"
+
+#~ msgid "Processor : 1.6GHz Atom CPU"
+#~ msgstr "Prosesor : 1.6GHz Atom CPU"
+
+#~ msgid "Memory (RAM) : 1 Giga Byte"
+#~ msgstr "Memori (RAM) : 1 Giga Byte"
+
+#~ msgid "Disk : 300 Mega Bytes"
+#~ msgstr "Disk : 300 Mega Bytes"
+
+#~ msgid ""
+#~ "Operating system : &GNU;/&Linux;, &BSD;, MacOSX, &Windows;, Android, "
+#~ "SailfishOS"
+#~ msgstr ""
+#~ "Sistem Operasi : &GNU;/&Linux;, &BSD;, MacOSX, &Windows;, Android, "
+#~ "SailfishOS"
+
+#~ msgid ""
+#~ "Be careful, your operating system must support your language so that "
+#~ "&gcompris; can use it. If you find a red cross while selecting a language "
+#~ "in &gcompris;, this means that your system does not support it, even if a "
+#~ "translation is available in &gcompris;."
+#~ msgstr ""
+#~ "Hati-hati, sistem operasimu harus mendukung bahasamu sehingga bisa "
+#~ "menggunakan  &gcompris;. Jika kamu menemukan silang merah saat memilih "
+#~ "bahasa pada &gcompris;, ini berarti sistem operasimu tidak mendukungnya, "
+#~ "meskipun terjemahan tersedia pada &gcompris;."
+
+#~ msgid ""
+#~ "On &GNU;/&Linux;, if your language is not available, select another "
+#~ "language support on your distribution to add it. In most cases, you have "
+#~ "to install an additional package 'locale-xx' or 'language-pack-xx' - xx "
+#~ "is a language code such as 'En' for English."
+#~ msgstr ""
+#~ "Pada &GNU;/&Linux;, jika bahasamu tidak tersedia, pilih bahasa lain yang "
+#~ "mendukung distribusimu untuk menambahkannya. Dalam kebanyakan kasus, kamu "
+#~ "dapat menginstal paket tambahan 'locale-xx' atau 'language-pack-xx' - xx "
+#~ "adalah kode bahasa seperti 'Id' untuk Indonesia."
+
+#~ msgid ""
+#~ "&Windows; version is provided with all audio support that are available. "
+#~ "Whilst using &gcompris; in another language it is possible to configure "
+#~ "some activities more precisely using the audio set through the "
+#~ "administration module."
+#~ msgstr ""
+#~ "&Windows; versi dilengkapi dengan semua dukungan suara yang tersedia. "
+#~ "Sementara menggunakan &gcompris; dalam bahasa lain dimungkinkan untuk "
+#~ "mengkonfigurasi beberapa aktifitas lebih tepatnya dengan menggunakan "
+#~ "perangkat audio melalui modul administrasi."
+
+#~ msgid "Disable the config button"
+#~ msgstr "Nonaktifkan tombol konfig"
+
+#, fuzzy
+#~| msgid ""
+#~| "Documentation Copyright see the <ulink url=\"http://gcompris.net/"
+#~| "mediawiki-1.22.0/index.php?title=Manual&amp;action=history\">Manual page "
+#~| "history</ulink>"
+#~ msgid ""
+#~ "Documentation Copyright see the <ulink url=\"https://gcompris.net/"
+#~ "mediawiki-1.31.0/index.php?title=Manual&amp;action=history\">Manual page "
+#~ "history</ulink>"
+#~ msgstr ""
+#~ "Hak cipta dokumentasi lihat pada <ulink url=\"http://gcompris.net/"
+#~ "mediawiki-1.22.0/index.php?title=Manual&amp;action=history\">Riwayat "
+#~ "halaman manual</ulink>"

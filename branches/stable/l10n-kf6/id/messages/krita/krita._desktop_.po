@@ -1,0 +1,637 @@
+# Linerly <linerly@protonmail.com>, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-09 03:41+0000\n"
+"PO-Revision-Date: 2022-03-07 22:00+0700\n"
+"Last-Translator: Linerly <linerly@protonmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: krita/data/paintoppresets/Digital.tag:3
+msgctxt "Name"
+msgid "Digital"
+msgstr "Digital"
+
+#: krita/data/paintoppresets/Digital.tag:48
+msgctxt "Comment"
+msgid "Brush presets with a digital look and feel."
+msgstr "Prasetel kuas dengan tampilan dan rasa digital."
+
+#: krita/data/paintoppresets/Erasers.tag:4
+msgctxt "Name"
+msgid "Erasers"
+msgstr "Penghapus"
+
+#: krita/data/paintoppresets/Erasers.tag:41
+msgctxt "Comment"
+msgid "Eraser Brush Presets"
+msgstr "Prasetel Kuas Penghapus"
+
+#: krita/data/paintoppresets/Favorites.tag:4
+msgctxt "Name"
+msgid "★ My Favorites"
+msgstr "★ Favorit Saya"
+
+#: krita/data/paintoppresets/Favorites.tag:41
+msgctxt "Comment"
+msgid "Your favorite brush presets"
+msgstr "Prasetel kuas favorit Anda"
+
+#: krita/data/paintoppresets/FX.tag:4
+msgctxt "Name"
+msgid "FX"
+msgstr "FX"
+
+#: krita/data/paintoppresets/FX.tag:41
+msgctxt "Comment"
+msgid "Special Effects.kpp"
+msgstr "Efek Khusus.kpp"
+
+#: krita/data/paintoppresets/Ink.tag:4
+msgctxt "Name"
+msgid "Ink"
+msgstr "Tinta"
+
+#: krita/data/paintoppresets/Ink.tag:41
+msgctxt "Comment"
+msgid "Inking Brush Presets"
+msgstr "Prasetel Kuas Tinta"
+
+#: krita/data/paintoppresets/Paint.tag:4
+msgctxt "Name"
+msgid "Paint"
+msgstr "Cat"
+
+#: krita/data/paintoppresets/Paint.tag:41
+msgctxt "Comment"
+msgid "Paint Brushes"
+msgstr "Cat Kuas"
+
+#: krita/data/paintoppresets/Pixel_Art.tag:4
+msgctxt "Name"
+msgid "Pixel Art"
+msgstr "Lukisan Pixel"
+
+#: krita/data/paintoppresets/Pixel_Art.tag:41
+msgctxt "Comment"
+msgid "Presets for working with individual pixels"
+msgstr "Prasetel untuk bekerja dengan pixel individu"
+
+#: krita/data/paintoppresets/Sketch.tag:4
+msgctxt "Name"
+msgid "Sketch"
+msgstr "Sketsa"
+
+#: krita/data/paintoppresets/Sketch.tag:41
+msgctxt "Comment"
+msgid "Sketching brush presets"
+msgstr "Prasetel kuas sketsa"
+
+#: krita/data/paintoppresets/Textures.tag:4
+msgctxt "Name"
+msgid "Textures"
+msgstr "Tekstur"
+
+#: krita/data/paintoppresets/Textures.tag:42
+msgctxt "Comment"
+msgid "Textured Brush Presets"
+msgstr "Prasetel Kuas Bertekstur"
+
+#: krita/data/templates/animation/Anim-Jp-EN.desktop:5
+msgctxt "Name"
+msgid "Animation-Japanese-En"
+msgstr "Animation-Japanese-En"
+
+#: krita/data/templates/animation/Anim-Jp-JP.desktop:5
+msgctxt "Name"
+msgid "Animation-Japanese-JP"
+msgstr "Animation-Japanese-JP"
+
+#: krita/data/templates/animation/.directory:2
+msgctxt "Name"
+msgid "Animation Templates"
+msgstr "Templat Animasi"
+
+#: krita/data/templates/comics/a4_waffle_grid.desktop:5
+msgctxt "Name"
+msgid "waffle-iron grid"
+msgstr "kisi-kisi besi wafel"
+
+#: krita/data/templates/comics/a4_waffle_grid.desktop:47
+msgctxt "Comment"
+msgid "300 dpi, A4 waffle-iron grid comic page with ink and color layers"
+msgstr ""
+"300 dpi, halaman komik kotak-kotak wafel besi A4 dengan lapisan tinta dan "
+"warna"
+
+#: krita/data/templates/comics/BD-EuroTemplate.desktop:5
+msgctxt "Name"
+msgid "European BD template"
+msgstr "Templat European BD"
+
+#: krita/data/templates/comics/BD-EuroTemplate.desktop:50
+msgctxt "Comment"
+msgid "template for European BD-style comics"
+msgstr "templat untuk komik gaya European BD"
+
+#: krita/data/templates/comics/Comics-USTemplate.desktop:5
+msgctxt "Name"
+msgid "US-style comics template"
+msgstr "templat komik gaya US"
+
+#: krita/data/templates/comics/Comics-USTemplate.desktop:48
+msgctxt "Comment"
+msgid "template for US-style comics"
+msgstr "templat untuk komik gaya US"
+
+#: krita/data/templates/comics/.directory:2
+msgctxt "Name"
+msgid "Comic Templates"
+msgstr "Templat Komik"
+
+#: krita/data/templates/comics/Manga-JpTemplate.desktop:5
+msgctxt "Name"
+msgid "Manga template"
+msgstr "Templat manga"
+
+#: krita/data/templates/comics/Manga-JpTemplate.desktop:50
+#: krita/data/templates/comics/Tsukirino.desktop:31
+#: krita/data/templates/comics/TsukirinoF.desktop:31
+msgctxt "Comment"
+msgid "template for Japanese Manga-style comics"
+msgstr "templat untuk komik Manga Jepang"
+
+#: krita/data/templates/comics/Tsukirino.desktop:5
+msgctxt "Name"
+msgid "Tsukirino"
+msgstr ""
+
+#: krita/data/templates/comics/TsukirinoF.desktop:5
+msgctxt "Name"
+msgid "TsukirinoF"
+msgstr ""
+
+#: krita/data/templates/design/Designcinema16_10_2484x1200_96dpiRGB_8bit_.desktop:3
+msgctxt "Name"
+msgid "Design cinema 16:10 [ 2484x1200 , 96dpi RGB , 8bit ]"
+msgstr "Desain sinema 16:10 [ 2484x1200 , 96dpi RGB , 8bit ]"
+
+#: krita/data/templates/design/Designcinema2.39_1_2484x1040_96dpiRGB_8bit_.desktop:3
+msgctxt "Name"
+msgid "Design cinema 2.39:1 [ 2484x1040 , 96dpi RGB , 8bit ]"
+msgstr "Desain sinema 2.39:1 [ 2484x1040 , 96dpi RGB , 8bit ]"
+
+#: krita/data/templates/design/DesignpresentationA3Landscape_4960x3508_300dpiRGB_8bit_.desktop:3
+msgctxt "Name"
+msgid "Design presentation A3 Landscape [ 4960x3508 , 300dpi RGB , 8bit ]"
+msgstr "Desain presentasi A3 Lanskap [ 4960x3508 , 300dpi RGB , 8bit ]"
+
+#: krita/data/templates/design/DesignpresentationA4portrait_2480x3508,300dpiRGB_8bit_.desktop:3
+#: krita/data/templates/design/DesignpresentationA4portrait_2480x3508_300dpiRGB_8bit_.desktop:3
+msgctxt "Name"
+msgid "Design presentation A4 portrait [ 2480x3508 , 300dpi RGB , 8bit ]"
+msgstr "Desain presentasi A4 tegak [ 2480x3508 , 300dpi RGB , 8bit ]"
+
+#: krita/data/templates/design/Designscreen4_3_2250x1680_96dpiRGB_8bit_.desktop:3
+msgctxt "Name"
+msgid "Design screen 4:3 [ 2250x1680 , 96dpi RGB , 8bit ]"
+msgstr "Desain layar 4:3 [ 2250x1680 , 96dpi RGB , 8bit ]"
+
+#: krita/data/templates/design/.directory:2
+msgctxt "Name"
+msgid "Design Templates"
+msgstr "Templat Desain"
+
+#: krita/data/templates/design/web_design.desktop:3
+msgctxt "Name"
+msgid "Web Design [ 2160x1440 , 72ppi RGB , 8bit ]"
+msgstr "Desain Web [ 2160x1440 , 72ppi RGB , 8bit ]"
+
+#: krita/data/templates/dslr/Canon_550D_5184x3456.desktop:3
+msgctxt "Name"
+msgid "Canon_550D_5184x3456"
+msgstr "Canon_550D_5184x3456"
+
+#: krita/data/templates/dslr/Canon_5Dmk3_5760x3840.desktop:3
+msgctxt "Name"
+msgid "Canon_5Dmk3_5760x3840"
+msgstr "Canon_5Dmk3_5760x3840"
+
+#: krita/data/templates/dslr/.directory:2
+msgctxt "Name"
+msgid "DSLR Templates"
+msgstr "Templat DSLR"
+
+#: krita/data/templates/dslr/Nikon_D3000_3872x2592.desktop:3
+msgctxt "Name"
+msgid "Nikon_D3000_3872x2592"
+msgstr "Nikon_D3000_3872x2592"
+
+#: krita/data/templates/dslr/Nikon_D5000_4288x2848.desktop:3
+msgctxt "Name"
+msgid "Nikon_D5000_4288x2848"
+msgstr "Nikon_D5000_4288x2848"
+
+#: krita/data/templates/dslr/Nikon_D7000_4928x3264.desktop:3
+msgctxt "Name"
+msgid "Nikon_D7000_4928x3264"
+msgstr "Nikon_D7000_4928x3264"
+
+#: krita/data/templates/texture/.directory:2
+msgctxt "Name"
+msgid "Texture Templates"
+msgstr "Templat Tekstur"
+
+#: krita/data/templates/texture/Texture1024x10248bitsrgb.desktop:3
+msgctxt "Name"
+msgid "Texture 1024x1024 8bit srgb"
+msgstr "Tekstur 1024x1024 8bit srgb"
+
+#: krita/data/templates/texture/Texture1k32bitscalar.desktop:3
+msgctxt "Name"
+msgid "Texture 1k 32bit scalar"
+msgstr "Tekstur 1k 32bit skalar"
+
+#: krita/data/templates/texture/Texture1k8bitsrgb.desktop:3
+msgctxt "Name"
+msgid "Texture 1k 8bit srgb"
+msgstr "Tekstur 1k 8bit srgb"
+
+#: krita/data/templates/texture/Texture2048x20488bitsrgb.desktop:3
+msgctxt "Name"
+msgid "Texture 2048x2048 8bit srgb"
+msgstr "Tekstur 2048x2048 8bit srgb"
+
+#: krita/data/templates/texture/Texture256x2568bitsrgb.desktop:3
+msgctxt "Name"
+msgid "Texture 256x256 8bit srgb"
+msgstr "Tekstur 256x256 8bit srgb"
+
+#: krita/data/templates/texture/Texture2k32bitscalar.desktop:3
+msgctxt "Name"
+msgid "Texture 2k 32bit scalar"
+msgstr "Tekstur 2k 32bit skalar"
+
+#: krita/data/templates/texture/Texture2k8bitsrgb.desktop:3
+msgctxt "Name"
+msgid "Texture 2k 8bit srgb"
+msgstr "Tekstur 2k 8bit srgb"
+
+#: krita/data/templates/texture/Texture4096x40968bitsrgb.desktop:3
+msgctxt "Name"
+msgid "Texture 4096x4096 8bit srgb"
+msgstr "Tekstur 4096x4096 8bit srgb"
+
+#: krita/data/templates/texture/Texture4k32bitscalar.desktop:3
+msgctxt "Name"
+msgid "Texture 4k 32bit scalar"
+msgstr "Tekstur 4k 32bit skalar"
+
+#: krita/data/templates/texture/Texture4k8bitsrgb.desktop:3
+msgctxt "Name"
+msgid "Texture 4k 8bit srgb"
+msgstr "Tekstur 4k 8bit srgb"
+
+#: krita/data/templates/texture/Texture512x5128bitsrgb.desktop:3
+msgctxt "Name"
+msgid "Texture 512x512 8bit srgb"
+msgstr "Tekstur 512x512 8bit srgb"
+
+#: krita/data/templates/texture/Texture8k32bitscalar.desktop:3
+msgctxt "Name"
+msgid "Texture 8k 32bit scalar"
+msgstr "Tesktur 8k 32bit skalar"
+
+#: krita/data/templates/texture/Texture8k8bitsrgb.desktop:3
+msgctxt "Name"
+msgid "Texture 8k 8bit srgb"
+msgstr "Tekstur 8k 8bit srgb"
+
+#: krita/org.kde.krita.desktop:2 plugins/impex/brush/krita_brush.desktop:2
+#: plugins/impex/csv/krita_csv.desktop:2 plugins/impex/exr/krita_exr.desktop:59
+#: plugins/impex/gif/krita_gif.desktop:2
+#: plugins/impex/heif/krita_heif.desktop:59
+#: plugins/impex/heightmap/krita_heightmap.desktop:7
+#: plugins/impex/jp2/krita_jp2.desktop:56
+#: plugins/impex/jpeg/krita_jpeg.desktop:6
+#: plugins/impex/jxl/krita_jxl.desktop:59 plugins/impex/kra/krita_kra.desktop:7
+#: plugins/impex/krz/krita_krz.desktop:7 plugins/impex/ora/krita_ora.desktop:7
+#: plugins/impex/pdf/krita_pdf.desktop:6 plugins/impex/png/krita_png.desktop:2
+#: plugins/impex/psd/krita_psd.desktop:6
+#: plugins/impex/qimageio/krita_qimageio.desktop:2
+#: plugins/impex/raw/krita_raw.desktop:2
+#: plugins/impex/rgbe/krita_rgbe.desktop:2
+#: plugins/impex/spriter/krita_spriter.desktop:2
+#: plugins/impex/svg/krita_svg.desktop:2 plugins/impex/tga/krita_tga.desktop:2
+#: plugins/impex/tiff/krita_tiff.desktop:6
+#: plugins/impex/webp/krita_webp.desktop:2
+#: plugins/impex/xcf/krita_xcf.desktop:6
+msgctxt "Name"
+msgid "Krita"
+msgstr "Krita"
+
+#: krita/org.kde.krita.desktop:67
+msgctxt "GenericName"
+msgid "Digital Painting"
+msgstr "Pelukisan Digital"
+
+#: krita/org.kde.krita.desktop:113
+msgctxt "Comment"
+msgid "Digital Painting"
+msgstr "Pelukisan Digital"
+
+#: plugins/impex/exr/krita_exr.desktop:4
+#: plugins/impex/heif/krita_heif.desktop:4
+#: plugins/impex/jp2/krita_jp2.desktop:3 plugins/impex/jxl/krita_jxl.desktop:4
+msgctxt "GenericName"
+msgid "Application for Drawing and Handling of Images"
+msgstr "Aplikasi untuk Menggambar dan Penanganan Citra"
+
+#: plugins/python/assignprofiledialog/kritapykrita_assignprofiledialog.desktop:6
+msgctxt "Name"
+msgid "Assign Profile to Image"
+msgstr "Tetapkan Profil ke Citra"
+
+#: plugins/python/assignprofiledialog/kritapykrita_assignprofiledialog.desktop:44
+msgctxt "Comment"
+msgid "Assign a profile to an image without converting it."
+msgstr "Tetapkan sebuah profil pada sebuah citra tanpa mengubahnya."
+
+#: plugins/python/batch_exporter/kritapykrita_batch_exporter.desktop:6
+msgctxt "Name"
+msgid "Batch Exporter"
+msgstr "Ekspor Kelompok"
+
+#: plugins/python/batch_exporter/kritapykrita_batch_exporter.desktop:44
+msgctxt "Comment"
+msgid ""
+"Smart export tool that uses layer names to scale and (re-)export art assets "
+"in batches fast"
+msgstr ""
+"Alat ekspor pintar yang menggunakan nama lapisan untuk skala dan ekspor "
+"(ulang) aset seni dalam kelompok secara cepat"
+
+#: plugins/python/channels2layers/kritapykrita_channels2layers.desktop:6
+msgctxt "Name"
+msgid "Channels to layers"
+msgstr "Saluran ke lapisan"
+
+#: plugins/python/channels2layers/kritapykrita_channels2layers.desktop:45
+msgctxt "Comment"
+msgid "Extract channels as color layers"
+msgstr "Ekstrak saluran sebagai lapisan warna"
+
+#: plugins/python/colorspace/kritapykrita_colorspace.desktop:6
+msgctxt "Name"
+msgid "Color Space"
+msgstr "Ruang Warna"
+
+#: plugins/python/colorspace/kritapykrita_colorspace.desktop:45
+msgctxt "Comment"
+msgid "Plugin to change color space to selected documents"
+msgstr "Plugin untuk mengubah ruang warna ke dokumen yang dipilih"
+
+#: plugins/python/comics_project_management_tools/kritapykrita_comics_project_management_tools.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Comics Project Management Tools"
+msgstr "Alat Pengelola Proyek Komik"
+
+#: plugins/python/comics_project_management_tools/kritapykrita_comics_project_management_tools.desktop:43
+#, fuzzy
+msgctxt "Comment"
+msgid "Tools for managing comics."
+msgstr "Alat-alat untuk mengelola komik."
+
+#: plugins/python/documenttools/kritapykrita_documenttools.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Document Tools"
+msgstr "Alat Dokumen"
+
+#: plugins/python/documenttools/kritapykrita_documenttools.desktop:44
+#, fuzzy
+msgctxt "Comment"
+msgid "Plugin to manipulate properties of selected documents"
+msgstr "Plugin untuk mengubah properti dokumen yang terpilih"
+
+#: plugins/python/exportlayers/kritapykrita_exportlayers.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Export Layers"
+msgstr "Ekspor Lapisan"
+
+#: plugins/python/exportlayers/kritapykrita_exportlayers.desktop:43
+#, fuzzy
+msgctxt "Comment"
+msgid "Plugin to export layers from a document"
+msgstr "Plugin untuk mengekspor lapisan dari sebuah dokumen"
+
+#: plugins/python/filtermanager/kritapykrita_filtermanager.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Filter Manager"
+msgstr "Pengelola Saringan"
+
+#: plugins/python/filtermanager/kritapykrita_filtermanager.desktop:44
+#, fuzzy
+msgctxt "Comment"
+msgid "Plugin to filters management"
+msgstr "Plugin untuk mengelola saringan"
+
+#: plugins/python/highpass/kritapykrita_highpass.desktop:5
+#, fuzzy
+msgctxt "Name"
+msgid "Highpass Filter"
+msgstr "Saringan Highpass"
+
+#: plugins/python/highpass/kritapykrita_highpass.desktop:42
+#, fuzzy
+msgctxt "Comment"
+msgid "Highpass Filter, based on http://registry.gimp.org/node/7385"
+msgstr "Saringan Highpass, berdasarkan http://registry.gimp.org/node/7385"
+
+#: plugins/python/krita_script_starter/kritapykrita_krita_script_starter.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Krita Script Starter"
+msgstr "Pemulai Skrip Krita"
+
+#: plugins/python/krita_script_starter/kritapykrita_krita_script_starter.desktop:43
+#, fuzzy
+msgctxt "Comment"
+msgid "Create the metadata and file structure for a new Krita script"
+msgstr "Buat metadata dan struktur file untuk sebuah skrip Krita yang baru"
+
+#: plugins/python/lastdocumentsdocker/kritapykrita_lastdocumentsdocker.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Last Documents Docker"
+msgstr "Dok Dokumen Terakhir"
+
+#: plugins/python/lastdocumentsdocker/kritapykrita_lastdocumentsdocker.desktop:44
+#, fuzzy
+msgctxt "Comment"
+msgid "A Python-based docker for show thumbnails to last ten documents"
+msgstr ""
+"Sebuah dok berbasis Python untuk menampilkan thumbnail untuk sepuluh dokumen "
+"terakhir"
+
+#: plugins/python/mixer_slider_docker/kritapykrita_mixer_slider_docker.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Mixer Slider docker"
+msgstr "Dok Slider Mixer"
+
+#: plugins/python/mixer_slider_docker/kritapykrita_mixer_slider_docker.desktop:41
+#, fuzzy
+msgctxt "Comment"
+msgid "A color slider."
+msgstr "Sebuah slider warna."
+
+#: plugins/python/mutator/kritapykrita_mutator.desktop:6
+msgctxt "Name"
+msgid "Mutator"
+msgstr ""
+
+#: plugins/python/mutator/kritapykrita_mutator.desktop:28
+msgctxt "Comment"
+msgid "Manually mutate your brush and color settings to add variation."
+msgstr ""
+
+#: plugins/python/palette_docker/kritapykrita_palette_docker.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Palette docker"
+msgstr "Dok Palet"
+
+#: plugins/python/palette_docker/kritapykrita_palette_docker.desktop:43
+#, fuzzy
+msgctxt "Comment"
+msgid "A Python-based docker to edit color palettes."
+msgstr "Dok berbasis Python untuk mengedit palet warna."
+
+#: plugins/python/photobash_images/kritapykrita_photobash_images.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Krita Photobash Images"
+msgstr "Citra Photobash Krita"
+
+#: plugins/python/photobash_images/kritapykrita_photobash_images.desktop:42
+#, fuzzy
+msgctxt "Comment"
+msgid ""
+"A plugin to fetch images from a specified folder. Very useful for "
+"photobashing!"
+msgstr ""
+"Sebuah plugin untuk mendapatkan citra dari folder yang dispesifikasikan. "
+"Sangat berguna untuk photobash!"
+
+#: plugins/python/plugin_importer/kritapykrita_plugin_importer.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Python Plugin Importer"
+msgstr "Pengimpor Plugin Python"
+
+#: plugins/python/plugin_importer/kritapykrita_plugin_importer.desktop:42
+#, fuzzy
+msgctxt "Comment"
+msgid "Imports Python plugins from zip files."
+msgstr "Mengimpor plugin Python dari file zip."
+
+#: plugins/python/quick_settings_docker/kritapykrita_quick_settings_docker.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Quick Settings Docker"
+msgstr "Dok Pengaturan Cepat"
+
+#: plugins/python/quick_settings_docker/kritapykrita_quick_settings_docker.desktop:43
+#, fuzzy
+msgctxt "Comment"
+msgid "A Python-based docker for quickly changing brush size and opacity."
+msgstr ""
+"Dok berbasis Python untuk mengubah ukuran dan opasitas kuas secara cepat."
+
+#: plugins/python/scriptdocker/kritapykrita_scriptdocker.desktop:5
+#, fuzzy
+msgctxt "Name"
+msgid "Script Docker"
+msgstr "Dok Skrip"
+
+#: plugins/python/scriptdocker/kritapykrita_scriptdocker.desktop:42
+#, fuzzy
+msgctxt "Comment"
+msgid "A Python-based docker for create actions and point to Python scripts"
+msgstr ""
+"Dok berbasis Python untuk membuat aksi dan mengarahkan ke skrip-skrip Python"
+
+#: plugins/python/scripter/kritapykrita_scripter.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Scripter"
+msgstr "Scripter"
+
+#: plugins/python/scripter/kritapykrita_scripter.desktop:44
+#, fuzzy
+msgctxt "Comment"
+msgid "Plugin to execute ad-hoc Python code"
+msgstr "Plugin untuk menjalankan kode Python ad-hoc"
+
+#: plugins/python/selectionsbagdocker/kritapykrita_selectionsbagdocker.desktop:5
+#, fuzzy
+msgctxt "Name"
+msgid "Selections Bag Docker"
+msgstr "Dok Tas Pilihan"
+
+#: plugins/python/selectionsbagdocker/kritapykrita_selectionsbagdocker.desktop:41
+#, fuzzy
+msgctxt "Comment"
+msgid "A docker that allow to store a list of selections"
+msgstr "Dok yang memungkinkan untuk menyimpan daftar pilihan"
+
+#: plugins/python/tenbrushes/kritapykrita_tenbrushes.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Ten Brushes"
+msgstr "Sepuluh Kuas"
+
+#: plugins/python/tenbrushes/kritapykrita_tenbrushes.desktop:43
+#, fuzzy
+msgctxt "Comment"
+msgid "Assign a brush preset to any of ten configurable shortcuts."
+msgstr ""
+"Terapkan sebuah prasetel kuas ke sepuluh pintasan yang dapat "
+"dikonfigurasikan."
+
+#: plugins/python/tenscripts/kritapykrita_tenscripts.desktop:6
+#, fuzzy
+msgctxt "Name"
+msgid "Ten Scripts"
+msgstr "Sepuluh Skrip"
+
+#: plugins/python/tenscripts/kritapykrita_tenscripts.desktop:44
+#, fuzzy
+msgctxt "Comment"
+msgid "Assign a Python script to any of ten configurable shortcuts."
+msgstr ""
+"Terapkan sebuah skrip Python ke sepuluh pintasan yang dapat dikonfigurasikan."
+
+#: plugins/python/workflow_buttons/kritapykrita_workflow_buttons.desktop:6
+msgctxt "Name"
+msgid "Workflow Buttons"
+msgstr ""
+
+#: plugins/python/workflow_buttons/kritapykrita_workflow_buttons.desktop:31
+#, fuzzy
+msgctxt "Comment"
+msgid ""
+"A Python-based docker to create multi-action buttons to improve your "
+"workflow."
+msgstr ""
+"Dok berbasis Python untuk membuat aksi dan mengarahkan ke skrip-skrip Python"

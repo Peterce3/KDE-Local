@@ -1,0 +1,959 @@
+# Wantoyèk <wantoyek@gmail.com>, 2022, 2023.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-10 01:02+0000\n"
+"PO-Revision-Date: 2023-05-21 15:30+0700\n"
+"Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 23.04.0\n"
+
+#: core/app/main/digikam.notifyrc:4
+msgctxt "Comment"
+msgid "digiKam"
+msgstr "digiKam"
+
+#: core/app/main/digikam.notifyrc:59
+msgctxt "Name"
+msgid "Download complete"
+msgstr "Unduhan rampung"
+
+#: core/app/main/digikam.notifyrc:112
+msgctxt "Comment"
+msgid "A download from a camera or other device has finished."
+msgstr "Sebuah unduhan dari kamera atau peranti lain yang telah selesai."
+
+#: core/app/main/digikam.notifyrc:166
+msgctxt "Name"
+msgid "Save file complete"
+msgstr "Simpan file yang rampung"
+
+#: core/app/main/digikam.notifyrc:215
+msgctxt "Comment"
+msgid "A file from image editor is saved."
+msgstr "Sebuah file dari editor citra telah disimpan."
+
+#: core/app/main/digikam.notifyrc:267
+msgctxt "Name"
+msgid "Batch queue completed"
+msgstr "Antrean seabrek dirampungkan"
+
+#: core/app/main/digikam.notifyrc:315
+msgctxt "Comment"
+msgid "A queue in the batch queue manager has been completed."
+msgstr "Sebuah antrean dalam pengelola antrean seabrek telah dirampungkan."
+
+#: core/app/main/digikam.notifyrc:365
+msgctxt "Name"
+msgid "Update of fingerprint database complete"
+msgstr "Pembaruan basisdata fingerprint rampung"
+
+#: core/app/main/digikam.notifyrc:413
+msgctxt "Comment"
+msgid "The update of the fingerprint database has been completed."
+msgstr "Pembaruan basisdata fingerprint yang telah dirampungkan."
+
+#: core/app/main/digikam.notifyrc:464
+msgctxt "Name"
+msgid "Update of thumbnails database complete"
+msgstr "Pembaruan basisdata thumbnail rampung"
+
+#: core/app/main/digikam.notifyrc:512
+msgctxt "Comment"
+msgid "The update of the thumbnails database has been completed."
+msgstr "Pembaruan basisdata thumbnail yang telah dirampungkan."
+
+#: core/app/main/digikam.notifyrc:563
+msgctxt "Name"
+msgid "Synchronization of images' metadata with database completed"
+msgstr "Sinkronisasi metadata citra dengan basisdata dirampungkan"
+
+#: core/app/main/digikam.notifyrc:610
+msgctxt "Comment"
+msgid ""
+"The synchronization of the images' metadata with the database has been "
+"completed."
+msgstr "Sinkronisasi metadata citra dengan basisdata yang telah dirampungkan."
+
+#: core/app/main/digikam.notifyrc:660
+msgctxt "Name"
+msgid "Update of detected faces database complete"
+msgstr "Pembaruan basisdata wajah yang terdeteksi rampung"
+
+#: core/app/main/digikam.notifyrc:706
+msgctxt "Comment"
+msgid "The update of the detected faces database has completed."
+msgstr "Pembaruan basisdata wajah yang terdeteksi yang telah dirampungkan."
+
+#: core/app/main/digikam.notifyrc:755
+msgctxt "Name"
+msgid "Update of duplicates items in database complete"
+msgstr "Pembaruan item duplikat dalam basisdata rampung"
+
+#: core/app/main/digikam.notifyrc:800
+msgctxt "Comment"
+msgid "The update of the duplicates items in database has completed."
+msgstr "Pembaruan item duplikat dalam basisdata telah dirampungkan."
+
+#: core/app/main/digikam.notifyrc:848
+msgctxt "Name"
+msgid "Find of new items in database complete"
+msgstr "Menemukan item baru di dalam basisdata rampung"
+
+#: core/app/main/digikam.notifyrc:893
+msgctxt "Comment"
+msgid "The scan of the new items in database has completed."
+msgstr "Pemindaian item-item baru di dalam basisdata telah dirampungkan."
+
+#: core/app/main/digikam.notifyrc:941
+msgctxt "Name"
+msgid "Removal of all tags from items complete"
+msgstr ""
+
+#: core/app/main/digikam.notifyrc:971
+#, fuzzy
+#| msgctxt "Comment"
+#| msgid "The update of the thumbnails database has been completed."
+msgctxt "Comment"
+msgid "The removal of all tags from items has been completed."
+msgstr "Pembaruan basisdata thumbnail yang telah dirampungkan."
+
+#: core/app/main/org.kde.digikam.desktop:7
+msgctxt "Name"
+msgid "digiKam"
+msgstr "digiKam"
+
+#: core/app/main/org.kde.digikam.desktop:65
+msgctxt "GenericName"
+msgid "Photo Management Program"
+msgstr "Program Pengelolaan Foto"
+
+#: core/app/main/org.kde.digikam.desktop:120
+#: core/showfoto/main/org.kde.showfoto.desktop:110
+msgctxt "Comment"
+msgid ""
+"Manage your photographs like a professional with the power of open source"
+msgstr ""
+"Kelola fotografimu seperti seseorang yang profesional dengan kekuatan sumber "
+"terbuka"
+
+#: core/data/applications/art.desktop:3
+msgctxt "Name"
+msgid "ART (Another RAW Therapee)"
+msgstr ""
+
+#: core/data/applications/darktable.desktop:3
+msgctxt "Name"
+msgid "Darktable"
+msgstr ""
+
+#: core/data/applications/dxo6.desktop:3
+msgctxt "Name"
+msgid "DxO Photolab 6"
+msgstr ""
+
+#: core/data/applications/dxo7.desktop:3
+msgctxt "Name"
+msgid "DxO Photolab 7"
+msgstr ""
+
+#: core/data/applications/faststone.desktop:3
+msgctxt "Name"
+msgid "FastStone Image Viewer"
+msgstr ""
+
+#: core/data/applications/gimp210.desktop:3
+msgctxt "Name"
+msgid "Gimp"
+msgstr ""
+
+#: core/data/applications/irfanview32.desktop:3
+msgctxt "Name"
+msgid "Irfan View 32-bit"
+msgstr ""
+
+#: core/data/applications/irfanview64.desktop:3
+msgctxt "Name"
+msgid "Irfan View 64-bit"
+msgstr ""
+
+#: core/data/applications/mspaint.desktop:3
+msgctxt "Name"
+msgid "Microsoft Paint"
+msgstr ""
+
+#: core/data/applications/pspro2023.desktop:3
+msgctxt "Name"
+msgid "Corel PaintShop Pro 2023 (64-bit)"
+msgstr ""
+
+#: core/data/applications/rawtherapee.desktop:3
+msgctxt "Name"
+msgid "RawTherapee"
+msgstr ""
+
+#: core/data/applications/showfoto.desktop:3
+#: core/showfoto/main/org.kde.showfoto.desktop:2
+msgctxt "Name"
+msgid "showFoto"
+msgstr "showFoto"
+
+#: core/data/applications/vlc.desktop:3
+msgctxt "Name"
+msgid "VLC media player"
+msgstr ""
+
+#: core/data/applications/wmplayer.desktop:3
+msgctxt "Name"
+msgid "Windows Media Player"
+msgstr ""
+
+#: core/data/applications/xnview.desktop:3
+msgctxt "Name"
+msgid "XnView"
+msgstr ""
+
+#: core/data/applications/xnviewmp.desktop:3
+msgctxt "Name"
+msgid "XnView MP"
+msgstr ""
+
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:81
+msgctxt "Name"
+msgid "Blue curves"
+msgstr "Kurva biru"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:41
+msgctxt "Comment"
+msgid "A stylised theme"
+msgstr "Sebuah tema bergaya"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:122
+msgctxt "Name"
+msgid "Vincent Deroo Blanquart"
+msgstr "Vincent Deroo Blanquart"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:163
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:288
+msgctxt "Name"
+msgid "Gallery Introduction"
+msgstr "Pengenalan Galeri"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:207
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:166
+msgctxt "Name"
+msgid "Thumbnails per row"
+msgstr "Thumbnail tiap baris"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/blueframes/blueframes.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/blueframes/blueframes.desktop:119
+msgctxt "Name"
+msgid "Blue Frames"
+msgstr "Frames Biru"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/blueframes/blueframes.desktop:40
+msgctxt "Comment"
+msgid "A theme variation based Frames theme"
+msgstr "Sebuah variasi berdasarkan tema Frames"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/blueframes/blueframes.desktop:77
+#: core/dplugins/generic/tools/htmlgallery/themes/cleanframes/cleanframes.desktop:80
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:80
+msgctxt "Name"
+msgid "Elizabeth Marmorstein"
+msgstr "Elizabeth Marmorstein"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:82
+msgctxt "Name"
+msgid "Classic"
+msgstr "Klasik"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:42
+msgctxt "Comment"
+msgid "A port of the old HTML Export plugin theme"
+msgstr "Sebuah port pada tema plugin HTML Export lawas"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:124
+#: core/dplugins/generic/tools/htmlgallery/themes/matrix/matrix.desktop:79
+#: core/dplugins/generic/tools/htmlgallery/themes/simple/simple.desktop:80
+#: core/dplugins/generic/tools/htmlgallery/themes/snow/snow.desktop:81
+msgctxt "Name"
+msgid "Aurélien Gâteau"
+msgstr "Aurélien Gâteau"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:211
+msgctxt "Name"
+msgid "Background Color"
+msgstr "Warna Latar Belakang"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:256
+msgctxt "Name"
+msgid "Foreground Color"
+msgstr "Warna Latar Depan"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:301
+msgctxt "Name"
+msgid "Font Size"
+msgstr "Ukuran Font"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:348
+msgctxt "Name"
+msgid "Image Border Size"
+msgstr "Ukuran Tepian Citra"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:395
+msgctxt "Name"
+msgid "Image Border Color"
+msgstr "Warna Tepian Citra"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:440
+msgctxt "Name"
+msgid "Link Color"
+msgstr "Warna Tautan"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:484
+msgctxt "Name"
+msgid "Visited Link Color"
+msgstr "Warna Tautan Yg Dikunjungi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/cleanframes/cleanframes.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/cleanframes/cleanframes.desktop:122
+msgctxt "Name"
+msgid "Clean Frames"
+msgstr "Bersihkan Bingkai"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/cleanframes/cleanframes.desktop:41
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:41
+msgctxt "Comment"
+msgid "A frame theme based on Ruediger Bente's frame theme"
+msgstr ""
+"Sebuah tema bingkai yang berdasarkan pada tema bingkai Ruediger Bente's"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/cleanframes/cleanframes.desktop:163
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:376
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:190
+#: core/dplugins/generic/tools/htmlgallery/themes/simple/simple.desktop:122
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:270
+msgctxt "Name"
+msgid "Style"
+msgstr "Gaya"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:122
+msgctxt "Name"
+msgid "Date Frames"
+msgstr "Bingkai Tanggal"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:163
+msgctxt "Name"
+msgid "Thumbnail Background"
+msgstr "Latar Belakang Thumbnail"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:206
+msgctxt "Name"
+msgid "Image Background (contrasting)"
+msgstr "Latar Belakang Citra (berkontras)"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:247
+msgctxt "Name"
+msgid "Nav Bar Background (dark)"
+msgstr "Latar Belakang Nav Bar (gelap)"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:331
+msgctxt "Name"
+msgid "Caption Date Format (see xsltsl.sourceforge.net/date-time.html)"
+msgstr "Format Tanggal Bab (lihat xsltsl.sourceforge.net/date-time.html)"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:366
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:440
+msgctxt "Comment"
+msgid ""
+"XSL Date Format String: Use the syntax given at xsltsl.sourceforge.net/date-"
+"time.html"
+msgstr ""
+"String Format Tanggal XSL: Gunakan sintaks yang diberikan pada xsltsl."
+"sourceforge.net/date-time.html"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:401
+msgctxt "Name"
+msgid "Image List Date Format"
+msgstr "Format Tanggal Daftar Nama"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/details/details.desktop:3
+msgctxt "Comment"
+msgid "Yet another simple theme. Clean look with more image details."
+msgstr ""
+"Masih ada tema sederhana lainnya. Tampak bersih dengan lebih banyak detail "
+"citra."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/details/details.desktop:41
+msgctxt "Name"
+msgid "Details"
+msgstr "Detail"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/details/details.desktop:82
+msgctxt "Name"
+msgid "Gianluca Urgese"
+msgstr "Gianluca Urgese"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/details/details.desktop:123
+msgctxt "Name"
+msgid "Details screenshot"
+msgstr "Skrinsut detail"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/details/details.desktop:164
+msgctxt "Name"
+msgid "Footer information"
+msgstr "Informasi catatan kaki"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:115
+msgctxt "Name"
+msgid "Elegant"
+msgstr "Elegan"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:39
+msgctxt "Comment"
+msgid ""
+"Based on the \"Simple\" theme. Uses Lytebox by Markus F. Hay to display the "
+"images in a slideshow."
+msgstr ""
+"Berdasarkan pada tema \"Simple\". Menggunakan Lytebox oleh Markus F. Hay "
+"untuk menampilkan citra-citra dalam sebuah tampilan slide."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:76
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:72
+msgctxt "Name"
+msgid "Wojciech Jarosz"
+msgstr "Wojciech Jarosz"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:154
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:148
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:111
+msgctxt "Name"
+msgid "Author"
+msgstr "Penulis"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:196
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:243
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:157
+msgctxt "Name"
+msgid "Images per page"
+msgstr "Citra tiap halaman"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:237
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:284
+msgctxt "Name"
+msgid "Page links location"
+msgstr "Lokasi tautan halaman"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:283
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:454
+msgctxt "Name"
+msgid "Use LyteBox"
+msgstr "Gunakan LyteBox"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:327
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:498
+msgctxt "Name"
+msgid "LyteBox Slideshow Interval"
+msgstr "Interval Tampilan Slide LyteBox"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:427
+msgctxt "Name"
+msgid "Custom Background Color"
+msgstr "Warna Kustom Latar Belakang"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:468
+msgctxt "Name"
+msgid "Custom Foreground Color"
+msgstr "Warna Kustom Latar Depan"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:508
+msgctxt "Name"
+msgid "Custom Link Color"
+msgstr "Warna Kustom Tautan"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:549
+msgctxt "Name"
+msgid "Custom Hover Link Color"
+msgstr "Warna Kustom Layang Tautan"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:590
+msgctxt "Name"
+msgid "Custom Visited Link Color"
+msgstr "Warna Kustom Tautan Yg Dikunjungi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:631
+msgctxt "Name"
+msgid "Custom Frame Color"
+msgstr "Warna Kustom Bingkai"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:671
+msgctxt "Name"
+msgid "Custom Frame Border Color"
+msgstr "Warna Kustom Tepian Bingkai"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:711
+msgctxt "Name"
+msgid "Custom Selected Frame Color"
+msgstr "Warna Kustom Bingkai Terpilih"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:751
+msgctxt "Name"
+msgid "Custom Selected Frame Border Color"
+msgstr "Warna Kustom Tepian Bingkai Yg Dipilih"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:122
+msgctxt "Name"
+msgid "Floating Cards"
+msgstr "Kartu Mengambang"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:41
+msgctxt "Comment"
+msgid ""
+"A dark theme with floating thumbnail/description cards. Fast navigation "
+"through the gallery."
+msgstr ""
+"Sebuah tema dengan kartu deskripsi/thumbnail yang mengambang. Navigasi cepat "
+"melalui galeri."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:81
+msgctxt "Name"
+msgid "Jiří Boháč"
+msgstr "Jiří Boháč"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:166
+msgctxt "Name"
+msgid "Keyboard & swipe navigation"
+msgstr "Navigasi keyboard & usap"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:218
+msgctxt "Name"
+msgid "Preload"
+msgstr "Pra muat"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/frames/frames.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/frames/frames.desktop:122
+msgctxt "Name"
+msgid "Frames"
+msgstr "Bingkai"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/frames/frames.desktop:41
+msgctxt "Comment"
+msgid "A frame theme"
+msgstr "Sebuah tema bingkai"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/frames/frames.desktop:81
+msgctxt "Name"
+msgid "Ruediger Bente"
+msgstr "Ruediger Bente"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:108
+msgctxt "Name"
+msgid "HTML5 Responsive"
+msgstr "Responsif HTML5"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:37
+msgctxt "Comment"
+msgid ""
+"Generates a gallery using responsive HTML5 and CSS3 and UTF-8 encoding. "
+"Optionally uses PhotoSwipe by Dmitry Semenov to display the images."
+msgstr ""
+"Menghasilkan galeri menggunakan responsif HTML5 dan CSS3 dan enkoding UTF-8."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:72
+msgctxt "Name"
+msgid "Bobulous"
+msgstr "Bobulous"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:330
+msgctxt "Name"
+msgid "Top pagination mode"
+msgstr "Mode paginasi atas"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:370
+msgctxt "Name"
+msgid "Bottom pagination mode"
+msgstr "Mode paginasi bawah"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:410
+msgctxt "Name"
+msgid "Use PhotoSwipe"
+msgstr "Gunakan PhotoSwipe"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:451
+msgctxt "Name"
+msgid "PhotoSwipe Background Opacity"
+msgstr "Opasitas Latar Belakang PhotoSwipe"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:490
+msgctxt "Name"
+msgid "PhotoSwipe sharing button"
+msgstr "Tombol berbagi PhotoSwipe"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:531
+msgctxt "Name"
+msgid "Add jiggle"
+msgstr "Tambahkan goncangan"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:570
+msgctxt "Name"
+msgid "Show GPS data"
+msgstr "Tampilkan data GPS"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/matrix/matrix.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/matrix/matrix.desktop:121
+msgctxt "Name"
+msgid "Matrix"
+msgstr "Matrix"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/matrix/matrix.desktop:40
+msgctxt "Comment"
+msgid "Show your photos with Matrix style"
+msgstr "Tampilkan fotomu dengan gaya Matrix"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/s0/s0.desktop:3
+msgctxt "Comment"
+msgid ""
+"Yet another nice theme. Very simple and clean look with \"calligraphics\" "
+"icons."
+msgstr ""
+"Masih ada tema keren lainnya. Sangat sederhana dan kinclong dengan ikon "
+"\"calligraphics\""
+
+#: core/dplugins/generic/tools/htmlgallery/themes/s0/s0.desktop:42
+#: core/dplugins/generic/tools/htmlgallery/themes/s0/s0.desktop:123
+msgctxt "Name"
+msgid "S0"
+msgstr "S0"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/s0/s0.desktop:82
+msgctxt "Name"
+msgid "Petr Vaněk"
+msgstr "Petr Vaněk"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:3
+msgctxt "Name"
+msgid "Simple Rounded"
+msgstr "Simple Rounded"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:39
+msgctxt "Comment"
+msgid "A theme with rounded corners and page support on big galeries"
+msgstr ""
+"Sebuah tema dengan sudut membulat dan dukungan halaman pada galeri besar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:76
+msgctxt "Name"
+msgid "Franz Dietrich"
+msgstr "Franz Dietrich"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:115
+msgctxt "Name"
+msgid "Title Bar"
+msgstr "Bilah Judul"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:200
+msgctxt "Name"
+msgid "Name of the Homepage"
+msgstr "Nama Laman"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:241
+msgctxt "Name"
+msgid "Url to the Homepage"
+msgstr "Url Laman"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:282
+msgctxt "Name"
+msgid "Background"
+msgstr "Latar Belakang"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:323
+msgctxt "Name"
+msgid "Content background"
+msgstr "Latar belakang konten"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:363
+msgctxt "Name"
+msgid "Icon background"
+msgstr "Latar belakang ikon"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:403
+msgctxt "Name"
+msgid " Background of the navigation"
+msgstr "Latar belakangnya navigasi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:441
+msgctxt "Name"
+msgid "Thumbnail border"
+msgstr "Tepian thumbnail"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:481
+msgctxt "Name"
+msgid "Links"
+msgstr "Tautan"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:523
+msgctxt "Name"
+msgid "Simple Rounded Shapes"
+msgstr "Bayangan Melingkar Sederhana"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simple/simple.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/simple/simple.desktop:171
+msgctxt "Name"
+msgid "Simple"
+msgstr "Simple"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simple/simple.desktop:40
+msgctxt "Comment"
+msgid "A simple and light theme"
+msgstr "Sebuah tema terang dan sederhana"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:198
+msgctxt "Name"
+msgid "Simple Slideshow"
+msgstr "Tampilan Slide Sederhana"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:38
+msgctxt "Comment"
+msgid ""
+"A slideshow designed for a kiosk-mode display. Generated from a simple "
+"template with javascript and css embedded into a single index.html file."
+msgstr ""
+"Tampilan slide yang dirancang untuk menampilkan mode kiosk. Yang dihasilkan "
+"dari template sederhana dengan javascript dan css yang disematkan ke dalam "
+"satu file index.html."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:73
+msgctxt "Name"
+msgid "Simon Kuss"
+msgstr "Simon Kuss"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:111
+msgctxt "Name"
+msgid "Time between slides (seconds)"
+msgstr "Waktu antar slide (detik)"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:152
+msgctxt "Name"
+msgid "Location of controls"
+msgstr "Lokasi kontrol"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/snow/snow.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/snow/snow.desktop:123
+msgctxt "Name"
+msgid "Snow"
+msgstr "Salju"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/snow/snow.desktop:41
+msgctxt "Comment"
+msgid "A perfect match for your mountain holidays"
+msgstr "Cocok untuk liburan pegununganmu"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:2
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:547
+msgctxt "Name"
+msgid "Vanilla"
+msgstr "Vanilla"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:37
+msgctxt "Comment"
+msgid ""
+"This theme is based on the look of Adobe Lightroom's HTML export. It has a "
+"simple but usable grid layout and comes with various color presets."
+msgstr ""
+"Tema ini didasarkan pada tampilan ekspor HTML Adobe Lightroom. Ini memiliki "
+"tata letak kotak yang sederhana namun dapat digunakan dan dilengkapi dengan "
+"berbagai preset warna."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:153
+msgctxt "Name"
+msgid "Author Email"
+msgstr "Email Penulis"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:192
+msgctxt "Name"
+msgid "Rows per page"
+msgstr "Baris tiap halaman"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:231
+msgctxt "Name"
+msgid "Columns per page"
+msgstr "Kolom tiap halaman"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:331
+msgctxt "Name"
+msgid "Show image numbers"
+msgstr "Tampilkan nomor citra"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:374
+msgctxt "Name"
+msgid "Add drop shadow"
+msgstr "Tambahkan bayangan"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:415
+msgctxt "Name"
+msgid "Thumbnail margin"
+msgstr "Margin thumbnail"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_10.5x14.8cm.desktop:3
+msgctxt "Name"
+msgid "10.5x14.8 cm (1 photo)"
+msgstr "10.5x14.8 cm (1 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_10x15cm.desktop:3
+msgctxt "Name"
+msgid "10x15 cm (1 photo)"
+msgstr "10x15 cm (1 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_20x25cm.desktop:3
+msgctxt "Name"
+msgid "20x25 cm (1 photo)"
+msgstr "20x25 cm (1 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_4x6_2_photos_2x3.desktop:3
+msgctxt "Name"
+msgid "6 x 8\" (1 photo 4 x 6\" and 2 photos 2 x 3\")"
+msgstr "6 x 8\" (1 foto 4 x 6\" dan 2 foto 2 x 3\")"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_5x7_corner.desktop:3
+msgctxt "Name"
+msgid "6 x 8\" (1 photo 5 x 7\" corner)"
+msgstr "6 x 8\" (1 foto 5 x 7\" pojok)"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_8x10.desktop:3
+msgctxt "Name"
+msgid "8 x 10\" (1 photo)"
+msgstr "8 x 10\" (1 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_9x13cm.desktop:3
+msgctxt "Name"
+msgid "9x13 cm (1 photo)"
+msgstr "9x13 cm (1 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/2_photos_13x18cm.desktop:3
+msgctxt "Name"
+msgid "13x18 cm (2 photos)"
+msgstr "13x18 cm (2 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/2_photos_4x6.desktop:3
+msgctxt "Name"
+msgid "6 x 8\" (2 photos 4 x 6\")"
+msgstr "6 x 8\" (2 foto 4 x 6\")"
+
+#: core/dplugins/generic/tools/printcreator/templates/2_photos_5x7.desktop:3
+msgctxt "Name"
+msgid "5 x 7\" (2 photos)"
+msgstr "5 x 7\" (2 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/3_photos_10x15cm.desktop:3
+msgctxt "Name"
+msgid "10x15 cm (3 photos)"
+msgstr "10x15 cm (3 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/3_photos_4x6.desktop:3
+msgctxt "Name"
+msgid "4 x 6\" (3 photos)"
+msgstr "4 x 6\" (3 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/4_photos_10x13.33cm.desktop:3
+msgctxt "Name"
+msgid "10x13.33 cm (4 photos)"
+msgstr "10x13.33 cm (4 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/4_photos_2.5x3.5.desktop:3
+msgctxt "Name"
+msgid "6 x 8\" (4 photos 2.5 x 3.5\")"
+msgstr "6 x 8\" (4 foto 2.5 x 3.5\")"
+
+#: core/dplugins/generic/tools/printcreator/templates/4_photos_3.5x5.desktop:3
+msgctxt "Name"
+msgid "3.5 x 5\" (4 photos)"
+msgstr "3.5 x 5\" (4 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/4_photos_4.5x5cm.desktop:3
+msgctxt "Name"
+msgid "Passport photos - 4.5x5cm (4 photos)"
+msgstr "Foto paspor - 4.5x5cm (4 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/4_photos_9x13cm.desktop:3
+msgctxt "Name"
+msgid "9x13 cm (4 photos)"
+msgstr "9x13 cm (4 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/4x6Album.desktop:3
+msgctxt "Name"
+msgid "4 x 6\" Album"
+msgstr "4 x 6\" Album"
+
+#: core/dplugins/generic/tools/printcreator/templates/6_photos_3.5x4.5cm.desktop:3
+msgctxt "Name"
+msgid "Passport photos UK - 3.5x4.5cm (6 photos)"
+msgstr "Foto paspor UK - 3.5x4.5cm (6 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/6_photos_3.5x4cm.desktop:3
+msgctxt "Name"
+msgid "Passport photos - 3.5x4cm (6 photos)"
+msgstr "Foto paspor - 3.5x4.5cm (6 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/8_photos_6x9cm.desktop:3
+msgctxt "Name"
+msgid "6x9 cm (8 photos)"
+msgstr "6x9 cm (8 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/Album_10x15cm.desktop:3
+msgctxt "Name"
+msgid "10x15 cm Album"
+msgstr "10x15 cm Album"
+
+#: core/dplugins/generic/tools/printcreator/templates/Album_11.5x15cm.desktop:3
+msgctxt "Name"
+msgid "11.5x15 cm Album"
+msgstr "11.5x15 cm Album"
+
+#: core/dplugins/generic/tools/printcreator/templates/Album-Collage1.desktop:3
+msgctxt "Name"
+msgid "Album Collage 2 (6 photos)"
+msgstr "Kolase Album 2 (6 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/Album-Collage.desktop:3
+msgctxt "Name"
+msgid "Album Collage 1 (9 photos)"
+msgstr "Kolase Album 1 (9 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/FullPage.desktop:3
+msgctxt "Name"
+msgid "Full page"
+msgstr "Halaman penuh"
+
+#: core/dplugins/generic/tools/printcreator/templates/Photoframe.desktop:3
+msgctxt "Name"
+msgid "Photoframe (5 photos)"
+msgstr "Bingkai foto (5 foto)"
+
+#: core/dplugins/generic/tools/printcreator/templates/Thumbnails_5x4.desktop:3
+msgctxt "Name"
+msgid "Thumbnails 5x4 photos"
+msgstr "Foto 5x4 thumbnail"
+
+#: core/dplugins/generic/tools/printcreator/templates/Thumbnails_6x5.desktop:3
+msgctxt "Name"
+msgid "Thumbnails 6x5 photos"
+msgstr "Foto 6x5 thumbnail"
+
+#: core/showfoto/main/org.kde.showfoto.desktop:58
+msgctxt "GenericName"
+msgid "Photo Viewer and Editor"
+msgstr "Pengedit dan Penampil Foto"

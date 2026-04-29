@@ -1,0 +1,60 @@
+# Wantoyo <wantoyek@gmail.com>, 2018, 2019.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-10 01:02+0000\n"
+"PO-Revision-Date: 2019-02-21 13:39+0700\n"
+"Last-Translator: wantoyo <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/buffer/org.kde.ktexteditor6.katetextbuffer.actions:2
+msgctxt "Name"
+msgid "Document Actions"
+msgstr "Aksi Dokumen"
+
+#: src/buffer/org.kde.ktexteditor6.katetextbuffer.actions:55
+msgctxt "Name"
+msgid "Save Document"
+msgstr "Simpan Dokumen"
+
+#: src/buffer/org.kde.ktexteditor6.katetextbuffer.actions:105
+msgctxt "Description"
+msgid "Root privileges are needed to save this document"
+msgstr "Hak istimewa root diperlukan untuk menyimpan dokumen ini"
+
+#: templates/ktexteditor6-plugin/ktexteditor6-plugin.kdevtemplate:3
+msgctxt "Name"
+msgid "C++ Plugin (KF6)"
+msgstr ""
+
+#: templates/ktexteditor6-plugin/ktexteditor6-plugin.kdevtemplate:39
+msgctxt "Comment"
+msgid ""
+"Generates a KTextEditor C++ plugin to perform special operations on text in "
+"KWrite, Kate, KDevelop etc."
+msgstr ""
+"Menghasilkan sebuah plugin KTextEditor C++ untuk melakukan operasi khusus "
+"pada teks dalam KWrite, Kate, KDevelop dll."
+
+#~ msgctxt "Name"
+#~ msgid "C++"
+#~ msgstr "C++"
+
+#~ msgctxt "Comment"
+#~ msgid "Embeddable Text Editor Component (with Doc/View Separation)"
+#~ msgstr ""
+#~ "Komponen Pengedit Teks Dapat Ditanamkan (dengan Doc/Tampilan Pemisahan)"
+
+#~ msgctxt "Comment"
+#~ msgid "KTextEditor Plugin"
+#~ msgstr "Plugin KTextEditor"
+
+#~ msgctxt "Name"
+#~ msgid "Embedded Advanced Text Editor"
+#~ msgstr "Pengedit Teks Canggih Tertanam"

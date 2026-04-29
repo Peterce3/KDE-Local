@@ -1,0 +1,147 @@
+# Wantoyo <wantoyek@gmail.com>, 2019.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-22 02:47+0000\n"
+"PO-Revision-Date: 2019-10-16 06:49+0700\n"
+"Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: rulesets/classic.desktop:2 themes/classic.desktop:2
+msgctxt "Name"
+msgid "Classic"
+msgstr "Classic"
+
+#: rulesets/classic.desktop:66
+msgctxt "Description"
+msgid ""
+"<qt><p>The rules used in the original BSD command line version of "
+"<tt>robots</tt>.</p><p>Nothing fancy, just the basic game elements: no "
+"fastbots, no safe teleports, no pushing junkheaps, and a huge game grid.</"
+"p><p>Due to its larger width, it is recommended that you use a theme with "
+"narrower tiles to better fit your screen.</p></qt>"
+msgstr ""
+"<qt><p>Peraturan yang digunakan dalam versi baris perintah BSD pada "
+"<tt>robot-robot</tt>.</p><p>Tidak ada yang mewah, hanya elemen-elemen "
+"permainan dasar: tidak ada fastbots, tidak ada teleport yang aman, tidak ada "
+"sampah yang mendorong, dan kotak permainan yang besar.</p><p> Karena "
+"lebarnya yang lebih besar, disarankan agar kamu menggunakan tema dengan ubin "
+"yang lebih sempit agar lebih sesuai dengan layarmu.</p></qt>"
+
+#: rulesets/daleks.desktop:2
+msgctxt "Name"
+msgid "Daleks"
+msgstr "Daleks"
+
+#: rulesets/daleks.desktop:53
+msgctxt "Description"
+msgid ""
+"<qt><p>An approximation of the rules used in Daleks, a robots-like game for "
+"early Apple computers.</p><p>The hero is allotted one energy each round that "
+"can be used to power the sonic screwdriver. All other special features are "
+"disabled.</p></qt>"
+msgstr ""
+"<qt><p>Perkiraan aturan yang digunakan di Daleks, permainan seperti robot "
+"untuk komputer Apple awal.</p><p>Pahlawan diberikan satu energi setiap "
+"putaran yang dapat digunakan untuk menyalakan obeng sonik. Semua fitur "
+"spesial lainnya dinonfungsikan.</p></qt>"
+
+#: rulesets/default.desktop:2 src/org.kde.killbots.desktop:2
+msgctxt "Name"
+msgid "Killbots"
+msgstr "Killbots"
+
+#: rulesets/default.desktop:58
+msgctxt "Description"
+msgid ""
+"<qt><p>The default Killbots game type.</p><p>Includes a medium size grid, "
+"safe teleports, fast enemies and pushable junkheaps.</p></qt>"
+msgstr ""
+"<qt><p>Jenis permainan Killbots default.</p><p>Termasuk kisi ukuran sedang, "
+"teleport aman, musuh cepat, dan rongsokan yang bisa didorong.</p></qt>"
+
+#: rulesets/easy.desktop:2
+msgctxt "Name"
+msgid "Easy"
+msgstr "Easy"
+
+#: rulesets/easy.desktop:58
+msgctxt "Description"
+msgid ""
+"<qt><p>An easier version of the \"Killbots\" game type.</p><p>Includes a "
+"bigger game grid prepopulated with junkheaps, a starting stash of energy and "
+"an increasing energy cap.</p></qt>"
+msgstr ""
+"<qt><p>Sebuah tipe permainan \"Killbots\" versi yang lebih mudah.</"
+"p><p>Termasuk sebuah kisi permainan yang lebih besar yang dipenuhi oleh "
+"rosokan, sebuah tumpukan awal energi dan sebuah peningkatan kap energi.</p></"
+"qt>"
+
+#: rulesets/energycrisis.desktop:2
+msgctxt "Name"
+msgid "Energy Crisis"
+msgstr "Energy Crisis"
+
+#: rulesets/energycrisis.desktop:53
+msgctxt "Description"
+msgid ""
+"The player starts with 30 energy and cannot earn more. How many rounds can "
+"you survive and how many points can you collect before your energy and luck "
+"run out?"
+msgstr ""
+"Pemain mulai dengan 30 energi dan tidak bisa mendapatkan lebih banyak. "
+"Seberapa banyak putaran yang bisa kamu selamatkan dan berapa banyak poin "
+"yang bisa kamu kumpulkan sebelum energi dan keberuntunganmu habis?"
+
+#: src/org.kde.killbots.desktop:56
+msgctxt "GenericName"
+msgid "Strategy Game with Robots"
+msgstr "Permainan Strategi dengan Robot"
+
+#: src/org.kde.killbots.desktop:97
+msgctxt "Comment"
+msgid "A KDE game of killer robots and teleportation."
+msgstr "Sebuah permainan KDE si robot-robot yang berteleportasi dan pembunuh."
+
+#: themes/classic.desktop:64
+msgctxt "Description"
+msgid "A theme for those who miss the console version"
+msgstr "Sebuah tema untuk mereka yang ketinggalan versi konsol"
+
+#: themes/mountainadventure.desktop:2
+msgctxt "Name"
+msgid "Mountain Adventure"
+msgstr "Mountain Adventure"
+
+#: themes/mountainadventure.desktop:52
+msgctxt "Description"
+msgid "Indiana Gnomes battles ghosts and bats on a misty mountainside."
+msgstr ""
+"Indiana Gnomes bertempur melawan hantu dan kelelawar di lereng gunung yang "
+"berkabut."
+
+#: themes/mummymadness.desktop:2
+msgctxt "Name"
+msgid "Mummy Madness"
+msgstr "Mummy Madness"
+
+#: themes/mummymadness.desktop:51
+msgctxt "Description"
+msgid "Egyptian style theme with mad mummies."
+msgstr "Tema gaya Mesir dengan kegilaan mumi"
+
+#: themes/robotkill.desktop:2
+msgctxt "Name"
+msgid "Robot Kill"
+msgstr "Robot Kill"
+
+#: themes/robotkill.desktop:53
+msgctxt "Description"
+msgid "The default Killbots theme."
+msgstr "Tema baku Killbots."

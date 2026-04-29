@@ -1,0 +1,86 @@
+# Wantoyo <wantoyek@gmail.com>, 2019, 2021, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"POT-Creation-Date: 2026-04-09 00:48+0000\n"
+"PO-Revision-Date: 2022-10-07 11:54+0700\n"
+"Last-Translator: Wantoyek <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 22.04.1\n"
+
+#. (itstool) path: component/name
+#: org.kde.ktrip.appdata.xml:14
+msgid "KTrip"
+msgstr "KTrip"
+
+#. (itstool) path: component/summary
+#: org.kde.ktrip.appdata.xml:15
+msgid "Public transport navigator"
+msgstr "Penavigasi transportasi umum"
+
+#. (itstool) path: description/p
+#: org.kde.ktrip.appdata.xml:17
+msgid ""
+"KTrip helps you navigate in public transport. It allows you to find journeys "
+"between specified locations, departures for a specific station and shows "
+"real-time delay and disruption information."
+msgstr ""
+"KTrip membantu kamu bernavigasi di transportasi umum. Hal ini memungkinkan "
+"kamu untuk menemukan perjalanan antara lokasi tertentu, keberangkatan untuk "
+"stasiun tertentu dan menunjukkan informasi penundaan dan gangguan secara "
+"real-time."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.ktrip.appdata.xml:21
+msgid "Journey view"
+msgstr "Tampilan perjalanan"
+
+#. (itstool) path: description/p
+#: org.kde.ktrip.appdata.xml:93
+msgid "Plasma Mobile Gear 22.06 release"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:95
+msgid "Translation updates"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:104
+msgid "Fix application icon on Windows"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:105 org.kde.ktrip.appdata.xml:113
+msgid "Code refactoring and improvements."
+msgstr ""
+
+#. (itstool) path: description/p
+#: org.kde.ktrip.appdata.xml:128
+msgid "Plasma Mobile Gear 21.06 release"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:130
+msgid "Show correct version number in About page"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:131
+msgid "Fix app icon being unsharp in About page"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:132
+msgid "Fix text overflow in departures page"
+msgstr ""
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:133
+msgid "Set proper category in desktop file"
+msgstr ""

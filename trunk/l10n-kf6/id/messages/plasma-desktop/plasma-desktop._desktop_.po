@@ -1,0 +1,1904 @@
+# SPDX-FileCopyrightText: 2017, 2018, 2019, 2020, 2021, 2022, 2024, 2025 Wantoyo <wantoyek@gmail.com>
+# Linerly <linerly@protonmail.com>, 2022, 2023.
+# Aziz Adam Adrian <4.adam.adrian@gmail.com>, 2022.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-08 00:53+0000\n"
+"PO-Revision-Date: 2025-03-15 07:19+0700\n"
+"Last-Translator: Wantoyo <wantoyek@gmail.com>\n"
+"Language-Team: https://t.me/Localizations_KDE_Indonesia\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 24.12.1\n"
+
+#: emojier/app/org.kde.plasma.emojier.desktop:3
+msgctxt "Name"
+msgid "Emoji Selector"
+msgstr "Pemilih Emoji"
+
+#: emojier/app/org.kde.plasma.emojier.desktop:56
+#, fuzzy
+#| msgctxt "Name"
+#| msgid "Emoji Selector"
+msgctxt "GenericName"
+msgid "Emoji Selector"
+msgstr "Pemilih Emoji"
+
+#: emojier/app/org.kde.plasma.emojier.desktop:96
+msgctxt "Comment"
+msgid "Copy emojis to the clipboard"
+msgstr "Salin emoji-emoji ke papan klip"
+
+#: emojier/app/org.kde.plasma.emojier.desktop:145
+msgctxt "Keywords"
+msgid ""
+"characters;unicode;punctuation;letters;emoji;emoticon;symbols;smiley face;"
+msgstr "karakter;unicode;tanda baca;huruf;emoji;emotikon;simbol;wajah senyum;"
+
+#: kaccess/kaccess.desktop:3
+msgctxt "Name"
+msgid "Accessibility"
+msgstr "Aksesibilitas"
+
+#: kaccess/kaccess.notifyrc:3
+msgctxt "Comment"
+msgid "Accessibility"
+msgstr "Aksesibilitas"
+
+#: kaccess/kaccess.notifyrc:99
+msgctxt "Name"
+msgid "A modifier key has become active"
+msgstr "Sebuah tombol pengubah telah menjadi aktif"
+
+#: kaccess/kaccess.notifyrc:180
+msgctxt "Comment"
+msgid ""
+"A modifier key (e.g. Shift or Ctrl) has changed its state and is now active"
+msgstr ""
+"Sebuah tombol pengubah (misalnya Shift atau Ctrl) telah diubah keadaannya "
+"dan sekarang aktif"
+
+#: kaccess/kaccess.notifyrc:260
+msgctxt "Name"
+msgid "A modifier key has become inactive"
+msgstr "Sebuah tombol pengubah telah menjadi tidak aktif"
+
+#: kaccess/kaccess.notifyrc:341
+msgctxt "Comment"
+msgid ""
+"A modifier key (e.g. Shift or Ctrl) has changed its state and is now inactive"
+msgstr ""
+"Sebuah tombol pengubah (misalnya Shift atau Ctrl) telah diubah keadaannya "
+"dan sekarang tidak aktif"
+
+#: kaccess/kaccess.notifyrc:421
+msgctxt "Name"
+msgid "A modifier key has been locked"
+msgstr "Sebuah tombol pengubah telah dikunci"
+
+#: kaccess/kaccess.notifyrc:502
+msgctxt "Comment"
+msgid ""
+"A modifier key (e.g. Shift or Ctrl) has been locked and is now active for "
+"all of the following keypresses"
+msgstr ""
+"Sebuah tombol pengubah (misalnya Shift atau Ctrl) telah dikunci dan sekarang "
+"aktif untuk semua penekanan tombol berikut"
+
+#: kaccess/kaccess.notifyrc:582
+msgctxt "Name"
+msgid "A lock key has been activated"
+msgstr "Sebuah tombol pengunci telah diaktifkan"
+
+#: kaccess/kaccess.notifyrc:663
+msgctxt "Comment"
+msgid ""
+"A lock key (e.g. Caps Lock or Num Lock) has changed its state and is now "
+"active"
+msgstr ""
+"Sebuah tombol kunci (misalnya Caps Lock atau Num Lock) telah diubah "
+"keadaannya dan sekarang aktif"
+
+#: kaccess/kaccess.notifyrc:743
+msgctxt "Name"
+msgid "A lock key has been deactivated"
+msgstr "Sebuah tombol kunci telah dinonaktifkan"
+
+#: kaccess/kaccess.notifyrc:824
+msgctxt "Comment"
+msgid ""
+"A lock key (e.g. Caps Lock or Num Lock) has changed its state and is now "
+"inactive"
+msgstr ""
+"Sebuah tombol kunci (misalnya Caps Lock atau Num Lock) telah diubah "
+"keadaannya dan sekarang tidak aktif"
+
+#: kaccess/kaccess.notifyrc:905
+msgctxt "Name"
+msgid "Sticky keys has been enabled or disabled"
+msgstr "Tombol lekat telah difungsikan atau dinonfungsikan"
+
+#: kaccess/kaccess.notifyrc:985
+msgctxt "Comment"
+msgid "Sticky keys has been enabled or disabled"
+msgstr "Tombol lekat telah difungsikan atau dinonfungsikan"
+
+#: kaccess/kaccess.notifyrc:1069
+msgctxt "Name"
+msgid "Slow keys has been enabled or disabled"
+msgstr "Tombol pelan telah difungsikan atau dinonfungsikan"
+
+#: kaccess/kaccess.notifyrc:1148
+msgctxt "Comment"
+msgid "Slow keys has been enabled or disabled"
+msgstr "Tombol pelan telah difungsikan atau dinonfungsikan"
+
+#: kaccess/kaccess.notifyrc:1231
+msgctxt "Name"
+msgid "Bounce keys has been enabled or disabled"
+msgstr "Tombol mentul telah difungsikan atau dinonfungsikan"
+
+#: kaccess/kaccess.notifyrc:1309
+msgctxt "Comment"
+msgid "Bounce keys has been enabled or disabled"
+msgstr "Tombol mentul telah difungsikan atau dinonfungsikan"
+
+#: kaccess/kaccess.notifyrc:1390
+msgctxt "Name"
+msgid "Mouse keys has been enabled or disabled"
+msgstr "Tombol mouse telah difungsikan atau dinonfungsikan"
+
+#: kaccess/kaccess.notifyrc:1470
+msgctxt "Comment"
+msgid "Mouse keys has been enabled or disabled"
+msgstr "Tombol mouse telah difungsikan atau dinonfungsikan"
+
+#: kcms/ksplash/ksplash.knsrc:2
+msgctxt "Name"
+msgid "Splash Screens"
+msgstr "Layar Splash"
+
+#: kcms/solid_actions/device-actions/solid-device-Battery.desktop:2
+msgctxt "Name"
+msgid "Charge Percent"
+msgstr "Persentase Pengecasan"
+
+#: kcms/solid_actions/device-actions/solid-device-Battery.desktop:78
+msgctxt "Name"
+msgid "Charge State"
+msgstr "Tingkat Pengecasan"
+
+#: kcms/solid_actions/device-actions/solid-device-Battery.desktop:154
+msgctxt "Name|battery plugged in"
+msgid "Plugged"
+msgstr "Tercolok"
+
+#: kcms/solid_actions/device-actions/solid-device-Battery.desktop:216
+msgctxt "Name"
+msgid "Rechargeable"
+msgstr "Dapat dicas ulang"
+
+#: kcms/solid_actions/device-actions/solid-device-Battery.desktop:290
+msgctxt "Name"
+msgid "Type"
+msgstr "Tipe"
+
+#: kcms/solid_actions/device-actions/solid-device-Battery.desktop:369
+#: kcms/solid_actions/device-actions/solid-device-Block.desktop:229
+#: kcms/solid_actions/device-actions/solid-device-Camera.desktop:155
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:922
+#: kcms/solid_actions/device-actions/solid-device-OpticalDrive.desktop:690
+#: kcms/solid_actions/device-actions/solid-device-PortableMediaPlayer.desktop:155
+#: kcms/solid_actions/device-actions/solid-device-Processor.desktop:300
+#: kcms/solid_actions/device-actions/solid-device-StorageAccess.desktop:156
+#: kcms/solid_actions/device-actions/solid-device-StorageDrive.desktop:383
+#: kcms/solid_actions/device-actions/solid-device-StorageVolume.desktop:463
+msgctxt "Name"
+msgid "Solid Device"
+msgstr "Peranti Solid"
+
+#: kcms/solid_actions/device-actions/solid-device-Block.desktop:2
+msgctxt "Name"
+msgid "Device"
+msgstr "Peranti"
+
+#: kcms/solid_actions/device-actions/solid-device-Block.desktop:80
+msgctxt "Name"
+msgid "Major"
+msgstr "Mayor"
+
+#: kcms/solid_actions/device-actions/solid-device-Block.desktop:154
+msgctxt "Name"
+msgid "Minor"
+msgstr "Minor"
+
+#: kcms/solid_actions/device-actions/solid-device-Camera.desktop:2
+#: kcms/solid_actions/device-actions/solid-device-PortableMediaPlayer.desktop:2
+msgctxt "Name"
+msgid "Supported Drivers"
+msgstr "Penggerak Didukung"
+
+#: kcms/solid_actions/device-actions/solid-device-Camera.desktop:78
+#: kcms/solid_actions/device-actions/solid-device-PortableMediaPlayer.desktop:78
+msgctxt "Name"
+msgid "Supported Protocols"
+msgstr "Protokol Didukung"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:2
+msgctxt "Name"
+msgid "Appendable"
+msgstr "Dapat Ditambahkan"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:77
+msgctxt "Name"
+msgid "Available Content"
+msgstr "Isi Tersedia"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:155
+msgctxt "Name"
+msgid "Blank"
+msgstr "Kosong"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:231
+msgctxt "Name"
+msgid "Capacity"
+msgstr "Kapasitas"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:308
+msgctxt "Name"
+msgid "Disc Type"
+msgstr "Tipe Cakram"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:385
+#: kcms/solid_actions/device-actions/solid-device-StorageVolume.desktop:2
+msgctxt "Name"
+msgid "Fs Type"
+msgstr "Tipe Sistem Berkas"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:461
+#: kcms/solid_actions/device-actions/solid-device-StorageVolume.desktop:78
+msgctxt "Name"
+msgid "Ignored"
+msgstr "Diabaikan"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:537
+#: kcms/solid_actions/device-actions/solid-device-StorageVolume.desktop:154
+msgctxt "Name"
+msgid "Label"
+msgstr "Label"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:614
+msgctxt "Name"
+msgid "Rewritable"
+msgstr "Dapat ditulis ulang"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:690
+#: kcms/solid_actions/device-actions/solid-device-OpticalDrive.desktop:381
+#: kcms/solid_actions/device-actions/solid-device-StorageDrive.desktop:305
+#: kcms/solid_actions/device-actions/solid-device-StorageVolume.desktop:231
+msgctxt "Name"
+msgid "Size"
+msgstr "Ukuran"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:767
+#: kcms/solid_actions/device-actions/solid-device-StorageVolume.desktop:308
+msgctxt "Name"
+msgid "Usage"
+msgstr "Penggunaan"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDisc.desktop:844
+#: kcms/solid_actions/device-actions/solid-device-StorageVolume.desktop:385
+msgctxt "Name"
+msgid "Uuid"
+msgstr "Uuid"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDrive.desktop:2
+#: kcms/solid_actions/device-actions/solid-device-StorageDrive.desktop:2
+msgctxt "Name"
+msgid "Bus"
+msgstr "Bus"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDrive.desktop:77
+#: kcms/solid_actions/device-actions/solid-device-StorageDrive.desktop:77
+msgctxt "Name"
+msgid "Drive Type"
+msgstr "Tipe Penggerak"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDrive.desktop:154
+#: kcms/solid_actions/device-actions/solid-device-StorageDrive.desktop:154
+msgctxt "Name"
+msgid "Hotpluggable"
+msgstr "Dapat dicabut colok"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDrive.desktop:227
+msgctxt "Name"
+msgid "Read Speed"
+msgstr "Kecepatan Baca"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDrive.desktop:303
+#: kcms/solid_actions/device-actions/solid-device-StorageDrive.desktop:227
+msgctxt "Name"
+msgid "Removable"
+msgstr "Dapat Dilepas"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDrive.desktop:458
+msgctxt "Name"
+msgid "Supported Media"
+msgstr "Media Didukung"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDrive.desktop:535
+msgctxt "Name"
+msgid "Write Speed"
+msgstr "Kecepatan Tulis"
+
+#: kcms/solid_actions/device-actions/solid-device-OpticalDrive.desktop:612
+msgctxt "Name"
+msgid "Write Speeds"
+msgstr "Kecepatan Tulis"
+
+#: kcms/solid_actions/device-actions/solid-device-Processor.desktop:2
+msgctxt "Name"
+msgid "Can Change Frequency"
+msgstr "Dapat Mengubah Frekuensi"
+
+#: kcms/solid_actions/device-actions/solid-device-Processor.desktop:76
+msgctxt "Name"
+msgid "Instruction Sets"
+msgstr "Perangkat Instruksi"
+
+#: kcms/solid_actions/device-actions/solid-device-Processor.desktop:148
+msgctxt "Name"
+msgid "Max Speed"
+msgstr "Kecepatan Maks"
+
+#: kcms/solid_actions/device-actions/solid-device-Processor.desktop:224
+msgctxt "Name"
+msgid "Number"
+msgstr "Nomor"
+
+#: kcms/solid_actions/device-actions/solid-device-StorageAccess.desktop:2
+msgctxt "Name"
+msgid "Accessible"
+msgstr "Dapat Diakses"
+
+#: kcms/solid_actions/device-actions/solid-device-StorageAccess.desktop:78
+msgctxt "Name"
+msgid "File Path"
+msgstr "Alur File"
+
+#: kcms/touchpad/org.kde.touchpadshortcuts.desktop:3
+msgctxt "Name"
+msgid "Touchpad"
+msgstr "Papan Sentuh"
+
+#: kcms/touchpad/org.kde.touchpadshortcuts.desktop:67
+#: kcms/touchpad/org.kde.touchpadshortcuts.desktop:114
+#: kcms/touchpad/org.kde.touchpadshortcuts.desktop:161
+#, fuzzy
+#| msgctxt "Name"
+#| msgid "Touchpad"
+msgctxt "Name"
+msgid "Enable Touchpad"
+msgstr "Papan Sentuh"
+
+#: knetattach/org.kde.knetattach.desktop:2
+msgctxt "Name"
+msgid "KNetAttach"
+msgstr "KNetAttach"
+
+#: knetattach/org.kde.knetattach.desktop:92
+msgctxt "GenericName"
+msgid "Network Folder Wizard"
+msgstr "Asisten Folder Jaringan"
+
+#: sddm-theme/metadata.desktop:2
+msgctxt "Name"
+msgid "Breeze"
+msgstr "Breeze"
+
+#: sddm-theme/metadata.desktop:50
+msgctxt "Description"
+msgid "Breeze"
+msgstr "Breeze"
+
+#: toolboxes/plasma-toolbox-paneltoolbox.desktop:2
+msgctxt "Comment"
+msgid "Default panel toolbox for the Plasma desktop shell"
+msgstr "Perkakas panel baku untuk shell desktop Plasma"
+
+#: toolboxes/plasma-toolbox-paneltoolbox.desktop:67
+msgctxt "Name"
+msgid "Panel toolbox"
+msgstr "Perkakas panel"
+
+#~ msgctxt "Name"
+#~ msgid "Date and Time Control Module"
+#~ msgstr "Modul Kendali Tanggal dan Waktu"
+
+#~ msgctxt "Name"
+#~ msgid "Save the date/time settings"
+#~ msgstr "Simpan pengaturan tanggal/waktu"
+
+#~ msgctxt "Description"
+#~ msgid "Authenticate to change the date or time settings."
+#~ msgstr "Otentikasi untuk mengubah pengaturan tanggal atau waktu."
+
+#~ msgctxt "Comment"
+#~ msgid "Touchpad"
+#~ msgstr "Papan sentuh"
+
+#~ msgctxt "Name"
+#~ msgid "Touchpad was disabled"
+#~ msgstr "Papan sentuh telah dinonfungsikan"
+
+#~ msgctxt "Comment"
+#~ msgid "Touchpad was disabled because mouse is detected"
+#~ msgstr "Papan sentuh telah dinonfungsikan karena mouse telah terdeteksi"
+
+#~ msgctxt "Name"
+#~ msgid "Touchpad was enabled"
+#~ msgstr "Papan sentuh telah difungsikan"
+
+#~ msgctxt "Comment"
+#~ msgid "Touchpad was enabled because the mouse was unplugged"
+#~ msgstr "Papan sentuh telah difungsikan karena mouse telah tercabut"
+
+#~ msgctxt "Description"
+#~ msgid "System policies prevent you from saving the date/time settings."
+#~ msgstr ""
+#~ "Kebijakan sistem menghalangi Anda untuk menyimpan pengaturan tanggal/"
+#~ "waktu."
+
+#~ msgctxt "Name"
+#~ msgid "Solid Device Type"
+#~ msgstr "Tipe Peranti Solid"
+
+#, fuzzy
+#~| msgctxt "Name"
+#~| msgid "Font Files"
+#~ msgctxt "Name"
+#~ msgid "Recent Files"
+#~ msgstr "File Font"
+
+#~ msgctxt "Name"
+#~ msgid "Activities"
+#~ msgstr "Activities"
+
+#~ msgctxt "Name"
+#~ msgid "File Search"
+#~ msgstr "Pencarian File"
+
+#~ msgctxt "Name"
+#~ msgid "Default Applications"
+#~ msgstr "Aplikasi Baku"
+
+#~ msgctxt "Name"
+#~ msgid "Date & Time"
+#~ msgstr "Tanggal & Waktu"
+
+#~ msgctxt "Name"
+#~ msgid "Locations"
+#~ msgstr "Lokasi"
+
+#~ msgctxt "Name"
+#~ msgid "Game Controller"
+#~ msgstr "Pengendali Permainan"
+
+#~ msgctxt "Name"
+#~ msgid "Background Services"
+#~ msgstr "Layanan Latarbelakang"
+
+#~ msgctxt "Name"
+#~ msgid "Keyboard"
+#~ msgstr "Keyboard"
+
+#~ msgctxt "Name"
+#~ msgid "Shortcuts"
+#~ msgstr "Shortcuts"
+
+#~ msgctxt "Name"
+#~ msgid "Desktop Session"
+#~ msgstr "Sesi Desktop"
+
+#~ msgctxt "Name"
+#~ msgid "Splash Screen"
+#~ msgstr "Layar Splash"
+
+#~ msgctxt "Name"
+#~ msgid "Quick Settings"
+#~ msgstr "Pengaturan Cepat"
+
+#~ msgctxt "Name"
+#~ msgid "Launch Feedback"
+#~ msgstr "Feedback Luncur"
+
+#~ msgctxt "Name"
+#~ msgid "Mouse"
+#~ msgstr "Mouse"
+
+#~ msgctxt "Name"
+#~ msgid "Plasma Renderer"
+#~ msgstr "Perender Plasma"
+
+#~ msgctxt "Name"
+#~ msgid "KRunner Settings"
+#~ msgstr "Pengaturan KRunner"
+
+#~ msgctxt "Name"
+#~ msgid "Plasma Search"
+#~ msgstr "Pencarian Plasma"
+
+#~ msgctxt "Name"
+#~ msgid "Device Actions"
+#~ msgstr "Aksi Perangkat"
+
+#~ msgctxt "Name"
+#~ msgid "Spell Check"
+#~ msgstr "Periksa Ejaan"
+
+#~ msgctxt "Name"
+#~ msgid "Drawing Tablet"
+#~ msgstr "Tablet Penggambar"
+
+#~ msgctxt "Name"
+#~ msgid "General Behavior"
+#~ msgstr "Perilaku Umum"
+
+#~ msgctxt "Name"
+#~ msgid "Removable Devices"
+#~ msgstr "Perangkat Dapat Dilepas"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure automatic handling of removable storage media"
+#~ msgstr ""
+#~ "Konfigurasikan penanganan otomatis dari media penyimpanan dapat-dilepas"
+
+#~ msgctxt "Comment"
+#~ msgid "Desktop view furniture"
+#~ msgstr "Furnitur tampilan desktop"
+
+#~ msgctxt "Name"
+#~ msgid "Desktop"
+#~ msgstr "Desktop"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure Accessibility Options"
+#~ msgstr "Konfigurasi Opsi Aksesibilitas"
+
+#~ msgctxt "Comment"
+#~ msgid "Activities help you to focus on a specific task"
+#~ msgstr "Activities membantu Anda untuk fokus pada tugas yang khusus"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure File Search"
+#~ msgstr "Konfigurasikan Pencarian File"
+
+#~ msgctxt "Comment"
+#~ msgid "Choose default Applications"
+#~ msgstr "Pilih Aplikasi baku"
+
+#~ msgctxt "Comment"
+#~ msgid "Date and Time"
+#~ msgstr "Tanggal dan Waktu"
+
+#~ msgctxt "Comment"
+#~ msgid "Location for Personal Files"
+#~ msgstr "Lokasi untuk File Personal"
+
+#~ msgctxt "Comment"
+#~ msgid "Calibrate Game Controller"
+#~ msgstr "Kalibrasikan Pengendali Permainan"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure background services"
+#~ msgstr "Konfigurasikan layanan latarbelakang"
+
+#~ msgctxt "Comment"
+#~ msgid "Keyboard Hardware and Layout"
+#~ msgstr "Tata Letak dan Perangkat Keras Keyboard"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure Keyboard Shortcuts"
+#~ msgstr "Konfigurasikan Shortcut Keyboard"
+
+#~ msgctxt "Comment"
+#~ msgid "Desktop Session Login and Logout"
+#~ msgstr "Login dan Logout Sesi desktop"
+
+#~ msgctxt "Comment"
+#~ msgid "Choose splash screen theme"
+#~ msgstr "Pilihlah tema layar splash"
+
+#~ msgctxt "Comment"
+#~ msgid "Landing page with some basic settings"
+#~ msgstr "Halaman pemuatan dengan beberapa pengaturan dasar"
+
+#~ msgctxt "Comment"
+#~ msgid "Application Launch Feedback"
+#~ msgstr "Feedback Luncur Aplikasi"
+
+#~ msgctxt "Comment"
+#~ msgid "Mouse Controls"
+#~ msgstr "Kendali Mouse"
+
+#, fuzzy
+#~| msgctxt "Comment"
+#~| msgid "Configure keyboard and mouse settings"
+#~ msgctxt "Comment"
+#~ msgid "Configure search settings"
+#~ msgstr "Atur pengaturan papan ketik dan tetikus"
+
+#~ msgctxt "Comment"
+#~ msgid "Manage actions available to the user when connecting new devices"
+#~ msgstr ""
+#~ "Atur aksi yang tersedia bagi pengguna ketika mengkoneksikan perangkat baru"
+
+#~ msgctxt "Comment"
+#~ msgid "Spell Checker Dictionaries and Options"
+#~ msgstr "Kamus dan Opsi Pemeriksa Ejaan"
+
+#~ msgctxt "Comment"
+#~ msgid "Touchpad settings"
+#~ msgstr "Pengesetan touchpad"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure general workspace behavior"
+#~ msgstr "Konfigurasikan perilaku ruang-kerja umum"
+
+#~ msgctxt "Name"
+#~ msgid "Empty Panel"
+#~ msgstr "Panel Kosong"
+
+#~ msgctxt "Comment"
+#~ msgid "A simple linear panel"
+#~ msgstr "Panel linear sederhana"
+
+#~ msgctxt "Name"
+#~ msgid "Icons-only Task Manager"
+#~ msgstr "Task Manager Hanya Ikon"
+
+#~ msgctxt "Comment"
+#~ msgid "Switch between running applications"
+#~ msgstr "Berpindah di antara aplikasi yang berjalan"
+
+#~ msgctxt "Name"
+#~ msgid "Keyboard Layout"
+#~ msgstr "Layout Keyboard"
+
+#~ msgctxt "Comment"
+#~ msgid "Show/switch keyboard layout"
+#~ msgstr "Tampilkan/alihkan layout keyboard"
+
+#~ msgctxt "Name"
+#~ msgid "Application Menu"
+#~ msgstr "Menu Aplikasi"
+
+#~ msgctxt "Comment"
+#~ msgid "A launcher based on cascading popup menus"
+#~ msgstr "Sebuah peluncur berbasiskan pada menu-menu sembul berkaskade"
+
+#~ msgctxt "Name"
+#~ msgid "Application Launcher"
+#~ msgstr "Peluncur Aplikasi"
+
+#~ msgctxt "Comment"
+#~ msgid "Launcher to start applications"
+#~ msgstr "Peluncur untuk menjalankan aplikasi"
+
+#~ msgctxt "Name"
+#~ msgid "Input Method Panel"
+#~ msgstr "Panel Metode Input"
+
+#~ msgctxt "Comment"
+#~ msgid "A generic input method panel"
+#~ msgstr "Sebuah panel metode input pada umumnya"
+
+#~ msgctxt "Keywords"
+#~ msgid "Input;IM;"
+#~ msgstr "Input;IM;"
+
+#~ msgctxt "Name"
+#~ msgid "Margins Separator"
+#~ msgstr "Pemisah Margin"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "To be used as a separator between margin areas in themes that support them"
+#~ msgstr ""
+#~ "Untuk digunakan sebagai pemisah antara area margin dalam tema yang "
+#~ "mendukungnya"
+
+#~ msgctxt "Keywords"
+#~ msgid "separator"
+#~ msgstr "pemisah"
+
+#~ msgctxt "Name"
+#~ msgid "Minimize all Windows"
+#~ msgstr "Minimalkan Semua Window"
+
+#~ msgctxt "Comment"
+#~ msgid "Shows the desktop by minimizing all windows"
+#~ msgstr "Menampilkan desktop dengan meminimalkan semua window"
+
+#~ msgctxt "Name"
+#~ msgid "Pager"
+#~ msgstr "Pager"
+
+#~ msgctxt "Comment"
+#~ msgid "Switch between virtual desktops"
+#~ msgstr "Berpindah di antara desktop virtual"
+
+#~ msgctxt "Comment"
+#~ msgid "Shows the activity manager"
+#~ msgstr "Tampilkan pengelola aktivitas"
+
+#~ msgctxt "Name"
+#~ msgid "Show Desktop"
+#~ msgstr "Tampilkan Desktop"
+
+#~ msgctxt "Comment"
+#~ msgid "Shows the desktop by moving windows aside"
+#~ msgstr "Menampilkan desktop dengan memindah window ke samping"
+
+#~ msgctxt "Name"
+#~ msgid "Task Manager"
+#~ msgstr "Task Manager"
+
+#~ msgctxt "Comment"
+#~ msgid "Switch between tasks"
+#~ msgstr "Berpindah antara task"
+
+#~ msgctxt "Name"
+#~ msgid "Trashcan"
+#~ msgstr "Sesampahan"
+
+#~ msgctxt "Comment"
+#~ msgid "Provides access to the files sent to trash"
+#~ msgstr "Menyediakan akses ke file yang dikirim ke sesampahan"
+
+#~ msgctxt "Name"
+#~ msgid "Window list"
+#~ msgstr "Senarai window"
+
+#~ msgctxt "Comment"
+#~ msgid "Plasmoid to show list of opened windows."
+#~ msgstr "Plasmoid untuk menampilkan senarai window terbuka."
+
+#~ msgctxt "Comment"
+#~ msgid "A clean and simple layout"
+#~ msgstr "Tata letak yang bersih dan sederhana"
+
+#~ msgctxt "Name"
+#~ msgid "Folder View"
+#~ msgstr "Tampilan Folder"
+
+#~ msgctxt "Comment"
+#~ msgid "Display the contents of folders"
+#~ msgstr "Tampilkan konten folder"
+
+#~ msgctxt "Name"
+#~ msgid "Panel"
+#~ msgstr "Panel"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid ""
+#~| "access,accessibility,deaf,impaired,hearing,hearing loss,bell,audible "
+#~| "bell,visible bell,visual bell,Keyboard,keys,sticky keys,bounce keys,slow "
+#~| "keys,mouse navigation,num pad,numpad,activation gestures,gestures,sticky,"
+#~| "modifier keys,modifier,locking keys"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "access,accessibility,deaf,impaired,hearing,hearing loss,bell,audible bell,"
+#~ "visible bell,visual bell,keyboard,keys,sticky keys,bounce keys,slow keys,"
+#~ "mouse navigation,num pad,numpad,activation gestures,gestures,sticky,"
+#~ "modifier keys,modifier,locking keys,screen reader,narrator,keyboard "
+#~ "filters,assist,assistive,feedback,number pad cursor,orca,speech,move "
+#~ "mouse with num pad,mouse num pad emulation,mouse number pad,numberpad "
+#~ "mouse,mouse emulation"
+#~ msgstr ""
+#~ "akses,aksesibilitas,tuli,gangguan,pendengaran,kehilangan pendengaran,bel,"
+#~ "bel dapat teraudio,bel terlihat,bel visual,Keyboard,tuts,tuts lekat,tuts "
+#~ "mentul,tuts pelan,navigasi mouse,papan numerik,numpad,gestur pengaktifan,"
+#~ "gestur,lengket,tuts pengubah,pengubah,tuts penguncian"
+
+#~ msgctxt "Name"
+#~ msgid "Search"
+#~ msgstr "Pencarian"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure the File Indexer"
+#~ msgstr "Konfigurasikan Pengindeks File"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid ""
+#~| "default applications,components,component chooser,resources,web browser,"
+#~| "browser,internet,file manager,dolphin,email,e-mail,email client,terminal,"
+#~| "terminal emulator,konsole"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "default applications,default apps,components,component chooser,resources,"
+#~ "web browser,browser,internet,file manager,dolphin,email,e-mail,email "
+#~ "client,terminal,terminal emulator,konsole,defaults,open with,file "
+#~ "association"
+#~ msgstr ""
+#~ "aplikasi baku,komponen,pemilih komponen,sumberdaya,browser web, internet, "
+#~ "browser, file manager, doklphin, email,e-mail, klien email, terminal,"
+#~ "emulator terminal, konsole"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid ""
+#~| "clock,date,time,time zone,ntp,synchronize,calendar,local time,region time"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "clock,date,time,time zone,timezone,ntp,synchronize,calendar,local time,"
+#~ "region time,watch,location,place,country,countries,hours,minutes,seconds,"
+#~ "weeks,months,years,utc"
+#~ msgstr ""
+#~ "jam,tanggal,waktu,zona waktu,ntp,sinkronisasi,kalender,waktu lokal,waktu "
+#~ "wilayah"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid ""
+#~| "konqueror,dolphin,files,filemanager,path, paths,desktop,directories,"
+#~| "downloads,music,documents,movies,pictures"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "konqueror,dolphin,files,filemanager,path,paths,desktop,directory,"
+#~ "directories,downloads,music,documents,movies,pictures,locations,file path,"
+#~ "default folders,folders,videos,images,photos,songs,home"
+#~ msgstr ""
+#~ "konqueror,dolphin,file,filemanager,alur,path,desktop,direktori,unduhan,"
+#~ "musik,dokumen,filem,gambar"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid ""
+#~| "Mouse,Mouse acceleration,Mouse threshold,Mouse buttons,Selection,Cursor "
+#~| "Shape,Input Devices,Button Mapping,Click,icons,feedback,Pointers,Drag,"
+#~| "Double Click,Single Click,mapping,right handed,left handed,Pointer "
+#~| "Device,Mouse Wheel,Mouse Emulation,Mouse Navigation,Mouse Drag and Drop,"
+#~| "Mouse Scrolling,Mouse Sensitivity,Move Mouse with Num Pad,Mouse Num Pad "
+#~| "Emulation"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "mouse,mouse acceleration,mouse threshold,mouse buttons,selection,input "
+#~ "devices,button mapping,click,icons,feedback,pointers,drag,double click,"
+#~ "single click,right click,left click,middle click,left mapping,right "
+#~ "handed,left handed,right-handed,left-handed,pointer device,mouse wheel,"
+#~ "mouse emulation,mouse navigation,mouse drag and drop,mouse scrolling,"
+#~ "mouse sensitivity,cursor sensitivity,hardware,cursor,scrolling speed,flat,"
+#~ "adaptive,scroll wheel,invert scroll direction,acceleration profile"
+#~ msgstr ""
+#~ "Mouse,akselerasi Mouse,ambang batas Mouse,tombol Mouse,Pilihan, Bentuk "
+#~ "Kursor,Perangkat input,Pemetaan Tombol,Klik,ikon,feedback,Penunjuk,Tarik,"
+#~ "Klik Ganda,Klik Tunggal,pemetaan,tangan kanan,kidal,Perangkat Penunjuk,"
+#~ "Roda Mouse,Emulasi Mouse,Navigasi Mouse,Seret dan Letakkan Mouse,"
+#~ "Penggulungan Mouse,Sensitivitas Mouse,Gerakkan Mouse dengan Papan Numerik,"
+#~ "Emulasi Papan Numerik Mouse"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid "KDED,Daemon,Services"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "KDED,daemon,services,background,ram"
+#~ msgstr "KDED,Daemon,Layanan"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid ""
+#~| "Keyboard,Keyboard repeat,Click volume,Input Devices,repeat,volume,"
+#~| "NumLock,NumPad,Keyboard type,Keyboard model,Keyboard layout,Key layout,"
+#~| "Language,Alternate Keyboard,Keyboard switching,Ctrl Key,Caps Lock,"
+#~| "Esperanto,Circumflex,Kill X Server,LED Keyboard,Compose Key"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "keyboard,keyboard repeat,click volume,input devices,repeat,volume,numlock,"
+#~ "numpad,number pad,keyboard type,keyboard model,keyboard layout,key layout,"
+#~ "language,alternate keyboard,keyboard switching,ctrl key,caps lock,"
+#~ "esperanto,circumflex,tilde,cedilla,diacritics,accents,function keys,kill "
+#~ "x server,LED keyboard,compose key,hardware,type,typing,shift,meta,alt,alt "
+#~ "gr,fn,space bar,spacebar,qwerty,qwertz,azerty,dvorak"
+#~ msgstr ""
+#~ "Keyboard,ulangi Keyboard,volume Klik,Perangkat Input,ulangi,volume,"
+#~ "NumLock,NumPad,tipe Keyboard,model Keyboard,tata letak Keyboard,tata "
+#~ "letak Tuts,Bahasa,Keyboard Alternatif,pengganti Keyboard,Tuts Ctrl,Caps "
+#~ "Lock,Esperanto,Circumflex,Matikan X Server,Keyboard LED,Buat Tuts"
+
+#~ msgctxt "Name"
+#~ msgid "Keyboard Daemon"
+#~ msgstr "Daemon Keyboard"
+
+#~ msgctxt "Comment"
+#~ msgid "Enables switching keyboard layout through shortcuts or system tray"
+#~ msgstr ""
+#~ "Fungsikan peralihan tataletak keyboard melalui pintasan atau baki sistem"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid ""
+#~| "Keys,Global key bindings,Key scheme,Key bindings,shortcuts,application "
+#~| "shortcuts,global shortcuts"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "keys,global key bindings,key scheme,key bindings,shortcuts,application "
+#~ "shortcuts,global shortcuts,keyboard,hotkeys,macro"
+#~ msgstr ""
+#~ "Tuts,pengikat tuts Global,skema Tuts,pengikat Tuts,pintasan,pintasan "
+#~ "aplikasi,pintasan global"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid "ksmserver,session,logout,confirmation,save,restore,efi,uefi,bios"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "ksmserver,session,login,logout,confirmation,save,restore,efi,uefi,bios,"
+#~ "hibernate,shutdown,reboot,save apps,startup,start-up,start,firmware"
+#~ msgstr ""
+#~ "ksmserver,sesi,,logout,keluar,konfirmasi,simpan,pulihkan,efi,uefi,bios"
+
+#~ msgctxt "Comment"
+#~ msgid "Quickly change basic settings"
+#~ msgstr "Secara cepat mengubah pengaturan dasar"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid ""
+#~| "application,start,launch,busy,cursor,feedback,mouse,pointer,bouncing,"
+#~| "rotating,spinning,disk,startup,program,report,taskbar"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "application,app,start,launch,busy,cursor,feedback,mouse,pointer,bounce,"
+#~ "bouncing,rotating,spinning,startup,start-up,program,report,taskbar,"
+#~ "animation,loading"
+#~ msgstr ""
+#~ "aplikasi,mulai,luncur,sibuk,kursor,feedback,mouse,penunjuk,berpantul,"
+#~ "berotasi,berpusing,cakram,pemulaian,program,laporan,taskbar"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid ""
+#~| "Mouse,Mouse acceleration,Mouse threshold,Mouse buttons,Selection,Cursor "
+#~| "Shape,Input Devices,Button Mapping,Click,icons,feedback,Pointers,Drag,"
+#~| "Double Click,Single Click,mapping,right handed,left handed,Pointer "
+#~| "Device,Mouse Wheel,Mouse Emulation,Mouse Navigation,Mouse Drag and Drop,"
+#~| "Mouse Scrolling,Mouse Sensitivity,Move Mouse with Num Pad,Mouse Num Pad "
+#~| "Emulation"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "mouse,mouse acceleration,mouse threshold,mouse buttons,selection,cursor "
+#~ "shape,input devices,button mapping,click,icons,feedback,pointers,drag,"
+#~ "double click,single click,right click,left click,middle click,left "
+#~ "mapping,right handed,left handed,pointer device,mouse wheel,mouse "
+#~ "emulation,mouse navigation,mouse drag and drop,mouse scrolling,mouse "
+#~ "sensitivity,cursor sensitivity,hardware,cursor,scrolling speed,flat,"
+#~ "adaptive,scroll wheel,invert scroll direction,reverse scroll,reversed "
+#~ "scrolling,acceleration profile"
+#~ msgstr ""
+#~ "Mouse,akselerasi Mouse,ambang batas Mouse,tombol Mouse,Pilihan, Bentuk "
+#~ "Kursor,Perangkat input,Pemetaan Tombol,Klik,ikon,feedback,Penunjuk,Tarik,"
+#~ "Klik Ganda,Klik Tunggal,pemetaan,tangan kanan,kidal,Perangkat Penunjuk,"
+#~ "Roda Mouse,Emulasi Mouse,Navigasi Mouse,Seret dan Letakkan Mouse,"
+#~ "Penggulungan Mouse,Sensitivitas Mouse,Gerakkan Mouse dengan Papan Numerik,"
+#~ "Emulasi Papan Numerik Mouse"
+
+#~ msgctxt "Name"
+#~ msgid "Touchpad DataEngine"
+#~ msgstr "DataEngine Touchpad"
+
+#~ msgctxt "Comment"
+#~ msgid "Shows current touchpad state"
+#~ msgstr "Tampilkan keadaan touchpad saat ini"
+
+#~ msgctxt "Keywords"
+#~ msgid "Touchpad"
+#~ msgstr "Touchpad"
+
+#~ msgctxt "Comment"
+#~ msgid "Enables or disables touchpad"
+#~ msgstr "Fungsikan atau nonfungsikan touchpad"
+
+#, fuzzy
+#~| msgctxt "X-KDE-Keywords"
+#~| msgid ""
+#~| "plasma,workspace,shell,formfactor,dashboard,tooltips,informational tips,"
+#~| "tooltips,click,single click,double click,animation speed"
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "plasma,workspace,shell,formfactor,dashboard,tooltips,informational tips,"
+#~ "click,single click,double click,animation speed,behavior,open files,"
+#~ "select files,scrollbar,visual feedback,status,click to open,click to "
+#~ "select"
+#~ msgstr ""
+#~ "plasma,ruang kerja,shell,formfactor,dasbor,kiat,tip penginformasian,tip "
+#~ "alat,klik,klik tunggal,klik ganda,kecepatan animasi"
+
+#~ msgctxt "Name"
+#~ msgid "Application Menu Bar"
+#~ msgstr "Menubar Aplikasi"
+
+#~ msgctxt "Comment"
+#~ msgid "Panel containing the global menu applet"
+#~ msgstr "Panel berisi applet menu global"
+
+#~ msgctxt "Name"
+#~ msgid "Default Panel"
+#~ msgstr "Panel Baku"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "Default panel featuring application launcher, task manager and system tray"
+#~ msgstr ""
+#~ "Perfituran panel baku peluncur aplikasi, pengelola tugas dan baki sistem"
+
+#~ msgctxt "Comment"
+#~ msgid "Empty panel"
+#~ msgstr "Panel kosong"
+
+#~ msgctxt "Name"
+#~ msgid "KWin"
+#~ msgstr "KWin"
+
+#~ msgctxt "Comment"
+#~ msgid "Interact with the Plasma Compositor"
+#~ msgstr "Interaksi dengan Plasma Compositor"
+
+#~ msgctxt "Name"
+#~ msgid "Plasma Desktop Shell"
+#~ msgstr "Shell Desktop Plasma"
+
+#~ msgctxt "Comment"
+#~ msgid "Interact with the Plasma desktop shell"
+#~ msgstr "Interaksi dengan shell desktop Plasma"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "Mount,Removable,Devices,Automatic"
+#~ msgstr "Mount,Dapat dilepas,Perangkat,Otomatis"
+
+#~ msgctxt "Name"
+#~ msgid "Removable Device Automounter"
+#~ msgstr "Removable Device Automounter"
+
+#~ msgctxt "Comment"
+#~ msgid "Automatically mounts devices as needed"
+#~ msgstr "Mount perangkat secara otomatis ketika diperlukan"
+
+#~ msgctxt "Name"
+#~ msgid "Declarative Toolbox"
+#~ msgstr "Perkakas Deklaratif"
+
+#~ msgctxt "Comment"
+#~ msgid "Manage Plasma"
+#~ msgstr "Kelola Plasma"
+
+#~ msgctxt "Name"
+#~ msgid "Panel Toolbox"
+#~ msgstr "Perkakas Panel"
+
+#~ msgctxt "Comment"
+#~ msgid "Manage Plasma panel"
+#~ msgstr "Kelola panel Plasma"
+
+#~ msgctxt "Name"
+#~ msgid "KRunner"
+#~ msgstr "KRunner"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure Search Bar"
+#~ msgstr "Konfigurasikan Bilah Pencarian"
+
+#~ msgctxt "Name"
+#~ msgid "Users"
+#~ msgstr "Pengguna"
+
+#~ msgctxt "Comment"
+#~ msgid "Manage user accounts"
+#~ msgstr "Kelola akun pengguna"
+
+#~ msgctxt "Name"
+#~ msgid "User Accounts"
+#~ msgstr "Akun Pengguna"
+
+#~ msgctxt "Comment"
+#~ msgid "Manage users"
+#~ msgstr "Kelola pengguna"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "Search, File, Baloo"
+#~ msgstr "Pencarian, File, Baloo"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "joystick,gamepad,controller"
+#~ msgstr "joystick,gamepad,controller"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "splash screen,splash theme,startup"
+#~ msgstr "screen splash,tema splash,pemulaian"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "Mouse,Mouse acceleration,Mouse threshold,Mouse buttons,Selection,Cursor "
+#~ "Shape,Input Devices,Button Mapping,Click,icons,feedback,Pointers,Drag,"
+#~ "mapping,right handed,left handed,Pointer Device,Mouse Wheel,Mouse "
+#~ "Emulation,Mouse Navigation,Mouse Drag and Drop,Mouse Scrolling,Mouse "
+#~ "Sensitivity,Move Mouse with Num Pad,Mouse Num Pad Emulation"
+#~ msgstr ""
+#~ "Mouse,akselerasi Mouse,ambang batas Mouse,tombol Mouse,Pemilihan,Bentuk "
+#~ "Kursor,Perangkat Input,Pemetaan Tombol,Klik,ikon,feedback,Penunjuk,Tarik,"
+#~ "pemetaan,tangan kanan,tangan kiri,Perangkat Penunjuk,Roda Mouse,Emulasi "
+#~ "Mouse,Navigasi Mouse,Seret dan Letakkan Mouse,Pengguliran Mouse,"
+#~ "Sensitivitas Mouse,Gerakkan Mouse dengan Papan Numerik,Emulasi Papan "
+#~ "Numerik Mouse"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "Search, File, Baloo, Runner, krunner"
+#~ msgstr "Pencarian, File, Baloo, Runner, krunner"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "Solid Devices Actions"
+#~ msgstr "Aksi Perangkat Solid"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "Spell"
+#~ msgstr "Ejaan"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "Touchpad,Synaptics"
+#~ msgstr "Touchpad,Synaptics"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "user,account"
+#~ msgstr "akun, pengguna"
+
+#~ msgctxt "Name"
+#~ msgid "Formats"
+#~ msgstr "Format"
+
+#~ msgctxt "Comment"
+#~ msgid "Numeric, Currency and Time Formats"
+#~ msgstr "Numerik, Mata Uang dan Format Waktu"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "language,translation,number format,locale,Country,charsets,character sets,"
+#~ "Decimal symbol,Thousands separator,symbol,separator,sign,positive,"
+#~ "negative,currency,money,fractional digits,calendar,time,date,formats,week,"
+#~ "week start,first,paper,size,letter,A4,measure,metric,English,Imperial"
+#~ msgstr ""
+#~ "bahasa,terjemahan,format angka,locale,Negara,set karakter,set karakter,"
+#~ "Simbol desimal,Pemisah ribuan,simbol,pemisah,tanda,positif,negatif,mata "
+#~ "uang,uang,digit fraksi,kalender,waktu,tanggal,format,minggu,awal minggu,"
+#~ "pertama,kertas,ukuran,surat,A4,satuan,metrik,Inggris,Imperial"
+
+#~ msgctxt "Name"
+#~ msgid "Night Color"
+#~ msgstr "Warna Malam"
+
+#~ msgctxt "Comment"
+#~ msgid "Adjust color temperature at night to reduce eye strain"
+#~ msgstr ""
+#~ "Sesuaikan suhu warna saat malam hari untuk mengurangi ketegangan mata"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "kwin,window,manager,night,colors,redshift,eyes"
+#~ msgstr "kwin,window,pengelola,malam,warna,redshift,mata"
+
+#~ msgctxt "Name"
+#~ msgid "Notifications"
+#~ msgstr "Notifikasi"
+
+#~ msgctxt "Comment"
+#~ msgid "Event Notifications and Actions"
+#~ msgstr "Notifikasi dan Aksi Peristiwa"
+
+#~ msgctxt "Name"
+#~ msgid "Autostart"
+#~ msgstr "Automulai"
+
+#~ msgctxt "Comment"
+#~ msgid "Automatically Started Applications"
+#~ msgstr "Secara Otomatis Menjalankan Aplikasi"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "Autostart Manager,autostart,startup,system startup,plasma start,cron"
+#~ msgstr ""
+#~ "Pengelola Automulai,automulai,pemulaian,pemulaian sistem,mulai plasma,cron"
+
+#~ msgctxt "Comment"
+#~ msgid "Show the Plasma desktop"
+#~ msgstr "Tampilkan desktop Plasma"
+
+#~ msgctxt "Name|standard desktop component"
+#~ msgid "Web Browser"
+#~ msgstr "Penelusur Web"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "Here you can configure your default web browser. All KDE applications in "
+#~ "which you can select hyperlinks should honor this setting."
+#~ msgstr ""
+#~ "Di sini anda dapat mengkonfigurasi penelusur web baku anda. Semua "
+#~ "aplikasi KDE yang dapat anda pilih hipertautnya akan mengikuti pengaturan "
+#~ "ini."
+
+#~ msgctxt "Name|standard desktop component"
+#~ msgid "File Manager"
+#~ msgstr "Pengelola File"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "Here you can configure your default file manager. The entries in the K "
+#~ "menu and all KDE applications in which you can open folders will use this "
+#~ "file manager."
+#~ msgstr ""
+#~ "Di sini kamu bisa mengkonfigurasi pengelola file bakumu. Entri dalam menu "
+#~ "K dan semua aplikasi KDE yang bisa kamu buka foldernya akan menggunakan "
+#~ "pengelola file ini."
+
+#~ msgctxt "Name|standard desktop component"
+#~ msgid "Email Client"
+#~ msgstr "Klien Email"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "This service allows you to configure your default email client. All KDE "
+#~ "applications which need access to an email client application should "
+#~ "honor this setting."
+#~ msgstr ""
+#~ "Layanan ini memungkinkan anda untuk mengkonfigurasi klien email baku "
+#~ "anda. Semua aplikasi KDE yang memerlukan akses ke aplikasi klien email "
+#~ "akan mengikuti pengaturan ini."
+
+#~ msgctxt "Name|standard desktop component"
+#~ msgid "Terminal Emulator"
+#~ msgstr "Emulator Terminal"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "This service allows you to configure your default terminal emulator. All "
+#~ "KDE applications which invoke a terminal emulator application should "
+#~ "honor this setting."
+#~ msgstr ""
+#~ "Layanan ini memungkinkan anda untuk mengkonfigurasi emulator terminal "
+#~ "baku anda. Semua aplikasi KDE yang menyebutkan aplikasi emulator terminal "
+#~ "akan mengikuti pengaturan ini."
+
+#~ msgctxt "Name"
+#~ msgid "KDE Accessibility Tool"
+#~ msgstr "Alat Aksesibilitas KDE"
+
+#~ msgctxt "Name"
+#~ msgid "Color Schemes"
+#~ msgstr "Skema Warna"
+
+#~ msgctxt "GenericName"
+#~ msgid "Color scheme editor"
+#~ msgstr "Pengedit skema warna"
+
+#~ msgctxt "Name"
+#~ msgid "KColorSchemeEditor"
+#~ msgstr "KColorSchemeEditor"
+
+#~ msgctxt "Comment"
+#~ msgid "Plasma color scheme editor"
+#~ msgstr "Pengedit skema warna plasma"
+
+#~ msgctxt "Name"
+#~ msgid "Colors"
+#~ msgstr "Warna"
+
+#~ msgctxt "Comment"
+#~ msgid "Choose color scheme"
+#~ msgstr "Pilihlah skema warna"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "colors,colours,scheme,contrast,Widget colors,Color Scheme,color style,"
+#~ "color theme"
+#~ msgstr ""
+#~ "warna,warna,skema,kontras,Widget warna,Skema Warna,gaya warna,tema warna"
+
+#~ msgctxt "Name"
+#~ msgid "Cursors"
+#~ msgstr "Kursor"
+
+#~ msgctxt "Comment"
+#~ msgid "Choose mouse cursor theme"
+#~ msgstr "Memilih tema kursor mouse"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "Mouse,Cursor,Theme,Cursor Appearance,Cursor Color,Cursor Theme,Mouse "
+#~ "Theme,Mouse Appearance,Mouse Skins,Pointer Colors,Pointer Appearance"
+#~ msgstr ""
+#~ "Mouse,Kursor,Tema,Penampilan Kursor,Warna Kursor,Tema Kursor,Tema Mouse,"
+#~ "Penampilan Mouse,Kulit Mouse,Warna Penunjuk,Penampilan Penunjuk"
+
+#~ msgctxt "Name"
+#~ msgid "Fonts"
+#~ msgstr "Font"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure user interface fonts"
+#~ msgstr "Konfigurasikan font antarmuka pengguna"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "fonts,font size,styles,charsets,character sets,panel,control panel,"
+#~ "desktops,FileManager,Toolbars,Menu,Window Title,Title,DPI,anti-aliasing,"
+#~ "desktop fonts,toolbar fonts,character,general fonts"
+#~ msgstr ""
+#~ "fon,ukuran fon,gaya,charset,set karakter,panel,panel kendali,desktop,"
+#~ "FileManager,Bilah Alat,Menu,Judul Window,Judul,DPI,anti-alias,font "
+#~ "desktop,font bilah alat,karakter,font umum"
+
+#~ msgctxt "Name"
+#~ msgid "Install..."
+#~ msgstr "Instal..."
+
+#~ msgctxt "Name"
+#~ msgid "KFontView"
+#~ msgstr "KFontView"
+
+#~ msgctxt "GenericName"
+#~ msgid "Font Viewer"
+#~ msgstr "Penampil Font"
+
+#~ msgctxt "Name"
+#~ msgid "Font Installer"
+#~ msgstr "Pemasang Font"
+
+#~ msgctxt "Name"
+#~ msgid "Manage system-wide fonts."
+#~ msgstr "Kelola font system-wide."
+
+#~ msgctxt "Description"
+#~ msgid "Modifying the system-wide font configuration requires privileges."
+#~ msgstr "Memodifikasi konfigurasi font system-wide memerlukan hak akses."
+
+#~ msgctxt "Name"
+#~ msgid "Font Management"
+#~ msgstr "Pengelolaan Font"
+
+#~ msgctxt "Comment"
+#~ msgid "Install, manage and preview fonts"
+#~ msgstr "Instal, kelola dan pratinjau font-font"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "font,fonts,installer,truetype,type1,bitmap"
+#~ msgstr "fon,fon,penginstal,truetype,type1,bitmap"
+
+#~ msgctxt "Name"
+#~ msgid "Font Viewer"
+#~ msgstr "Penampil Font"
+
+#~ msgctxt "Name"
+#~ msgid "Global Theme"
+#~ msgstr "Tema Global"
+
+#~ msgctxt "Comment"
+#~ msgid "Choose global look and feel"
+#~ msgstr "Memilih nuansa dan suasana global"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "theme, look, feel"
+#~ msgstr "tema, nuansa, suasana"
+
+#~ msgctxt "Name"
+#~ msgid "Global Themes"
+#~ msgstr "Tema Global"
+
+#, fuzzy
+#~| msgctxt "Name"
+#~| msgid "Application Style"
+#~ msgctxt "Name"
+#~ msgid "GNOME/GTK Application Styles"
+#~ msgstr "Gaya Aplikasi"
+
+#~ msgctxt "Name"
+#~ msgid "Application Style"
+#~ msgstr "Gaya Aplikasi"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure application style and behavior"
+#~ msgstr "Konfigurasikan perilaku dan gaya aplikasi"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "style,styles,look,widget,icons,toolbars,text,highlight,apps,KDE "
+#~ "applications,theme,plasma,menu,global menu"
+#~ msgstr ""
+#~ "gaya,gaya,look,widget,ikon,bilah alat,teks,sorot,apl,aplikasi KDE,tema,"
+#~ "plasma,menu,menu global"
+
+#~ msgctxt "Name"
+#~ msgid "Standard Shortcuts"
+#~ msgstr "Pintasan Standar"
+
+#~ msgctxt "Comment"
+#~ msgid "Standard Keyboard Shortcuts for Applications"
+#~ msgstr "Pintasan Keyboard Standar Untuk Aplikasi"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "Keys,Global key bindings,Key scheme,Key bindings,shortcuts,application "
+#~ "shortcuts"
+#~ msgstr ""
+#~ "Tuts,pengikat tuts Global,skema Tuts,pengikat Tuts,shortcut,pintasan "
+#~ "aplikasi"
+
+#~ msgctxt "Comment"
+#~ msgid "Choose Plasma style"
+#~ msgstr "Memlih gaya Plasma"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "Desktop Theme,Plasma Theme"
+#~ msgstr "Tema Desktop, Tema Plasma"
+
+#~ msgctxt "Comment"
+#~ msgid "Choose Plasma theme"
+#~ msgstr "Pilihlah tema Plasma"
+
+#~ msgctxt "Name"
+#~ msgid "Plasma Styles"
+#~ msgstr "Gaya Plasma"
+
+#~ msgctxt "Name"
+#~ msgid "Icons"
+#~ msgstr "Ikon"
+
+#~ msgctxt "Comment"
+#~ msgid "Choose icon theme"
+#~ msgstr "Pilihlah tema ikon"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "icons,effects,size,hicolor,locolor"
+#~ msgstr "ikon,efek,ukuran,warna tinggi,warna rendah"
+
+#~ msgctxt "Name"
+#~ msgid "GTK 2.x Themes"
+#~ msgstr "Tema-tema GTK 2.x"
+
+#~ msgctxt "Name"
+#~ msgid "GTK 3.x Themes"
+#~ msgstr "Tema-tema GTK 3.x"
+
+#~ msgctxt "Name"
+#~ msgid "Emoticons"
+#~ msgstr "Emoticon"
+
+#~ msgctxt "Comment"
+#~ msgid "Choose emoticon theme"
+#~ msgstr "Pilihlah tema emoticon"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "Emoticons"
+#~ msgstr "Emoticons"
+
+#~ msgctxt "Name"
+#~ msgid "DataEngine for Kimpanel"
+#~ msgstr "DataEngine untuk Kimpanel"
+
+#~ msgctxt "Comment"
+#~ msgid "DataEngine for Kimpanel"
+#~ msgstr "DataEngine untuk Kimpanel"
+
+#~ msgctxt "Name"
+#~ msgid "A nice name you have chosen for your interface"
+#~ msgstr "Anda telah memilih sebuah nama yang bagus untuk antarmuka anda"
+
+#~ msgctxt "Comment"
+#~ msgid "A helpful description of the interface for the top right info box"
+#~ msgstr ""
+#~ "Deskripsi yang berguna tentang antarmuka untuk kotak info di kanan atas"
+
+#~ msgctxt "Name"
+#~ msgid "Audio and Video"
+#~ msgstr "Audio dan Video"
+
+#~ msgctxt "Comment"
+#~ msgid "Phonon Audio and Video"
+#~ msgstr "Phonon Audio dan Video"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "Sound,Phonon,Audio,Video,Output,Device,Notification,Music,Communication,"
+#~ "Media,NMM,GStreamer,Xine"
+#~ msgstr ""
+#~ "Suara,Phonon,Audio,Video,Output,Perangkat,Notifikasi,Musik,Komunikasi,"
+#~ "Media,NMM,GStreamer,Xine"
+
+#~ msgctxt "Name"
+#~ msgid "Look and Feel"
+#~ msgstr "Nuansa Dan Suasana"
+
+#~ msgctxt "Name"
+#~ msgid "Workspace"
+#~ msgstr "Workspace"
+
+#~ msgctxt "Name"
+#~ msgid "Honeycomb"
+#~ msgstr "Honeycomb"
+
+#~ msgctxt "Name"
+#~ msgid "Norway"
+#~ msgstr "Norway"
+
+#~ msgctxt "Name"
+#~ msgid "Obsidian Coast"
+#~ msgstr "Obsidian Coast"
+
+#~ msgctxt "Name"
+#~ msgid "Oxygen Cold"
+#~ msgstr "Oxygen Cold"
+
+#~ msgctxt "Name"
+#~ msgid "Oxygen"
+#~ msgstr "Oxygen"
+
+#~ msgctxt "Name"
+#~ msgid "Steel"
+#~ msgstr "Steel"
+
+#~ msgctxt "Name"
+#~ msgid "Wonton Soup"
+#~ msgstr "Wonton Soup"
+
+#~ msgctxt "Name"
+#~ msgid "Zion"
+#~ msgstr "Zion"
+
+#~ msgctxt "Name"
+#~ msgid "Zion (Reversed)"
+#~ msgstr "Zion (Reversed)"
+
+#~ msgctxt "Comment"
+#~ msgid "Joystick"
+#~ msgstr "Joystick"
+
+#~ msgctxt "Name"
+#~ msgid "Joystick"
+#~ msgstr "Joystick"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "System sounds,Audio,Sound,Notify,Alerts,Notification,popups"
+#~ msgstr "Suara sistem,Audio,Suara,Beritahu,Peringatan,Notifikasi,sembulan"
+
+#~ msgctxt "Name"
+#~ msgid "Widget Style"
+#~ msgstr "Gaya Widget"
+
+#~ msgctxt "Comment"
+#~ msgid "Emoticon Theme"
+#~ msgstr "Tema Emoticon"
+
+#~ msgctxt "Comment"
+#~ msgid "Icon Theme"
+#~ msgstr "Tema Ikon"
+
+#~ msgctxt "Comment"
+#~ msgid "Font Installation, Preview and Removal"
+#~ msgstr "Penginstalan Font, Pratinjau dan Pencopotan"
+
+#~ msgctxt "Comment"
+#~ msgid "Fonts"
+#~ msgstr "Font"
+
+#~ msgctxt "Comment"
+#~ msgid "Application Color Scheme"
+#~ msgstr "Skema Warna Aplikasi"
+
+#~ msgctxt "Name"
+#~ msgid "Cursor Theme"
+#~ msgstr "Tema Kursor"
+
+#~ msgctxt "Comment"
+#~ msgid "Mouse Cursor Theme"
+#~ msgstr "Tema Kursor Mouse"
+
+#~ msgctxt "Comment"
+#~ msgid "Splash Screen Theme"
+#~ msgstr "Tema Layar Splash"
+
+#~ msgctxt "Name"
+#~ msgid "Desktop Theme"
+#~ msgstr "Tema Desktop"
+
+#~ msgctxt "Comment"
+#~ msgid "Desktop Theme"
+#~ msgstr "Tema Desktop"
+
+#~ msgctxt "Name"
+#~ msgid "Look And Feel"
+#~ msgstr "Nuansa Dan Suasana"
+
+#~ msgctxt "Comment"
+#~ msgid "Look And Feel"
+#~ msgstr "Nuansa Dan Suasana"
+
+#~ msgctxt "Comment"
+#~ msgid "Configure The Look And feel of the Desktop"
+#~ msgstr "Konfigurasi Nuansa Dan Suasana terhadap Desktop"
+
+#~ msgctxt "Name"
+#~ msgid "Language"
+#~ msgstr "Bahasa"
+
+#~ msgctxt "Comment"
+#~ msgid "Adjust color temperatur at night to reduce eye strain"
+#~ msgstr ""
+#~ "Sesuaikan temperatur warna saat malam hari untuk mengurangi ketegangan "
+#~ "mata"
+
+#, fuzzy
+#~| msgctxt "Comment"
+#~| msgid "Application Color Scheme"
+#~ msgctxt "Comment"
+#~ msgid "Workspace and Application Colors"
+#~ msgstr "Skema Warna Aplikasi"
+
+#~ msgctxt "Name"
+#~ msgid "Menubar manager"
+#~ msgstr "Manajer batang menu"
+
+#~ msgctxt "Comment"
+#~ msgid "Menubar exporter"
+#~ msgstr "Pengekspor batang menu"
+
+#~ msgctxt "Name"
+#~ msgid "Menubar changed"
+#~ msgstr "Batang menu berubah"
+
+#~ msgctxt "Comment"
+#~ msgid "Settings changes will take effect only on application restart"
+#~ msgstr ""
+#~ "Perubahan pengaturan akan berlangsung setelah aplikasi dijalankan ulang"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid "password,email,name,organization,realname,login image,face,echo mode"
+#~ msgstr "sandi,email,nama,organisasi,nama asli,gambar login,wajah,mode gema"
+
+#~ msgctxt "Comment"
+#~ msgid "User information such as password, name and email"
+#~ msgstr "Informasi pengguna seperti sandi, nama dan email"
+
+#~ msgctxt "Name"
+#~ msgid "Application Keyboard Shortcuts"
+#~ msgstr "Jalan Pintas Papan Ketik Aplikasi"
+
+#~ msgctxt "Name"
+#~ msgid "Translations"
+#~ msgstr "Terjemahan"
+
+#, fuzzy
+#~| msgctxt "Name"
+#~| msgid "Icons-only Task Manager"
+#~ msgctxt "Name"
+#~ msgid "Icons-only Task Manager (Old backend)"
+#~ msgstr "Manajer Tugas Hanya Ikon"
+
+#, fuzzy
+#~| msgctxt "Name"
+#~| msgid "Task Manager"
+#~ msgctxt "Name"
+#~ msgid "Task Manager (Old backend)"
+#~ msgstr "Manajer Tugas"
+
+#~ msgctxt "Name|standard desktop component"
+#~ msgid "Window Manager"
+#~ msgstr "Manajer Jendela"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "Here you can select the window manager to be run in your KDE session."
+#~ msgstr ""
+#~ "Di sini anda dapat memilih manajer jendela yang akan dijalankan di sesi "
+#~ "KDE anda."
+
+#~ msgctxt "Name"
+#~ msgid ""
+#~ "Compiz custom (create wrapper script 'compiz-kde-launcher' to launch it)"
+#~ msgstr ""
+#~ "Compiz suai (buat pembungkus skrip 'compiz-kde-launcher' untuk "
+#~ "menjankannya)"
+
+#~ msgctxt "Name"
+#~ msgid "Compiz"
+#~ msgstr "Compiz"
+
+#~ msgctxt "Name"
+#~ msgid "Metacity (GNOME)"
+#~ msgstr "Metacity (GNOME)"
+
+#~ msgctxt "Name"
+#~ msgid "Openbox"
+#~ msgstr "Openbox"
+
+#~ msgctxt "Name"
+#~ msgid "Test"
+#~ msgstr "Tes"
+
+#~ msgctxt "Name"
+#~ msgid "System Bell"
+#~ msgstr "Bel Sistem"
+
+#~ msgctxt "Comment"
+#~ msgid "System Bell"
+#~ msgstr "Bel Sistem"
+
+#~ msgctxt "X-KDE-Keywords"
+#~ msgid ""
+#~ "Bell,Audio,Sound,Volume,Pitch,Duration,PC Speaker,Internal Speaker,"
+#~ "Speaker,System Bell,System Speaker,Internal PC Speaker"
+#~ msgstr ""
+#~ "Bel,Audio,Suara,Volume,Nada,Durasi,Penguat Suara PC,Penguat Suara "
+#~ "Internal,Penguat Suara,Bel Sistem,Penguat Suara Sistem,Penguat Suara PC "
+#~ "Internal"
+
+#~ msgctxt "Name"
+#~ msgid "KDE TouchPad Enabler Daemon"
+#~ msgstr "Jurik Pengaktifan Papan Sentuh KDE"
+
+#~ msgctxt "Comment"
+#~ msgid "Toggles the enable status of the TouchPad"
+#~ msgstr "Aktifkan pengaktifan status Papan Sentuh"
+
+#~ msgctxt "Name"
+#~ msgid "Paths"
+#~ msgstr "Alamat"
+
+#~ msgctxt "Comment"
+#~ msgid "Accessibility Improvements for Disabled Persons"
+#~ msgstr "Peningkatan Aksesibilitas Bagi Orang Cacat"
+
+#~ msgctxt "Name"
+#~ msgid "Bookmark Toolbar"
+#~ msgstr "Batang Alat Penanda"
+
+#~ msgctxt "Comment"
+#~ msgid "Drag-and-drop plugin for the Konqueror Popup Menu."
+#~ msgstr "Plugin seret-dan-letakkan untuk Menu Popup Konqueror."
+
+#~ msgctxt "Comment"
+#~ msgid "Plugin for the Konqueror Popup Menu"
+#~ msgstr "Plugin untuk Menu Popup Konqueror"
+
+#~ msgctxt "Name"
+#~ msgid "Has State"
+#~ msgstr "Memiliki Tingkat"
+
+#~ msgctxt "Name"
+#~ msgid "State Value"
+#~ msgstr "Nilai Tingkat"
+
+#~ msgctxt "Comment"
+#~ msgid "Manage Social Desktop Providers"
+#~ msgstr "Atur Penyedia Desktop Sosial"
+
+#~ msgctxt "Name"
+#~ msgid "Style"
+#~ msgstr "Gaya"
+
+#~ msgctxt "Name"
+#~ msgid "Display"
+#~ msgstr "Tampilan"
+
+#~ msgctxt "Comment"
+#~ msgid "Displays and Monitors"
+#~ msgstr "Tampilan dan Monitor"
+
+#, fuzzy
+#~| msgctxt "Comment"
+#~| msgid "A configuration tool for managing which programs start up with KDE."
+#~ msgctxt "Comment"
+#~ msgid "Manage which programs start up automatically with KDE."
+#~ msgstr ""
+#~ "Alat konfigurasi untuk mengatur program mana yang dijalankan bersama KDE."
+
+#~ msgctxt "Comment"
+#~ msgid "System Bell Configuration"
+#~ msgstr "Konfigurasi Bel Sistem"
+
+#, fuzzy
+#~| msgctxt "Comment"
+#~| msgid "Launcher to start applications"
+#~ msgctxt "Comment"
+#~ msgid "Change the colors used in applications"
+#~ msgstr "Peluncur untuk menjalankan aplikasi"
+
+#~ msgctxt "Comment"
+#~ msgid "Choose the default components for various services"
+#~ msgstr "Pilih komponen standar untuk berbagai layanan"
+
+#~ msgctxt "Comment"
+#~ msgid "Change the location important files are stored"
+#~ msgstr "Ubah lokasi berkas penting disimpan"
+
+#~ msgctxt "Comment"
+#~ msgid "Customize the desktop theme"
+#~ msgstr "Sesuaikan tema desktop"
+
+#~ msgctxt "Comment"
+#~ msgid "Font settings"
+#~ msgstr "Pengaturan fonta"
+
+#, fuzzy
+#~| msgctxt "Comment"
+#~| msgid "Language, numeric, and time settings for your particular region"
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "Numeric, currency and time formatting settings for your particular region"
+#~ msgstr "Pengaturan bahasa, numerik, dan waktu khususnya untuk daerah anda"
+
+#~ msgctxt "Comment"
+#~ msgid "Display Settings"
+#~ msgstr "Pengaturan Tampilan"
+
+#~ msgctxt "Comment"
+#~ msgid "Customize KDE Icons"
+#~ msgstr "Sesuaikan Ikon KDE"
+
+#, fuzzy
+#~| msgctxt "GenericName"
+#~| msgid "Calendar Manager"
+#~ msgctxt "Name"
+#~ msgid "Service Manager"
+#~ msgstr "Manajer Kalender"
+
+#, fuzzy
+#~| msgctxt "Comment"
+#~| msgid "System Bell Configuration"
+#~ msgctxt "Comment"
+#~ msgid "KDE Services Configuration"
+#~ msgstr "Konfigurasi Bel Sistem"
+
+#~ msgctxt "Comment"
+#~ msgid "Keyboard settings"
+#~ msgstr "Pengaturan Papan Ketik"
+
+#~ msgctxt "Comment"
+#~ msgid "Configuration of keybindings"
+#~ msgstr "Konfigurasi pengikat tombol"
+
+#, fuzzy
+#~| msgctxt "Name"
+#~| msgid "File Management"
+#~ msgctxt "Name"
+#~ msgid "Session Management"
+#~ msgstr "Manajemen Berkas"
+
+#, fuzzy
+#~| msgctxt "Comment"
+#~| msgid "Configure keyboard and mouse settings"
+#~ msgctxt "Comment"
+#~ msgid "Configure the session manager and logout settings"
+#~ msgstr "Atur pengaturan papan ketik dan tetikus"
+
+#~ msgctxt "Comment"
+#~ msgid "Choose application-launch feedback style"
+#~ msgstr "Pilih gaya umpan balik jalankan aplikasi"
+
+#~ msgctxt "Comment"
+#~ msgid "Settings for the Phonon multimedia framework"
+#~ msgstr "Pengaturan kerangka kerja multimedia Phonon"
+
+#~ msgctxt "Comment"
+#~ msgid "Configuration of standard keybindings"
+#~ msgstr "Konfigurasi untuk pengikat tombol standar"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "Allows the manipulation of widget behavior and changing the Style for KDE"
+#~ msgstr "Memungkinkan manipulasi perilaku widget dan mengubah Gaya untuk KDE"
+
+#~ msgctxt "Name"
+#~ msgid "Country/Region & Language"
+#~ msgstr "Negara/Daerah & Bahasa"

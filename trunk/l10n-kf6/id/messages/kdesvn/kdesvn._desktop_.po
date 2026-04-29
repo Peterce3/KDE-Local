@@ -1,0 +1,220 @@
+# Linerly <linerly@protonmail.com>, 2022.
+# Wantoyèk <wantoyek@gmail.com>, 2023.
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-18 00:52+0000\n"
+"PO-Revision-Date: 2023-06-10 22:39+0700\n"
+"Last-Translator: Wantoyèk <wantoyek@gmail.com>\n"
+"Language-Team: Indonesian <kde-i18n-doc@kde.org>\n"
+"Language: id\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 23.04.0\n"
+
+#: src/kdesvn.notifyrc:3
+msgctxt "Comment"
+msgid "Kdesvn notification"
+msgstr "Notifikasi Kdesvn"
+
+#: src/kdesvn.notifyrc:42
+msgctxt "Name"
+msgid "Kdesvn KIO Notification"
+msgstr "Notifikasi KIO Kdesvn"
+
+#: src/kdesvn.notifyrc:82
+msgctxt "Name"
+msgid "Kdesvn task notification"
+msgstr "Notifikasi tugas Kdesvn"
+
+#: src/org.kde.kdesvn.desktop:2
+msgctxt "Name"
+msgid "kdesvn"
+msgstr "kdesvn"
+
+#: src/org.kde.kdesvn.desktop:43
+msgctxt "GenericName"
+msgid "Subversion Revision Control"
+msgstr "Kontrol Revisi Subversion"
+
+#: src/org.kde.kdesvn.desktop:81
+msgctxt "Comment"
+msgid "A Subversion client by KDE"
+msgstr "Sebuah klien Subversion oleh KDE"
+
+#~ msgctxt "Name"
+#~ msgid "kdesvnpart"
+#~ msgstr "kdesvnpart"
+
+#~ msgctxt "GenericName"
+#~ msgid "SVN Client"
+#~ msgstr "Klien SVN"
+
+#~ msgctxt "X-KDE-Submenu"
+#~ msgid "Subversion (kdesvn)"
+#~ msgstr "Subversion (kdesvn)"
+
+#~ msgctxt "Name"
+#~ msgid "Subversion log (last 100)"
+#~ msgstr "Catatan Subversion (100 terakhir)"
+
+#~ msgctxt "Comment"
+#~ msgid "Displays the Subversion log"
+#~ msgstr "Menampilkan catatan Subversion"
+
+#~ msgctxt "Name"
+#~ msgid "Detailed Subversion info"
+#~ msgstr "Detail info Subversion"
+
+#~ msgctxt "Name"
+#~ msgid "Add to Repository"
+#~ msgstr "Tambahkan ke Repositori"
+
+#~ msgctxt "Name"
+#~ msgid "Check for unversioned items"
+#~ msgstr "Periksa item yang belum diversikan"
+
+#~ msgctxt "Name"
+#~ msgid "Delete From Repository"
+#~ msgstr "Hapus Dari Repositori"
+
+#~ msgctxt "Name"
+#~ msgid "Revert Local Changes"
+#~ msgstr "Kembalikan Perubahan Lokal"
+
+#~ msgctxt "Comment"
+#~ msgid "Remove any changes made locally. Warning - this cannot be undone."
+#~ msgstr ""
+#~ "Menghapus perubahan apa pun yang dibuat secara lokal. Peringatan - ini "
+#~ "tidak dapat dipulihkan."
+
+#~ msgctxt "Name"
+#~ msgid "Rename..."
+#~ msgstr "Ubah nama..."
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "Rename a file locally and in the repository.  Use this rather than adding "
+#~ "and deleting to rename a file."
+#~ msgstr ""
+#~ "Ubah nama secara lokal dan di repositori juga.  Gunakan ini daripada "
+#~ "menambahkan dan menghapus untuk menamai ulang sebuah file."
+
+#~ msgctxt "Name"
+#~ msgid "Import Repository"
+#~ msgstr "Impor Repositori"
+
+#~ msgctxt "Comment"
+#~ msgid ""
+#~ "Put folder into an existing repository to put it under revision control."
+#~ msgstr ""
+#~ "Letakkan folder ke sebuah repositori yang sudah ada untuk meletakkannya "
+#~ "di bawah pengontrolan revisi."
+
+#~ msgctxt "Name"
+#~ msgid "Checkout From Repository..."
+#~ msgstr "Dapatkan Dari Repositori..."
+
+#~ msgctxt "Comment"
+#~ msgid "Checkout out files from an existing repository into this folder."
+#~ msgstr ""
+#~ "Mendapatkan file dari sebuah repositori yang sudah ada ke folder ini."
+
+#~ msgctxt "Name"
+#~ msgid "Switch..."
+#~ msgstr "Ubah..."
+
+#~ msgctxt "Comment"
+#~ msgid "Switch given working copy to another branch"
+#~ msgstr "Ubah salinan yang bekerja saat ini ke ranting lain"
+
+#~ msgctxt "Name"
+#~ msgid "Merge..."
+#~ msgstr "Gabungkan..."
+
+#~ msgctxt "Comment"
+#~ msgid "Merge changes between this and another branch"
+#~ msgstr "Gabungkan perubahan antara ini dan ranting lain"
+
+#~ msgctxt "Name"
+#~ msgid "Blame..."
+#~ msgstr "Lihat Perubahan..."
+
+#~ msgctxt "Comment"
+#~ msgid "See who wrote each line of the file and in what revision"
+#~ msgstr "Lihat siapa tulis baris apa dari file dan di revisi apa"
+
+#~ msgctxt "Name"
+#~ msgid "Create Patch..."
+#~ msgstr "Buat Tambalan..."
+
+#~ msgctxt "Name"
+#~ msgid "Export..."
+#~ msgstr "Ekspor..."
+
+#~ msgctxt "Comment"
+#~ msgid "Checkout out an unversioned copy of a tree from a repository"
+#~ msgstr ""
+#~ "Dapatkan sebuah salinan tanpa revisi versi dari sebuah pohon dari sebuah "
+#~ "repositori"
+
+#~ msgctxt "Name"
+#~ msgid "Diff (local)"
+#~ msgstr "Perbedaan (lokal)"
+
+#~ msgctxt "Comment"
+#~ msgid "Show local changes since last update"
+#~ msgstr "Tampilkan perubahan lokal setelah pembaruan terakhir"
+
+#~ msgctxt "Name"
+#~ msgid "KDESvn Update"
+#~ msgstr "Pembaruan KDESvn"
+
+#~ msgctxt "Name"
+#~ msgid "KDESvn Commit"
+#~ msgstr "Serahan KDESvn"
+
+#~ msgctxt "Name"
+#~ msgid "Checkout from a repository..."
+#~ msgstr "Dapatkan dari sebuah repositori..."
+
+#~ msgctxt "Name"
+#~ msgid "Export from a Subversion repository..."
+#~ msgstr "Ekspor dari sebuah repositori Subversion..."
+
+#~ msgctxt "Name"
+#~ msgid "Display revision tree"
+#~ msgstr "Tampilkan pohon revisi"
+
+#~ msgctxt "Comment"
+#~ msgid "Show complete revision tree"
+#~ msgstr "Tampilkan pohon revisi lengkap"
+
+#~ msgctxt "Name"
+#~ msgid "kdesvn log (last 100)"
+#~ msgstr "Catatan kdesvn (100 terakhir)"
+
+#~ msgctxt "Name"
+#~ msgid "Update (Kdesvn)"
+#~ msgstr "Perbarui (Kdesvn)"
+
+#~ msgctxt "Name"
+#~ msgid "Commit (Kdesvn)"
+#~ msgstr "Serahan (Kdesvn)"
+
+#~ msgctxt "Description"
+#~ msgid "Subversion ioslave"
+#~ msgstr "ioslave Subversion"
+
+#~ msgctxt "Name"
+#~ msgid "kdesvnd subversion module"
+#~ msgstr "modul subversion kdesvnd"
+
+#~ msgctxt "Comment"
+#~ msgid "Gives various Subversion actions to file managers and other software"
+#~ msgstr ""
+#~ "Memberikan banyak tindakan Subversion ke pengelola file dan perangkat "
+#~ "lunak lainnya"
